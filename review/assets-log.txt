@@ -1,152 +1,106 @@
 [clip] model ready
 [plant] olive — olive tree
-   candidates: {'png': 20, 'white': 16, 'habit': 36} (+pick 0)
+   candidates: {'png': 19, 'white': 26, 'habit': 15, 'ov': 18} (+pick 0)
 [clipseg] model ready
 [rembg] model isnet-general-use
-   [habit/full] clip=1.00 cut=0.02 q=0.10 seg=0.00 total=0.20 File:Lun olive tree 1600 years.jpg
+   [habit/full] skipped: no colour (drawing?) sat=0.00 File:Lun olive tree 1600 years.jpg
    [habit/crop] clip=1.00 cut=0.20 q=0.40 seg=0.02 total=0.33 File:Lun olive tree 1600 years.jpg
-   [habit/crop] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Lun Olive-Gardens (2).jpg
-   [habit/full] clip=0.99 cut=0.01 q=0.10 seg=0.00 total=0.19 File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, b.jpg
-   [habit/full] clip=0.99 cut=0.00 q=0.40 seg=0.00 total=0.25 File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a.jpg
-   [habit/full] clip=0.99 cut=0.01 q=0.10 seg=0.00 total=0.19 File:Olea europaea subsp cuspidata, habitus, Roodeplaat NR, a.jp
-   [habit/full] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a2.jp
-   [habit/crop] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a2.jp
-   cand failed File:Maslina.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Maslina.png/607px-Maslina.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-   [png/full] clip=0.61 cut=0.98 q=1.00 seg=0.64 total=0.89 File:Olive Tree (PSF).png
-   -> File:Olive Tree (PSF).png (Public domain, Pearson Scott Foresman)
+   [ov/full] clip=1.00 cut=1.00 q=1.00 seg=0.84 total=0.96 Openverse/flickr: Olive Tree
+   [ov/full] skipped: no colour (drawing?) sat=0.00 Openverse/flickr: Olivos de Quinta de El Pardo - Olive trees
+   [habit/crop] skipped: no colour (drawing?) sat=0.00 File:Lun Olive-Gardens (2).jpg
+   [white/full] clip=0.99 cut=0.97 q=1.00 seg=0.91 total=1.01 File:Lun olive tree in the wind.jpg
+   [white/full] clip=0.98 cut=0.91 q=0.10 seg=0.31 total=0.65 File:AlvorNR (155).jpg
+   [white/crop] clip=0.98 cut=0.96 q=0.45 seg=0.37 total=0.75 File:AlvorNR (155).jpg
+   [ov/full] clip=0.98 cut=0.32 q=0.40 seg=0.11 total=0.40 Openverse/flickr: very old olive tree
+   [ov/crop] clip=0.98 cut=0.38 q=0.40 seg=0.12 total=0.42 Openverse/flickr: very old olive tree
+   [ov/full] skipped: no colour (drawing?) sat=0.00 Openverse/flickr: ES Mallorca Soller olive trees - 1961 (EU6
+   [ov/crop] clip=0.98 cut=0.09 q=0.40 seg=0.11 total=0.31 Openverse/flickr: ES Mallorca Soller olive trees - 1961 (EU61-K0
+   -> File:Lun olive tree in the wind.jpg (CC BY-SA 4.0, Palauenc05)
 [plant] orange — orange tree
-   candidates: {'png': 22, 'white': 16, 'habit': 22} (+pick 0)
+   candidates: {'png': 21, 'white': 22, 'habit': 21, 'ov': 24} (+pick 0)
+   thumb failed Openverse/stocksnap: Orange Tree 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/FTNEU4F1JY.jpg
+   [ov/full] clip=1.00 cut=0.00 q=0.10 seg=0.02 total=0.20 Openverse/flickr: LEGO Orange Tree
+   [ov/crop] clip=1.00 cut=0.00 q=0.40 seg=0.03 total=0.26 Openverse/flickr: LEGO Orange Tree
    [png/full] clip=0.99 cut=0.73 q=1.00 seg=0.81 total=0.91 File:Citrus Sinensis and ×Paradisi (cropped).png
+   [ov/full] skipped: no colour (drawing?) sat=0.10 Openverse/flickr: Snow on Orange Tree, Southern California 2
    cand failed File:An Orange tree, Tredegar House Gardens - geograph.org.u 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/An_Orange_tree%2C_Tredegar_House_Gardens_-_geograph.org.uk_-_6627632.jpg/1024px-An_Orange_tree%2C_Tredegar_House_Gardens_-_geograph.org.uk_-_6627632.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-   [png/full] clip=0.98 cut=0.01 q=0.40 seg=0.00 total=0.31 File:Citrus sinensis - -1- - Orange tree in Southern France.png
+   [png/full] skipped: no colour (drawing?) sat=0.00 File:Citrus sinensis - -1- - Orange tree in Southern France.
    [png/full] clip=0.98 cut=0.11 q=0.10 seg=0.03 total=0.29 File:Citrus sinensis - -3- - Orange tree (cropped).png
    cand failed File:Citrus-sinensis-1-Orange tree in California.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Citrus-sinensis-1-Orange_tree_in_California.png/1130px-Citrus-sinensis-1-Orange_tree_in_California.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
    cand failed File:Citrus sinensis 2 - Orange tree in California.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Citrus_sinensis_2_-_Orange_tree_in_California.png/908px-Citrus_sinensis_2_-_Orange_tree_in_California.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-   [png/full] clip=0.98 cut=0.48 q=1.00 seg=0.79 total=0.81 File:Citrus Sinensis and ×Paradisi.png
-   [png/full] clip=0.98 cut=0.00 q=0.10 seg=0.01 total=0.25 File:Citrus sinensis - -2- - Orange tree (cropped).png
-   [png/full] clip=0.77 cut=0.00 q=0.10 seg=0.01 total=0.21 File:Citrus collage.png
-   [png/crop] clip=0.77 cut=0.00 q=0.10 seg=0.00 total=0.21 File:Citrus collage.png
+   [ov/full] clip=0.97 cut=0.02 q=0.04 seg=0.01 total=0.18 Openverse/flickr: 20220224 19 Orange tree, Georgia Coastal Botan
+   [ov/crop] skipped: no colour (drawing?) sat=0.00 Openverse/flickr: 20220224 19 Orange tree, Georgia Coastal B
+   [ov/full] clip=0.95 cut=0.71 q=1.00 seg=0.71 total=0.81 Openverse/flickr: Sida rhombifolia plant1
    -> File:Citrus Sinensis and ×Paradisi (cropped).png (CC BY-SA 3.0, Pdreijnders)
-[plant] lemon — lemon tree
-   candidates: {'png': 15, 'white': 16, 'habit': 29} (+pick 0)
-   [habit/full] clip=0.99 cut=0.03 q=0.36 seg=0.41 total=0.35 File:Lemon tree in the Rooftop Garden.jpg
-   [habit/crop] clip=0.99 cut=0.16 q=0.54 seg=0.34 total=0.42 File:Lemon tree in the Rooftop Garden.jpg
-   [habit/full] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Lemon tree from my garden.jpg
-   [habit/crop] clip=0.99 cut=0.00 q=0.10 seg=0.03 total=0.20 File:Lemon tree from my garden.jpg
-   [habit/full] clip=0.99 cut=0.00 q=0.40 seg=0.00 total=0.25 File:Casa de Pilatos, Jardín Grande, Lemon Tree (283714414).jpg
-   [habit/full] clip=0.98 cut=0.77 q=0.75 seg=0.34 total=0.70 File:Lemon tree full of Lemons, Burj Bhalaike.jpg
-   [habit/crop] clip=0.98 cut=0.39 q=0.73 seg=0.34 total=0.55 File:Lemon tree full of Lemons, Burj Bhalaike.jpg
-   [habit/full] clip=0.98 cut=0.99 q=1.00 seg=0.60 total=0.89 File:2018-01-04 Lemon tree, Albufeira.JPG
-   [habit/crop] clip=0.98 cut=0.99 q=1.00 seg=0.61 total=0.90 File:2018-01-04 Lemon tree, Albufeira.JPG
-   [habit/full] clip=0.97 cut=0.00 q=0.10 seg=0.01 total=0.19 File:Lemon tree (3723384937).jpg
-   -> File:2018-01-04 Lemon tree, Albufeira.JPG (CC BY-SA 4.0, Kolforn (Kolforn)
-I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wik)
 [plant] pomegranate — pomegranate tree
-   candidates: {'png': 20, 'white': 10, 'habit': 31} (+pick 0)
-   [habit/full] clip=0.98 cut=0.00 q=0.00 seg=0.00 total=0.17 File:Pomegranate tree in Beit Castel, Safed, Israel.jpg
-   [habit/crop] clip=0.98 cut=0.00 q=0.33 seg=0.04 total=0.24 File:Pomegranate tree in Beit Castel, Safed, Israel.jpg
-   [habit/full] clip=0.98 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Pomegranate tree in April season.jpg
-   [habit/crop] clip=0.98 cut=0.00 q=0.37 seg=0.00 total=0.24 File:Pomegranate tree in April season.jpg
-   [habit/full] clip=0.97 cut=0.05 q=0.10 seg=0.06 total=0.22 File:Punica granatum 'Nana', Tallinn Botanic Garden 04.jpg
-   [habit/full] clip=0.97 cut=0.00 q=0.10 seg=0.00 total=0.19 File:A pomegranate tree near the Dabovici railway station (Monte
-   [habit/crop] clip=0.97 cut=0.00 q=0.40 seg=0.00 total=0.25 File:A pomegranate tree near the Dabovici railway station (Monte
+   candidates: {'png': 19, 'white': 15, 'habit': 29, 'ov': 14} (+pick 0)
+   [ov/full] clip=1.00 cut=0.11 q=0.10 seg=0.02 total=0.24 Openverse/flickr: a pomegranate tree
+   [ov/crop] clip=1.00 cut=0.00 q=0.10 seg=0.00 total=0.19 Openverse/flickr: a pomegranate tree
+   [ov/full] skipped: no colour (drawing?) sat=0.00 Openverse/flickr: Pomegranate tree at Hacienda Viborillas
+   [ov/full] clip=0.99 cut=0.05 q=0.40 seg=0.49 total=0.39 Openverse/flickr: Pomegranate
+   [ov/crop] clip=0.99 cut=0.03 q=1.00 seg=0.48 total=0.50 Openverse/flickr: Pomegranate
+   [white/full] clip=0.98 cut=0.00 q=0.75 seg=0.70 total=0.53 File:নবীন বেদানা গাছ Young Peanut tree.jpg
+   [habit/full] skipped: no colour (drawing?) sat=0.00 File:Pomegranate tree in April season.jpg
+   [habit/crop] skipped: no colour (drawing?) sat=0.00 File:Pomegranate tree in April season.jpg
+   [white/full] clip=0.96 cut=0.29 q=0.40 seg=0.11 total=0.42 File:Punica granatum (pomegranate), shrub with narrow glossy lea
+   [white/crop] clip=0.96 cut=0.21 q=0.40 seg=0.12 total=0.39 File:Punica granatum (pomegranate), shrub with narrow glossy lea
    cand failed File:Grenades testour.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Grenades_testour.png/1080px-Grenades_testour.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-   !! no usable photo for pomegranate
+   [ov/full] clip=0.97 cut=0.29 q=1.00 seg=0.56 total=0.62 Openverse/flickr: A Bunch of Pomegranates
+   [ov/crop] clip=0.97 cut=0.58 q=1.00 seg=0.63 total=0.74 Openverse/flickr: A Bunch of Pomegranates
+   [ov/full] skipped: no colour (drawing?) sat=0.00 Openverse/flickr: Pomegranate trees
+   [ov/full] clip=0.92 cut=0.10 q=0.40 seg=0.34 total=0.36 Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9
+   [ov/crop] clip=0.92 cut=0.00 q=0.40 seg=0.02 total=0.24 Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9
+   -> Openverse/flickr: A Bunch of Pomegranates (CC BY-SA 2.0, mikecogh)
 [plant] magnolia — southern magnolia tree
-   candidates: {'png': 15, 'white': 1, 'habit': 37} (+pick 0)
+   candidates: {'png': 15, 'white': 12, 'habit': 36, 'ov': 8} (+pick 0)
    cand failed File:Magnolia wielokwiatowa.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Magnolia_wielokwiatowa.png/1200px-Magnolia_wielokwiatowa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+   [white/full] clip=0.99 cut=0.03 q=0.10 seg=0.04 total=0.25 File:Magnolia grandiflora 48317805.jpg
+   [white/crop] clip=0.99 cut=0.00 q=0.10 seg=0.05 total=0.24 File:Magnolia grandiflora 48317805.jpg
    [habit/full] clip=0.99 cut=1.00 q=0.97 seg=0.51 total=0.87 File:Magnolia grandiflora "Sempreverde".jpg
-   [habit/full] clip=0.98 cut=0.03 q=0.10 seg=0.04 total=0.21 File:Magnolia grandiflora 48317805.jpg
-   [habit/crop] clip=0.98 cut=0.00 q=0.10 seg=0.05 total=0.20 File:Magnolia grandiflora 48317805.jpg
-   [habit/full] clip=0.98 cut=0.00 q=0.40 seg=0.01 total=0.25 File:UCB Magnolia grandiflora habit.JPG
-   [habit/crop] clip=0.98 cut=0.00 q=0.40 seg=0.01 total=0.25 File:UCB Magnolia grandiflora habit.JPG
+   [habit/full] skipped: no colour (drawing?) sat=0.08 File:UCB Magnolia grandiflora habit.JPG
+   [habit/crop] skipped: no colour (drawing?) sat=0.08 File:UCB Magnolia grandiflora habit.JPG
    [png/full] clip=0.98 cut=0.99 q=1.00 seg=0.33 total=0.88 File:Magnolia Catajo 005.png
    [habit/full] clip=0.98 cut=0.01 q=0.10 seg=0.05 total=0.20 File:The Southern Magnolia on the South Carolina State House Gro
    [habit/crop] clip=0.98 cut=0.00 q=0.10 seg=0.03 total=0.20 File:The Southern Magnolia on the South Carolina State House Gro
    [png/full] clip=0.97 cut=0.97 q=0.10 seg=0.05 total=0.63 File:Magnolia Catajo 001.png
    [png/crop] clip=0.97 cut=0.99 q=1.00 seg=0.58 total=0.95 File:Magnolia Catajo 001.png
    [png/full] clip=0.97 cut=0.03 q=0.10 seg=0.06 total=0.27 File:Tree 005 magnolia little gem habit 001.png
-   [png/full] clip=0.97 cut=0.00 q=0.10 seg=0.00 total=0.25 File:Tree at Cheekwood Garden.png
+   [ov/full] clip=0.94 cut=0.02 q=0.10 seg=0.01 total=0.19 Openverse/flickr: 190 Magnolia Grandiflora, 'Exmouth', AKA South
    -> File:Magnolia Catajo 001.png (CC BY-SA 4.0, Pampuco)
-[plant] rose — rose bush with flowers
-   candidates: {'png': 14, 'white': 5, 'habit': 36} (+pick 0)
-   [habit/full] clip=1.00 cut=0.53 q=0.10 seg=0.09 total=0.41 File:Rosebush Australian Backyard.jpg
-   [habit/crop] clip=1.00 cut=0.80 q=0.10 seg=0.13 total=0.53 File:Rosebush Australian Backyard.jpg
-   [png/full] clip=0.99 cut=0.03 q=0.10 seg=0.02 total=0.26 File:Rosa pendulina L. - 52514667790.png
-   [png/crop] clip=0.99 cut=0.00 q=0.40 seg=0.00 total=0.31 File:Rosa pendulina L. - 52514667790.png
-   [habit/crop] clip=0.99 cut=0.00 q=0.10 seg=0.02 total=0.19 File:Rosebush - panoramio (3714).jpg
-   [habit/full] clip=0.99 cut=0.00 q=0.10 seg=0.03 total=0.20 File:Rosa Piccadilly Shrub.jpg
-   [habit/crop] clip=0.99 cut=0.00 q=0.40 seg=0.04 total=0.26 File:Rosa Piccadilly Shrub.jpg
-   [habit/full] clip=0.99 cut=0.00 q=0.40 seg=0.00 total=0.25 File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg
-   [habit/crop] clip=0.99 cut=1.00 q=1.00 seg=0.63 total=0.90 File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg
-   [white/full] clip=0.98 cut=0.08 q=0.75 seg=0.12 total=0.42 File:New guide to rose culture (16369583233).jpg
-   [white/crop] clip=0.98 cut=0.03 q=0.75 seg=0.28 total=0.44 File:New guide to rose culture (16369583233).jpg
-   [png/full] clip=0.97 cut=0.03 q=0.10 seg=0.13 total=0.29 File:Rosa pendulina L. - 52514732933.png
-   [png/crop] clip=0.97 cut=0.01 q=0.40 seg=0.04 total=0.32 File:Rosa pendulina L. - 52514732933.png
-   [png/full] clip=0.96 cut=0.55 q=0.75 seg=0.74 total=0.77 File:Rosa pendulina L. - 52514666830.png
-   [png/full] clip=0.87 cut=0.04 q=0.40 seg=0.93 total=0.53 File:Rosa pendulina L.png
-   -> File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg (CC BY-SA 2.0, Dougtone)
 [plant] oleander — oleander shrub with flowers
-   candidates: {'png': 16, 'white': 16, 'habit': 30} (+pick 0)
+   candidates: {'png': 15, 'white': 16, 'habit': 30, 'ov': 3} (+pick 0)
    [habit/crop] clip=0.99 cut=0.99 q=1.00 seg=0.87 total=0.96 File:Oleander bush by Prahlad balaji.jpg
    cand failed File:Nerium oleander plant.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nerium_oleander_plant.jpg/720px-Nerium_oleander_plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
    [habit/crop] clip=0.99 cut=0.70 q=0.75 seg=0.37 total=0.68 File:Oleander bush by Prahlad balaji (cropped).jpg
-   [habit/full] clip=0.98 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Nerium oleander Tunisia 01.jpg
+   [ov/full] clip=0.98 cut=0.16 q=1.00 seg=0.41 total=0.53 Openverse/flickr: Oleander & Candle
+   [ov/crop] clip=0.98 cut=0.00 q=0.10 seg=0.06 total=0.20 Openverse/flickr: Oleander & Candle
+   [habit/full] skipped: no colour (drawing?) sat=0.00 File:Nerium oleander Tunisia 01.jpg
    [habit/crop] clip=0.98 cut=0.00 q=0.40 seg=0.02 total=0.25 File:Nerium oleander Tunisia 01.jpg
-   [habit/full] clip=0.98 cut=0.00 q=0.10 seg=0.01 total=0.19 File:Nerium oleander bush.jpg
+   [habit/full] skipped: no colour (drawing?) sat=0.00 File:Nerium oleander bush.jpg
    [habit/crop] clip=0.98 cut=0.18 q=0.10 seg=0.03 total=0.26 File:Nerium oleander bush.jpg
    cand failed File:Flickr - schmuela - IMG 7195.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Flickr_-_schmuela_-_IMG_7195.jpg/1200px-Flickr_-_schmuela_-_IMG_7195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
    [white/full] clip=0.96 cut=0.60 q=1.00 seg=0.19 total=0.68 File:Nerium oleander (laurier-rose) in pot D220610.jpg
    [white/crop] clip=0.96 cut=0.78 q=1.00 seg=0.22 total=0.75 File:Nerium oleander (laurier-rose) in pot D220610.jpg
-   [white/full] clip=0.96 cut=0.98 q=0.75 seg=0.87 total=0.94 File:OleanderInPot.jpg
-   [white/full] clip=0.93 cut=0.93 q=0.85 seg=0.78 total=0.92 File:Nerium oleander (laurier-rose) in pot D160724.jpg
+   [ov/full] clip=0.94 cut=0.07 q=0.10 seg=0.07 total=0.22 Openverse/flickr: Oleander flowers
+   [ov/crop] clip=0.94 cut=0.00 q=0.10 seg=0.04 total=0.19 Openverse/flickr: Oleander flowers
    -> File:Oleander bush by Prahlad balaji.jpg (CC BY-SA 4.0, Prahlad balaji)
 [plant] hibiscus — hibiscus shrub
-   candidates: {'png': 15, 'white': 5, 'habit': 43} (+pick 0)
+   candidates: {'png': 14, 'white': 5, 'habit': 43, 'ov': 10} (+pick 0)
+   [ov/crop] clip=1.00 cut=0.15 q=0.40 seg=0.04 total=0.32 Openverse/flickr: Hibiscus syriacus 7/2021 Rose of Sharon-
+   [ov/full] clip=0.99 cut=0.01 q=0.40 seg=0.31 total=0.33 Openverse/flickr: Hibiscus syriacus 'Purple Pillar' 3/2022 Rose 
+   [ov/crop] skipped: no colour (drawing?) sat=0.00 Openverse/flickr: Hibiscus syriacus 'Purple Pillar' 3/2022 R
+   [ov/full] clip=0.98 cut=0.72 q=0.75 seg=0.48 total=0.71 Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 7/2022 Rose o
+   [ov/crop] clip=0.98 cut=0.67 q=0.70 seg=0.37 total=0.66 Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 7/2022 Rose o
    [habit/full] clip=0.98 cut=0.24 q=0.40 seg=0.46 total=0.45 File:Hibiscus rosa-sinensis plant 1.jpg
    [habit/crop] clip=0.98 cut=0.02 q=1.00 seg=0.67 total=0.54 File:Hibiscus rosa-sinensis plant 1.jpg
+   [ov/full] skipped: no colour (drawing?) sat=0.00 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 4/2
+   [ov/crop] skipped: no colour (drawing?) sat=0.00 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 4/2
    [habit/full] clip=0.95 cut=0.16 q=1.00 seg=0.96 total=0.66 File:Hibiscus rosa sinensis-19-yercaud-salem-India.jpg
-   [habit/full] clip=0.95 cut=0.09 q=0.40 seg=0.47 total=0.39 File:Hibiscus rosa-sinensis (241).jpg
-   [habit/crop] clip=0.95 cut=0.10 q=1.00 seg=0.91 total=0.63 File:Hibiscus rosa-sinensis (241).jpg
-   [png/full] clip=0.95 cut=0.08 q=0.40 seg=0.66 total=0.50 File:Bunga Sepatu Liar.png
-   [habit/full] clip=0.93 cut=0.00 q=0.40 seg=0.00 total=0.24 File:Hibiscus rosa sinensis-15-yercaud-salem-India.JPG
-   [habit/crop] clip=0.93 cut=0.14 q=1.00 seg=0.91 total=0.64 File:Hibiscus rosa sinensis-15-yercaud-salem-India.JPG
+   [png/full] clip=0.94 cut=0.08 q=0.40 seg=0.66 total=0.50 File:Bunga Sepatu Liar.png
    [white/full] clip=0.91 cut=0.71 q=1.00 seg=0.81 total=0.87 File:Hibiscus Rosa-Sinensis from side in pot.jpg
-   [png/full] clip=0.86 cut=0.02 q=0.10 seg=0.06 total=0.25 File:Hibiscus rosa-sinensis 'Orange'.png
-   [png/crop] clip=0.86 cut=0.06 q=0.96 seg=0.94 total=0.65 File:Hibiscus rosa-sinensis 'Orange'.png
-   cand failed File:The Hibiscus.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Hibiscus.png/1115px-The_Hibiscus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-   [png/full] clip=0.69 cut=0.52 q=1.00 seg=0.92 total=0.81 File:Hibiscus rosa-sinensis flower in private Austrian garden on
-   -> File:Hibiscus Rosa-Sinensis from side in pot.jpg (CC BY-SA 4.0, Riquix)
-[plant] lavender — lavender bush
-   candidates: {'png': 9, 'white': 6, 'habit': 35} (+pick 0)
-   cand failed File:Lavendelfeld.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lavendelfeld.png/800px-Lavendelfeld.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-   [habit/full] clip=0.98 cut=0.17 q=0.10 seg=0.05 total=0.26 File:Starr 070621-7410 Lavandula angustifolia.jpg
-   [habit/crop] clip=0.98 cut=0.03 q=0.40 seg=0.01 total=0.26 File:Starr 070621-7410 Lavandula angustifolia.jpg
-   [png/full] clip=0.98 cut=0.80 q=0.75 seg=0.34 total=0.77 File:Strandflieder (horstartig, Wangerooge).png
-   [png/crop] clip=0.98 cut=0.00 q=0.10 seg=0.01 total=0.25 File:Strandflieder (horstartig, Wangerooge).png
-   [habit/full] clip=0.98 cut=0.01 q=0.10 seg=0.00 total=0.19 File:Starr 070621-7408 Lavandula angustifolia.jpg
-   [habit/crop] clip=0.98 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Starr 070621-7408 Lavandula angustifolia.jpg
-   [habit/full] clip=0.98 cut=0.01 q=0.10 seg=0.00 total=0.19 File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli Rd K
-   [habit/crop] clip=0.98 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli Rd K
-   [habit/full] clip=0.97 cut=0.17 q=0.10 seg=0.05 total=0.26 File:Starr-070621-7410-Lavandula angustifolia-flowering habit-Wa
-   [habit/crop] clip=0.97 cut=0.03 q=0.40 seg=0.01 total=0.26 File:Starr-070621-7410-Lavandula angustifolia-flowering habit-Wa
-   [white/full] clip=0.40 cut=0.77 q=1.00 seg=0.47 total=0.72 File:Lavandula angustifolia (English lavender) (SaatPilot).jpg
-   -> File:Lavandula angustifolia (English lavender) (SaatPilot).jpg (CC BY 4.0, Steffen Bauer (www.saatpilot.de))
-[plant] petunia — petunia plant
-   candidates: {'png': 13, 'white': 16, 'habit': 31} (+pick 0)
-   [white/full] clip=1.00 cut=1.00 q=1.00 seg=0.50 total=0.91 File:Petunia Pot (2582450057).jpg
-   [white/crop] clip=1.00 cut=0.98 q=0.77 seg=0.56 total=0.87 File:Petunia Pot (2582450057).jpg
-   [habit/full] clip=0.99 cut=0.21 q=1.00 seg=0.39 total=0.55 File:Petunia × hybrida - Karlsruhe.jpg
-   [habit/crop] clip=0.99 cut=0.35 q=1.00 seg=0.39 total=0.60 File:Petunia × hybrida - Karlsruhe.jpg
-   [habit/full] clip=0.99 cut=0.44 q=0.40 seg=0.47 total=0.53 File:Hanging Smart Pot Wiki.jpg
-   [habit/crop] clip=0.99 cut=0.24 q=1.00 seg=0.44 total=0.57 File:Hanging Smart Pot Wiki.jpg
-   [white/full] clip=0.98 cut=0.65 q=0.10 seg=0.26 total=0.54 File:Flower pot (7965479110).jpg
-   [white/crop] clip=0.98 cut=0.47 q=0.10 seg=0.12 total=0.43 File:Flower pot (7965479110).jpg
-   [white/full] clip=0.97 cut=0.65 q=0.75 seg=0.86 total=0.82 File:Petunia and Portulaca - June (4757206652).jpg
-   [habit/full] clip=0.97 cut=0.00 q=0.10 seg=0.04 total=0.19 File:Starr 071227-0971 Petunia x hybrida.jpg
-   [habit/crop] clip=0.97 cut=0.00 q=0.40 seg=0.03 total=0.25 File:Starr 071227-0971 Petunia x hybrida.jpg
-   [white/full] clip=0.97 cut=0.99 q=0.99 seg=0.65 total=0.94 File:Flower pots at Rose Garden, Ooty.jpg
-   [white/full] clip=0.97 cut=0.25 q=0.10 seg=0.07 total=0.34 File:Petunia and Verbena (4757207498).jpg
-   [white/crop] clip=0.97 cut=0.35 q=0.45 seg=0.18 total=0.48 File:Petunia and Verbena (4757207498).jpg
-   cand failed File:Ukwiecony kwietnik.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ukwiecony_kwietnik.png/1200px-Ukwiecony_kwietnik.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-   -> File:Flower pots at Rose Garden, Ooty.jpg (CC BY-SA 4.0, Rangan Datta Wiki)
+   [ov/full] clip=0.94 cut=0.93 q=0.45 seg=0.46 total=0.72 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 23W36 R
+   [ov/crop] clip=0.94 cut=0.73 q=0.04 seg=0.13 total=0.48 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 23W36 R
+   [ov/full] skipped: no colour (drawing?) sat=0.00 Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 3/2022 Ro
+   [ov/crop] skipped: no colour (drawing?) sat=0.00 Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 3/2022 Ro
+   [ov/full] clip=0.62 cut=0.89 q=1.00 seg=0.96 total=0.88 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 'MINDOU
+   -> Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 'MINDOUR1' 9/2021 Rose of Sharon- (CC BY-SA 2.0, F. D. Richards)

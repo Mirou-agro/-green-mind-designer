@@ -11,54 +11,64 @@
    "total": 0.331
   },
   {
+   "title": "Openverse/flickr: Olive Tree",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.997,
+   "cut": 0.999,
+   "q": 1.0,
+   "seg": 0.84,
+   "total": 0.96
+  },
+  {
+   "title": "Openverse/flickr: Olivos de Quinta de El Pardo - Olive trees of Quinta de El Pardo",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.995,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
    "title": "File:Lun Olive-Gardens (2).jpg",
    "tier": "habit",
-   "meth": "crop",
+   "meth": null,
    "clip": 0.995,
-   "cut": 0.003,
-   "q": 0.1,
-   "seg": 0.0,
-   "total": 0.19
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "title": "File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, b.jpg",
-   "tier": "habit",
+   "title": "File:Lun olive tree in the wind.jpg",
+   "tier": "white",
    "meth": "full",
-   "clip": 0.994,
-   "cut": 0.006,
-   "q": 0.1,
-   "seg": 0.0,
-   "total": 0.192
-  },
-  {
-   "title": "File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a.jpg",
-   "tier": "habit",
-   "meth": "full",
-   "clip": 0.992,
-   "cut": 0.004,
-   "q": 0.4,
-   "seg": 0.0,
-   "total": 0.25
-  },
-  {
-   "title": "File:Olea europaea subsp cuspidata, habitus, Roodeplaat NR, a.jpg",
-   "tier": "habit",
-   "meth": "full",
-   "clip": 0.991,
-   "cut": 0.012,
-   "q": 0.1,
-   "seg": 0.0,
-   "total": 0.193
-  },
-  {
-   "title": "File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a2.jpg",
-   "tier": "habit",
-   "meth": "crop",
    "clip": 0.99,
-   "cut": 0.001,
-   "q": 0.1,
-   "seg": 0.0,
-   "total": 0.189
+   "cut": 0.974,
+   "q": 1.0,
+   "seg": 0.91,
+   "total": 1.005
+  },
+  {
+   "title": "File:Olea europaea Preveli 01.JPG",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.988,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:AlvorNR (155).jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.98,
+   "cut": 0.964,
+   "q": 0.45,
+   "seg": 0.37,
+   "total": 0.755
   },
   {
    "title": "File:Old olive tree in Bidnija, Malta trunks.png",
@@ -71,40 +81,59 @@
    "total": 0
   },
   {
-   "title": "File:Maslina.png",
-   "tier": "png",
+   "title": "Openverse/flickr: olive tree in italy (Ricohflex Diacord L Ilford delta 100)",
+   "tier": "ov",
    "meth": null,
-   "clip": 0.906,
+   "clip": 0.984,
    "cut": 0,
    "q": 0,
    "seg": 0,
    "total": 0
   },
   {
-   "title": "File:Olive Tree (PSF).png",
-   "tier": "png",
-   "meth": "full",
-   "clip": 0.605,
-   "cut": 0.975,
-   "q": 1.0,
-   "seg": 0.64,
-   "total": 0.894
+   "title": "Openverse/flickr: very old olive tree",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.983,
+   "cut": 0.38,
+   "q": 0.4,
+   "seg": 0.12,
+   "total": 0.422
+  },
+  {
+   "title": "Openverse/flickr: ES Mallorca Soller olive trees - 1961 (EU61-K02-31)",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.978,
+   "cut": 0.093,
+   "q": 0.4,
+   "seg": 0.11,
+   "total": 0.31
   },
   {
    "sheet": [
-    "full | File:Lun olive tree 1600 years.jpg",
     "crop | File:Lun olive tree 1600 years.jpg",
-    "crop | File:Lun Olive-Gardens (2).jpg",
-    "full | File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, b.jpg",
-    "full | File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a.jpg",
-    "full | File:Olea europaea subsp cuspidata, habitus, Roodeplaat NR, a.jpg",
-    "full | File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a2.jpg",
-    "crop | File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a2.jpg",
-    "full | File:Olive Tree (PSF).png"
+    "full | Openverse/flickr: Olive Tree",
+    "full | File:Lun olive tree in the wind.jpg",
+    "full | File:AlvorNR (155).jpg",
+    "crop | File:AlvorNR (155).jpg",
+    "full | Openverse/flickr: very old olive tree",
+    "crop | Openverse/flickr: very old olive tree",
+    "crop | Openverse/flickr: ES Mallorca Soller olive trees - 1961 (EU61-K02-31)"
    ]
   }
  ],
  "orange": [
+  {
+   "title": "Openverse/flickr: LEGO Orange Tree",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.999,
+   "cut": 0.004,
+   "q": 0.4,
+   "seg": 0.03,
+   "total": 0.258
+  },
   {
    "title": "File:Citrus Sinensis and ×Paradisi (cropped).png",
    "tier": "png",
@@ -114,6 +143,16 @@
    "q": 1.0,
    "seg": 0.81,
    "total": 0.91
+  },
+  {
+   "title": "Openverse/flickr: Snow on Orange Tree, Southern California 2-25-23",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.99,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
    "title": "File:An Orange tree, Tredegar House Gardens - geograph.org.uk - 6627632.jpg",
@@ -128,12 +167,12 @@
   {
    "title": "File:Citrus sinensis - -1- - Orange tree in Southern France.png",
    "tier": "png",
-   "meth": "full",
+   "meth": null,
    "clip": 0.982,
-   "cut": 0.014,
-   "q": 0.4,
-   "seg": 0.0,
-   "total": 0.313
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
    "title": "File:Citrus sinensis - -3- - Orange tree (cropped).png",
@@ -166,44 +205,43 @@
    "total": 0
   },
   {
-   "title": "File:Citrus Sinensis and ×Paradisi.png",
-   "tier": "png",
+   "title": "Openverse/flickr: 20220224 19 Orange tree, Georgia Coastal Botanical Gardens",
+   "tier": "ov",
    "meth": "full",
-   "clip": 0.978,
-   "cut": 0.481,
+   "clip": 0.975,
+   "cut": 0.022,
+   "q": 0.04,
+   "seg": 0.01,
+   "total": 0.183
+  },
+  {
+   "title": "Openverse/flickr: Sida rhombifolia plant1",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.954,
+   "cut": 0.712,
    "q": 1.0,
-   "seg": 0.79,
-   "total": 0.808
+   "seg": 0.71,
+   "total": 0.81
   },
   {
-   "title": "File:Citrus sinensis - -2- - Orange tree (cropped).png",
-   "tier": "png",
-   "meth": "full",
-   "clip": 0.978,
-   "cut": 0.0,
-   "q": 0.1,
-   "seg": 0.01,
-   "total": 0.249
-  },
-  {
-   "title": "File:Citrus collage.png",
-   "tier": "png",
-   "meth": "full",
-   "clip": 0.771,
-   "cut": 0.001,
-   "q": 0.1,
-   "seg": 0.01,
-   "total": 0.213
+   "title": "Openverse/flickr: orange tree blossoms IMG_7967",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.953,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
    "sheet": [
+    "full | Openverse/flickr: LEGO Orange Tree",
+    "crop | Openverse/flickr: LEGO Orange Tree",
     "full | File:Citrus Sinensis and ×Paradisi (cropped).png",
-    "full | File:Citrus sinensis - -1- - Orange tree in Southern France.png",
     "full | File:Citrus sinensis - -3- - Orange tree (cropped).png",
-    "full | File:Citrus Sinensis and ×Paradisi.png",
-    "full | File:Citrus sinensis - -2- - Orange tree (cropped).png",
-    "full | File:Citrus collage.png",
-    "crop | File:Citrus collage.png"
+    "full | Openverse/flickr: 20220224 19 Orange tree, Georgia Coastal Botanical Gardens",
+    "full | Openverse/flickr: Sida rhombifolia plant1"
    ]
   }
  ],
@@ -285,6 +323,46 @@
  ],
  "pomegranate": [
   {
+   "title": "Openverse/flickr: a pomegranate tree",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.998,
+   "cut": 0.113,
+   "q": 0.1,
+   "seg": 0.02,
+   "total": 0.237
+  },
+  {
+   "title": "Openverse/flickr: Pomegranate tree at Hacienda Viborillas",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.994,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Pomegranate",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.986,
+   "cut": 0.026,
+   "q": 1.0,
+   "seg": 0.48,
+   "total": 0.498
+  },
+  {
+   "title": "File:নবীন বেদানা গাছ Young Peanut tree.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.983,
+   "cut": 0.001,
+   "q": 0.75,
+   "seg": 0.7,
+   "total": 0.532
+  },
+  {
    "title": "File:Punica granatum with fruit in august.JPG",
    "tier": "habit",
    "meth": null,
@@ -295,44 +373,24 @@
    "total": 0
   },
   {
-   "title": "File:Pomegranate tree in Beit Castel, Safed, Israel.jpg",
-   "tier": "habit",
-   "meth": "crop",
-   "clip": 0.976,
-   "cut": 0.0,
-   "q": 0.33,
-   "seg": 0.04,
-   "total": 0.243
-  },
-  {
    "title": "File:Pomegranate tree in April season.jpg",
    "tier": "habit",
-   "meth": "crop",
+   "meth": null,
    "clip": 0.976,
-   "cut": 0.001,
-   "q": 0.37,
-   "seg": 0.0,
-   "total": 0.241
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "title": "File:Punica granatum 'Nana', Tallinn Botanic Garden 04.jpg",
-   "tier": "habit",
+   "title": "File:Punica granatum (pomegranate), shrub with narrow glossy leaves, orange-red flowers and young fruits (SaatPilot).jpg",
+   "tier": "white",
    "meth": "full",
-   "clip": 0.973,
-   "cut": 0.051,
-   "q": 0.1,
-   "seg": 0.06,
-   "total": 0.221
-  },
-  {
-   "title": "File:A pomegranate tree near the Dabovici railway station (Montenegro).jpg",
-   "tier": "habit",
-   "meth": "crop",
-   "clip": 0.967,
-   "cut": 0.003,
+   "clip": 0.964,
+   "cut": 0.29,
    "q": 0.4,
-   "seg": 0.0,
-   "total": 0.246
+   "seg": 0.11,
+   "total": 0.423
   },
   {
    "title": "File:Grenades testour.png",
@@ -345,14 +403,48 @@
    "total": 0
   },
   {
+   "title": "Openverse/flickr: A Bunch of Pomegranates",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.968,
+   "cut": 0.583,
+   "q": 1.0,
+   "seg": 0.63,
+   "total": 0.742
+  },
+  {
+   "title": "Openverse/flickr: Pomegranate trees",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.966,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.917,
+   "cut": 0.104,
+   "q": 0.4,
+   "seg": 0.34,
+   "total": 0.361
+  },
+  {
    "sheet": [
-    "full | File:Pomegranate tree in Beit Castel, Safed, Israel.jpg",
-    "crop | File:Pomegranate tree in Beit Castel, Safed, Israel.jpg",
-    "full | File:Pomegranate tree in April season.jpg",
-    "crop | File:Pomegranate tree in April season.jpg",
-    "full | File:Punica granatum 'Nana', Tallinn Botanic Garden 04.jpg",
-    "full | File:A pomegranate tree near the Dabovici railway station (Montenegro).jpg",
-    "crop | File:A pomegranate tree near the Dabovici railway station (Montenegro).jpg"
+    "full | Openverse/flickr: a pomegranate tree",
+    "crop | Openverse/flickr: a pomegranate tree",
+    "full | Openverse/flickr: Pomegranate",
+    "crop | Openverse/flickr: Pomegranate",
+    "full | File:নবীন বেদানা গাছ Young Peanut tree.jpg",
+    "full | File:Punica granatum (pomegranate), shrub with narrow glossy leaves, orange-red flowers and young fruits (SaatPilot).jpg",
+    "crop | File:Punica granatum (pomegranate), shrub with narrow glossy leaves, orange-red flowers and young fruits (SaatPilot).jpg",
+    "full | Openverse/flickr: A Bunch of Pomegranates",
+    "crop | Openverse/flickr: A Bunch of Pomegranates",
+    "full | Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9",
+    "crop | Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9"
    ]
   }
  ],
@@ -872,6 +964,16 @@
    "total": 0
   },
   {
+   "title": "File:Magnolia grandiflora 48317805.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.993,
+   "cut": 0.034,
+   "q": 0.1,
+   "seg": 0.04,
+   "total": 0.251
+  },
+  {
    "title": "File:Magnolia grandiflora \"Sempreverde\".jpg",
    "tier": "habit",
    "meth": "full",
@@ -882,24 +984,14 @@
    "total": 0.867
   },
   {
-   "title": "File:Magnolia grandiflora 48317805.jpg",
-   "tier": "habit",
-   "meth": "full",
-   "clip": 0.985,
-   "cut": 0.034,
-   "q": 0.1,
-   "seg": 0.04,
-   "total": 0.209
-  },
-  {
    "title": "File:UCB Magnolia grandiflora habit.JPG",
    "tier": "habit",
-   "meth": "full",
+   "meth": null,
    "clip": 0.984,
-   "cut": 0.003,
-   "q": 0.4,
-   "seg": 0.01,
-   "total": 0.251
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
    "title": "File:Magnolia Catajo 005.png",
@@ -915,7 +1007,7 @@
    "title": "File:The Southern Magnolia on the South Carolina State House Grounds.jpg",
    "tier": "habit",
    "meth": "full",
-   "clip": 0.979,
+   "clip": 0.981,
    "cut": 0.006,
    "q": 0.1,
    "seg": 0.05,
@@ -942,29 +1034,37 @@
    "total": 0.271
   },
   {
-   "title": "File:Tree at Cheekwood Garden.png",
-   "tier": "png",
+   "title": "Openverse/flickr: Medal of Honor Trees at ANC",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.962,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: 190 Magnolia Grandiflora, 'Exmouth', AKA Southern Magnolia (1) - Quite Small",
+   "tier": "ov",
    "meth": "full",
-   "clip": 0.965,
-   "cut": 0.001,
+   "clip": 0.939,
+   "cut": 0.015,
    "q": 0.1,
-   "seg": 0.0,
-   "total": 0.245
+   "seg": 0.01,
+   "total": 0.188
   },
   {
    "sheet": [
-    "full | File:Magnolia grandiflora \"Sempreverde\".jpg",
     "full | File:Magnolia grandiflora 48317805.jpg",
     "crop | File:Magnolia grandiflora 48317805.jpg",
-    "full | File:UCB Magnolia grandiflora habit.JPG",
-    "crop | File:UCB Magnolia grandiflora habit.JPG",
+    "full | File:Magnolia grandiflora \"Sempreverde\".jpg",
     "full | File:Magnolia Catajo 005.png",
     "full | File:The Southern Magnolia on the South Carolina State House Grounds.jpg",
     "crop | File:The Southern Magnolia on the South Carolina State House Grounds.jpg",
     "full | File:Magnolia Catajo 001.png",
     "crop | File:Magnolia Catajo 001.png",
     "full | File:Tree 005 magnolia little gem habit 001.png",
-    "full | File:Tree at Cheekwood Garden.png"
+    "full | Openverse/flickr: 190 Magnolia Grandiflora, 'Exmouth', AKA Southern Magnolia (1) - Quite Small"
    ]
   }
  ],
@@ -1168,7 +1268,7 @@
    "title": "File:Oleander bush by Prahlad balaji.jpg",
    "tier": "habit",
    "meth": "crop",
-   "clip": 0.993,
+   "clip": 0.992,
    "cut": 0.988,
    "q": 1.0,
    "seg": 0.87,
@@ -1193,6 +1293,16 @@
    "q": 0.75,
    "seg": 0.37,
    "total": 0.677
+  },
+  {
+   "title": "Openverse/flickr: Oleander & Candle",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.982,
+   "cut": 0.163,
+   "q": 1.0,
+   "seg": 0.41,
+   "total": 0.532
   },
   {
    "title": "File:Nerium oleander Tunisia 01.jpg",
@@ -1228,48 +1338,68 @@
    "title": "File:Nerium oleander (laurier-rose) in pot D220610.jpg",
    "tier": "white",
    "meth": "crop",
-   "clip": 0.961,
+   "clip": 0.957,
    "cut": 0.78,
    "q": 1.0,
    "seg": 0.22,
-   "total": 0.754
+   "total": 0.753
   },
   {
-   "title": "File:OleanderInPot.jpg",
-   "tier": "white",
+   "title": "Openverse/flickr: Oleander flowers",
+   "tier": "ov",
    "meth": "full",
-   "clip": 0.956,
-   "cut": 0.982,
-   "q": 0.75,
-   "seg": 0.87,
-   "total": 0.943
-  },
-  {
-   "title": "File:Nerium oleander (laurier-rose) in pot D160724.jpg",
-   "tier": "white",
-   "meth": "full",
-   "clip": 0.934,
-   "cut": 0.931,
-   "q": 0.85,
-   "seg": 0.78,
-   "total": 0.916
+   "clip": 0.94,
+   "cut": 0.074,
+   "q": 0.1,
+   "seg": 0.07,
+   "total": 0.224
   },
   {
    "sheet": [
     "crop | File:Oleander bush by Prahlad balaji.jpg",
     "crop | File:Oleander bush by Prahlad balaji (cropped).jpg",
-    "full | File:Nerium oleander Tunisia 01.jpg",
+    "full | Openverse/flickr: Oleander & Candle",
+    "crop | Openverse/flickr: Oleander & Candle",
     "crop | File:Nerium oleander Tunisia 01.jpg",
-    "full | File:Nerium oleander bush.jpg",
     "crop | File:Nerium oleander bush.jpg",
     "full | File:Nerium oleander (laurier-rose) in pot D220610.jpg",
     "crop | File:Nerium oleander (laurier-rose) in pot D220610.jpg",
-    "full | File:OleanderInPot.jpg",
-    "full | File:Nerium oleander (laurier-rose) in pot D160724.jpg"
+    "full | Openverse/flickr: Oleander flowers",
+    "crop | Openverse/flickr: Oleander flowers"
    ]
   }
  ],
  "hibiscus": [
+  {
+   "title": "Openverse/flickr: Hibiscus syriacus 7/2021 Rose of Sharon-",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.995,
+   "cut": 0.147,
+   "q": 0.4,
+   "seg": 0.04,
+   "total": 0.316
+  },
+  {
+   "title": "Openverse/flickr: Hibiscus syriacus 'Purple Pillar' 3/2022 Rose of Sharon U2--",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.009,
+   "q": 0.4,
+   "seg": 0.31,
+   "total": 0.329
+  },
+  {
+   "title": "Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 7/2022 Rose of Sharon T3-",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.98,
+   "cut": 0.72,
+   "q": 0.75,
+   "seg": 0.48,
+   "total": 0.71
+  },
   {
    "title": "File:Hibiscus rosa-sinensis plant 1.jpg",
    "tier": "habit",
@@ -1279,6 +1409,16 @@
    "q": 1.0,
    "seg": 0.67,
    "total": 0.539
+  },
+  {
+   "title": "Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 4/2022 Rose of Sharon u2-",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.978,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
    "title": "File:Hibiscus rosa sinensis-19-yercaud-salem-India.jpg",
@@ -1291,34 +1431,14 @@
    "total": 0.662
   },
   {
-   "title": "File:Hibiscus rosa-sinensis (241).jpg",
-   "tier": "habit",
-   "meth": "crop",
-   "clip": 0.953,
-   "cut": 0.099,
-   "q": 1.0,
-   "seg": 0.91,
-   "total": 0.627
-  },
-  {
    "title": "File:Bunga Sepatu Liar.png",
    "tier": "png",
    "meth": "full",
-   "clip": 0.945,
+   "clip": 0.944,
    "cut": 0.083,
    "q": 0.4,
    "seg": 0.66,
    "total": 0.496
-  },
-  {
-   "title": "File:Hibiscus rosa sinensis-15-yercaud-salem-India.JPG",
-   "tier": "habit",
-   "meth": "crop",
-   "clip": 0.929,
-   "cut": 0.137,
-   "q": 1.0,
-   "seg": 0.91,
-   "total": 0.639
   },
   {
    "title": "File:Hibiscus Rosa-Sinensis from side in pot.jpg",
@@ -1331,49 +1451,49 @@
    "total": 0.868
   },
   {
-   "title": "File:Hibiscus rosa-sinensis 'Orange'.png",
-   "tier": "png",
-   "meth": "crop",
-   "clip": 0.86,
-   "cut": 0.059,
-   "q": 0.96,
-   "seg": 0.94,
-   "total": 0.654
+   "title": "Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 23W36 Rose of Sharon u2",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.941,
+   "cut": 0.925,
+   "q": 0.45,
+   "seg": 0.46,
+   "total": 0.717
   },
   {
-   "title": "File:The Hibiscus.png",
-   "tier": "png",
+   "title": "Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 3/2022 Rose of Sharon T3-",
+   "tier": "ov",
    "meth": null,
-   "clip": 0.71,
+   "clip": 0.854,
    "cut": 0,
    "q": 0,
    "seg": 0,
    "total": 0
   },
   {
-   "title": "File:Hibiscus rosa-sinensis flower in private Austrian garden on 2016-03-20.png",
-   "tier": "png",
+   "title": "Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 'MINDOUR1' 9/2021 Rose of Sharon-",
+   "tier": "ov",
    "meth": "full",
-   "clip": 0.687,
-   "cut": 0.523,
+   "clip": 0.616,
+   "cut": 0.888,
    "q": 1.0,
-   "seg": 0.92,
-   "total": 0.806
+   "seg": 0.96,
+   "total": 0.882
   },
   {
    "sheet": [
+    "crop | Openverse/flickr: Hibiscus syriacus 7/2021 Rose of Sharon-",
+    "full | Openverse/flickr: Hibiscus syriacus 'Purple Pillar' 3/2022 Rose of Sharon U2--",
+    "full | Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 7/2022 Rose of Sharon T3-",
+    "crop | Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 7/2022 Rose of Sharon T3-",
     "full | File:Hibiscus rosa-sinensis plant 1.jpg",
     "crop | File:Hibiscus rosa-sinensis plant 1.jpg",
     "full | File:Hibiscus rosa sinensis-19-yercaud-salem-India.jpg",
-    "full | File:Hibiscus rosa-sinensis (241).jpg",
-    "crop | File:Hibiscus rosa-sinensis (241).jpg",
     "full | File:Bunga Sepatu Liar.png",
-    "full | File:Hibiscus rosa sinensis-15-yercaud-salem-India.JPG",
-    "crop | File:Hibiscus rosa sinensis-15-yercaud-salem-India.JPG",
     "full | File:Hibiscus Rosa-Sinensis from side in pot.jpg",
-    "full | File:Hibiscus rosa-sinensis 'Orange'.png",
-    "crop | File:Hibiscus rosa-sinensis 'Orange'.png",
-    "full | File:Hibiscus rosa-sinensis flower in private Austrian garden on 2016-03-20.png"
+    "full | Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 23W36 Rose of Sharon u2",
+    "crop | Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 23W36 Rose of Sharon u2",
+    "full | Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 'MINDOUR1' 9/2021 Rose of Sharon-"
    ]
   }
  ],
