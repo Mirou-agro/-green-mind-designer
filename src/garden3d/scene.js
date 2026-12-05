@@ -71,10 +71,15 @@ export function createScene(host) {
     ortho.left = -hw; ortho.right = hw; ortho.top = hh; ortho.bottom = -hh; ortho.zoom = 1; ortho.updateProjectionMatrix();
     const cx = S.plot.w / 2, cz = S.plot.d / 2; ortho.position.set(cx, 200, cz + 0.001); controls.target.set(cx, 0, cz); S.dirty = true;
   };
-  S.view = (kind) => {
+  S.view = (kind, opt = {}) => {
     const cx = S.plot.w / 2, cz = S.plot.d / 2, D = Math.max(S.plot.w, S.plot.d);
     if (S.plan) S.setPlan(false);
-    if (kind === 'eye') { persp.position.set(cx + S.plot.w * 0.18, 1.7, S.plot.d - Math.min(1.5, S.plot.d * 0.1)); controls.target.set(cx - S.plot.w * 0.05, 1.5, cz - S.plot.d * 0.15); }
+    if (kind === 'eye') {
+      // زاوية الزائر: من ركن الحديقة الأبعد عن المبنى، بنظرة قطرية نحو وسطها
+      const c = opt.eye || [cx + S.plot.w * 0.3, S.plot.d * 0.93];
+      const [tx, tz] = opt.look || [c[0] + (cx - c[0]) * 1.15, c[1] + (cz - c[1]) * 1.15];
+      persp.position.set(c[0], 1.65, c[1]); controls.target.set(tx, 1.1, tz);
+    }
     else if (kind === 'top') { persp.position.set(cx, D * 1.3, cz + D * 0.35); controls.target.set(cx, 0, cz); }
     else { persp.position.set(cx + D * 0.55, D * 0.55, cz + D * 0.95); controls.target.set(cx, 0, cz); }
     controls.update(); S.dirty = true;

@@ -25,12 +25,12 @@ export async function loadCatalog() {
   BY = {}; PLANTS.forEach((p) => (BY[p.id] = p));
   return PLANTS;
 }
-export const realCount = () => PLANTS.filter((p) => p.real).length;
+export const realCount = () => PLANTS.filter((p) => p.real && !p.hide).length;
 
 const norm = (s) => String(s || '').replace(/[ً-ٟـ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').toLowerCase();
 export function search(q, cat, use) {
   const n = norm(q);
-  const list = PLANTS.filter((p) => (use === 'photo' || p.cat !== 'decor') && (cat === 'all' || !cat || p.cat === cat) && (!n || norm(p.ar).includes(n) || norm(p.fr).includes(n) || norm(p.sci).includes(n)));
+  const list = PLANTS.filter((p) => !p.hide && (use === 'photo' || p.cat !== 'decor') && (cat === 'all' || !cat || p.cat === cat) && (!n || norm(p.ar).includes(n) || norm(p.fr).includes(n) || norm(p.sci).includes(n)));
   if (use === 'farm') list.sort((a, b) => (b.use.includes('farm') ? 1 : 0) - (a.use.includes('farm') ? 1 : 0));
   return list;
 }

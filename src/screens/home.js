@@ -19,7 +19,7 @@ export async function Home(root, { go }) {
     <section><div class="sec-h"><h2>قوالب جاهزة</h2><small>ابدأ من تصميم مكتمل وعدّله</small></div>
       <div class="hscroll">${TEMPLATES.map((t) => { const ps = [...new Set(t.f().items.filter((i) => i.t === 'plant').map((i) => i.key))].slice(0, 4).map(plantDef).filter(Boolean); return `<button class="tcard" data-tpl="${t.k}"><span class="tpics">${ps.map((p) => `<img src="${thumbSrc(p)}" alt="">`).join('')}</span><b>${esc(t.n)}</b><small>${esc(t.s)}</small><i class="tag">${t.kind === 'farm' ? 'مزرعة' : 'حديقة'}</i></button>`; }).join('')}</div></section>
     <section><div class="sec-h"><h2>مشاريعي</h2></div><div class="plist"></div></section>
-    <section><button class="libcard" data-go="library"><span class="lpics">${['olive', 'tulip', 'strelitzia'].map(plantDef).filter(Boolean).map((p) => `<img src="${thumbSrc(p)}" alt="">`).join('')}</span><span><b>موسوعة النباتات</b><small>${plants().filter((p) => p.cat !== 'decor').length} نبتة بصور حقيقية ومعلومات الزراعة</small></span>${I.back}</button></section>
+    <section><button class="libcard" data-go="library"><span class="lpics">${['olive', 'tulip', 'strelitzia'].map(plantDef).filter(Boolean).map((p) => `<img src="${thumbSrc(p)}" alt="">`).join('')}</span><span><b>موسوعة النباتات</b><small>${plants().filter((p) => p.cat !== 'decor' && !p.hide).length} نبتة بصور حقيقية ومعلومات الزراعة</small></span>${I.back}</button></section>
     <footer><button class="link" data-go="credits">حقوق الصور والقوام</button><span>Green Mind DZ — الجزائر</span></footer>
   </div>`);
   root.appendChild(el);

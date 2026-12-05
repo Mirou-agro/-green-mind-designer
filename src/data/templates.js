@@ -29,7 +29,7 @@ export const TEMPLATES = [
     I.push(O('fountain', 7, 9.8), O('bench', 13.7, 10.6), O('pot', 4.6, 8.3, { plant: 'geranium' }), O('pot', 11.6, 8.2, { plant: 'lemon', s: 1.4 }), O('rock', 1.6, 10.6));
     I.push(P('olive', 3.2, 9.8), P('cypress', 0.9, 1), P('cypress', 15.1, 1), P('cypress', 0.9, 4.2, { s: 0.8 }), P('cypress', 15.1, 4.2, { s: 0.8 }));
     [5.2, 6.1, 7.9, 8.8].forEach((x) => I.push(P('rosemary', x, 11.3)));
-    I.push(P('lavender', 9.8, 11.2), P('lavender', 10.5, 11.4), P('agave', 14.6, 8.6), P('dwarf_palm', 1.6, 8.4), P('myrtle', 6, 8.1), P('oleander', 15.2, 11.2));
+    I.push(P('lavender', 9.8, 11.2), P('lavender', 10.5, 11.4), P('agave', 14.6, 8.6), P('dwarf_palm', 1.6, 8.4), P('boxwood', 6, 8.1, { s: 0.8 }), P('oleander', 15.2, 11.2));
     return proj('حديقة متوسطية', 'garden', 16, 12, I);
   } },
   { k: 'patio', n: 'فناء صغير (حوش)', s: '9×7 م · بلاط فخاري، أصص، جهنمية، جلسة', kind: 'garden', f: () => {

@@ -83,6 +83,47 @@ export async function Garden3D(root, { project, go }) {
   function restore() { P.items = JSON.parse(hist[hi]); if (sel && !find(sel)) sel = null; sync(); updUndo(); scheduleSave(); }
   const updUndo = () => { $('[data-a=undo]').disabled = hi <= 0; $('[data-a=redo]').disabled = hi >= hist.length - 1; };
   const find = (id) => P.items.find((i) => i.id === id);
+  const BIG = ['villa', 'house', 'barn', 'shadehouse', 'tunnel', 'shed'];
+  // أفضل مكان للزائر: نقطة على حافة الحديقة بعيدة عن الأشجار والمباني، تطل على وسطها
+  const eyeSpot = () => {
+    const W = P.plot.w, D = P.plot.d, cx = W / 2, cz = D / 2, mb = mainBuilding();
+    const box = new THREE.Box3();
+    const solid = P.items.filter((i) => i.t === 'plant' || i.t === 'obj').map((i) => {
+      const o = objs.get(i.id), big = i.t === 'obj' && BIG.includes(i.key);
+      if (i.t === 'plant') { const pd = plantDef(i.key), r = Math.max(0.3, ((pd && pd.w) || 1.2) * (i.s || 1) * 0.42); return [i.x - r, i.z - r, i.x + r, i.z + r, false]; }
+      if (o) { box.setFromObject(o.g); if (!box.isEmpty()) return [box.min.x, box.min.z, box.max.x, box.max.z, big]; }
+      return [i.x - 0.7, i.z - 0.7, i.x + 0.7, i.z + 0.7, big];
+    });
+    const bigBox = solid.filter((b) => b[4]).sort((a, b) => (b[2] - b[0]) * (b[3] - b[1]) - (a[2] - a[0]) * (a[3] - a[1]))[0];
+    const distBox = (px, pz, [x0, z0, x1, z1]) => Math.hypot(Math.max(x0 - px, 0, px - x1), Math.max(z0 - pz, 0, pz - z1));
+    const hit = (x, z) => solid.find(([x0, z0, x1, z1]) => x > x0 && x < x1 && z > z0 && z < z1);
+    const inside = (x, z) => !!hit(x, z);
+    // المبنى الرئيسي على بعد كافٍ خلفية جميلة للمشهد، لا عائق
+    const viewLen = (px, pz, dx, dz) => {
+      for (let t = 0.6; t < 16; t += 0.4) {
+        const x = px + dx * t, z = pz + dz * t;
+        if (x < 0 || z < 0 || x > W || z > D) return t;
+        if (hit(x, z)) return t;
+      }
+      return 16;
+    };
+    // أطول خط رؤية مفتوح داخل الحديقة (المباني والأشجار تحجبه)، من نقطة لها مساحة حولها
+    let best = null;
+    for (let px = 0.9; px <= W - 0.9; px += 0.8) for (let pz = 0.9; pz <= D - 0.9; pz += 0.8) {
+      if (inside(px, pz)) continue;
+      const clear = solid.reduce((a, b) => Math.min(a, distBox(px, pz, b)), 9);
+      if (clear < 0.9) continue;
+      for (let j = 0; j < 16; j++) {
+        const an = j * Math.PI / 8, dx = Math.cos(an), dz = Math.sin(an), L = viewLen(px, pz, dx, dz);
+        const score = Math.min(L, 14) * 0.8 + Math.min(clear, 3) * 1.5 + (bigBox ? Math.min(distBox(px, pz, bigBox), 3) * 0.5 : 0);
+        if (!best || score > best.score) best = { score, x: px, z: pz, dir: { dx, dz, L } };
+      }
+    }
+    if (!best) return {};
+    const L = Math.min(best.dir.L, 9);
+    return { eye: [best.x, best.z], look: [best.x + best.dir.dx * L, best.z + best.dir.dz * L] };
+  };
+  const mainBuilding = () => { const b = P.items.filter((i) => i.t === 'obj' && BIG.includes(i.key)).sort((x, y) => BIG.indexOf(x.key) - BIG.indexOf(y.key))[0]; return b ? [b.x, b.z] : null; };
   function scheduleSave() { clearTimeout(saveT); saveT = setTimeout(() => saveProject(P), 1200); }
 
   /* ---------- مساعدات المخطط: حدود الأرض والشبكة ---------- */
@@ -362,7 +403,7 @@ export async function Garden3D(root, { project, go }) {
     else if (a === 'menu') menu();
     else if (a === 'cam-iso') { S.view('iso'); setPlan(false); }
     else if (a === 'cam-top') { S.view('top'); setPlan(false); }
-    else if (a === 'cam-eye') { S.view('eye'); setPlan(false); }
+    else if (a === 'cam-eye') { S.view('eye', eyeSpot()); setPlan(false); }
     else if (a === 'tour') tour();
     else if (a === 'lib-plants') plantsSheet(addPlant);
     else if (a === 'lib-surf') surfSheet();
