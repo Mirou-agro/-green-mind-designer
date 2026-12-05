@@ -39,4 +39,4 @@ computing gzip size...
 [2mdist/[22m[2massets/[22m[36mphoto-KCr2r0Jt.js                          [39m[1m[2m 12.21 kB[22m[1m[22m[2m │ gzip:   5.16 kB[22m
 [2mdist/[22m[2massets/[22m[36mindex-zWErPQB1.js                          [39m[1m[2m 48.44 kB[22m[1m[22m[2m │ gzip:  15.79 kB[22m
 [2mdist/[22m[2massets/[22m[36mdesigner-9HGS-G56.js                       [39m[1m[2m611.21 kB[22m[1m[22m[2m │ gzip: 165.81 kB[22m
-[32m✓ built in 1.38s[39m
+[32m✓ built in 1.22s[39m
