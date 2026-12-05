@@ -455,6 +455,8 @@ def build_plants(only=None, shard=None):
                 for meth, rgba, Hm in variants:
                     q, bbox = quality(rgba)
                     if not bbox: continue
+                    if (bbox[3] - bbox[1]) < 360 and p["cat"] != "decor" and not c.get("pinned"):
+                        log(f"   [{c['tier']}/{meth}] skipped: low resolution ({bbox[2] - bbox[0]}x{bbox[3] - bbox[1]}) {c['title'][:60]}"); continue
                     sat = colourfulness(rgba)
                     if p["cat"] != "decor" and sat < 0.12:
                         log(f"   [{c['tier']}/{meth}] skipped: grey or empty cut sat={sat:.2f} {c['title'][:60]}"); continue
