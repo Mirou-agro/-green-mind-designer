@@ -168,8 +168,9 @@ def clip():
         try:
             import torch, open_clip
             torch.set_num_threads(max(1, os.cpu_count() or 2))
-            m, _, pre = open_clip.create_model_and_transforms("ViT-B-32", pretrained="laion2b_s34b_b79k")
-            m.eval(); CLIP = (torch, m, pre, open_clip.get_tokenizer("ViT-B-32"))
+            arch, tag = os.environ.get("CLIP_MODEL", "ViT-L-14:laion2b_s32b_b82k").split(":")
+            m, _, pre = open_clip.create_model_and_transforms(arch, pretrained=tag)
+            m.eval(); CLIP = (torch, m, pre, open_clip.get_tokenizer(arch)); log("[clip]", arch, tag)
             log("[clip] model ready")
         except Exception as e:
             log("[clip] unavailable:", e); CLIP = False
@@ -266,7 +267,7 @@ def heatmap(img, prompts):
     hm = Image.fromarray((h * 255).clip(0, 255).astype("uint8")).resize(rgb.size, Image.BILINEAR)
     return np.asarray(hm, dtype="float32") / 255.0
 
-def _thr(H): return max(0.22, 0.5 * float(H.max()))
+def _thr(H): return max(0.06, 0.45 * float(H.max()))
 
 def seg_agree(rgba, H):
     """F1 between the cut-out alpha and the CLIPSeg 'plant' region (1 = the cut is exactly the plant)."""
@@ -292,10 +293,10 @@ def seg_box(H, size):
 
 def seg_gate(rgba, H):
     """Keep only the parts of the cut-out that lie inside (a generous margin around) the plant region."""
-    if H is None: return rgba
+    if H is None or float(H.max()) < 0.12: return rgba
     import numpy as np
     from scipy import ndimage
-    g = H >= _thr(H) * 0.7
+    g = H >= _thr(H) * 0.6
     it = max(4, int(0.035 * max(rgba.size)))
     g = ndimage.binary_dilation(g, iterations=it)
     gate = Image.fromarray((g * 255).astype("uint8")).filter(ImageFilter.GaussianBlur(it / 3))
@@ -405,8 +406,11 @@ def build_plants(only=None):
                     variants.append(("alpha", direct, None))
                 else:
                     rgb = big.convert("RGB"); H = heatmap(rgb, seg_prompts(p))
-                    full = seg_gate(cutout(rgb), H); g_full = seg_agree(full, H)
+                    raw = cutout(rgb); full = seg_gate(raw, H); g_full = seg_agree(full, H)
                     variants.append(("full", full, H))
+                    import numpy as np
+                    ma, mf = float(np.asarray(raw.getchannel("A")).sum()), float(np.asarray(full.getchannel("A")).sum())
+                    if ma > 0 and mf < 0.5 * ma: variants.append(("raw", raw, H))
                     if H is not None and g_full < 0.62:
                         box = seg_box(H, rgb.size)
                         if box:
@@ -417,7 +421,7 @@ def build_plants(only=None):
                     if not bbox: continue
                     sat = colourfulness(rgba)
                     if p["cat"] != "decor" and sat < 0.12:
-                        log(f"   [{c['tier']}/{meth}] skipped: no colour (drawing?) sat={sat:.2f} {c['title'][:60]}"); continue
+                        log(f"   [{c['tier']}/{meth}] skipped: grey or empty cut sat={sat:.2f} {c['title'][:60]}"); continue
                     g = seg_agree(rgba, Hm) if Hm is not None else (0.75 if meth == "alpha" else 0.5)
                     cut = finish(rgba, bbox)
                     c2 = clip_rank([on_white(cut)], pos_prompts(p, 2), neg2)[0]
@@ -426,7 +430,7 @@ def build_plants(only=None):
                     log(f"   [{c['tier']}/{meth}] clip={c['clip']:.2f} cut={c2:.2f} q={q:.2f} seg={g:.2f} total={total:.2f} {c['title'][:64]}")
                     rows.append((cut, f"{total:.2f} {meth} {c['title'][5:26]}")); sheet_titles.append(f"{meth} | {c['title']}")
                     if total > c.get("total", -1): c.update({"q": q, "clip2": c2, "seg": g, "total": total, "meth": meth})
-                    ok = c.get("pinned") or (q >= 0.3 and c2 >= 0.45 and g >= 0.35)
+                    ok = c.get("pinned") or (q >= 0.3 and c2 >= 0.5 and g >= 0.3)
                     if ok and (best is None or total > best[0]): best = (total, cut, c)
             except Exception as e:
                 log("   cand failed", c["title"][:60], e)
