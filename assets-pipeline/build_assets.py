@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Green Mind Designer — asset pipeline v2 (runs in GitHub Actions).
+"""Green Mind Designer — asset pipeline v3 (runs in GitHub Actions).
 
 Real plant photos
   1. Collects ~40 freely licensed candidate photos per plant from Wikimedia Commons.
@@ -70,32 +70,47 @@ def commons_file(title, width=360):
     except Exception as e:
         log("  file lookup failed", title, e); return []
 
-def to_cand(p, rank, qi):
+def to_cand(p, rank, qi, tier="habit"):
     if not p.get("imageinfo"): return None
     ii = p["imageinfo"][0]; em = ii.get("extmetadata", {})
     lic = (em.get("LicenseShortName", {}) or {}).get("value", "").strip()
     t = p.get("title", "")
     if ii.get("mime") not in ("image/jpeg", "image/png", "image/webp"): return None
-    if ii.get("width", 0) < 700 or ii.get("height", 0) < 600: return None
+    mw, mh = (380, 380) if ii.get("mime") == "image/png" else (700, 600)
+    if ii.get("width", 0) < mw or ii.get("height", 0) < mh: return None
     if not OK_LIC.match(lic) or re.search(r"\b(nc|nd)\b", lic, re.I): return None
     if NEG.search(t): return None
     return {"title": t, "thumb": ii.get("thumburl") or ii.get("url"), "page": ii.get("descriptionurl"),
             "license": lic, "author": strip_html((em.get("Artist", {}) or {}).get("value", "")) or "Wikimedia Commons",
-            "rank": rank + qi * 3}
+            "rank": rank + qi * 3, "tier": tier, "mime": ii.get("mime"), "w": ii.get("width", 0)}
 
-def gather(p, cap=42):
+SMALL = ("flower", "bulb", "veg", "succulent", "grass")
+def tier_queries(p):
+    sci, en = p["sci"], p["en"]
+    png = [f'"{sci}" filemime:image/png', f'{en} filemime:image/png']
+    white = [f'{sci} "white background"', f'{en} "white background"', f'{en} isolated', f'{sci} isolated']
+    if p["cat"] in SMALL or p["cat"] in ("shrub", "climber"): white += [f'{en} pot', f'{sci} pot']
+    if p["cat"] == "decor": png, white = [f'{en} filemime:image/png'], [f'{en} isolated', f'{en} "white background"']
+    return [("png", q) for q in png] + [("white", q) for q in white] + [("habit", q) for q in (p.get("q") or [sci])]
+
+def gather(p, cap=60):
     seen, out = set(), []
     if p.get("pick"):
-        for pg in commons_file(p["pick"]):
-            c = to_cand(pg, 0, 0)
-            if c: c["pinned"] = True; out.append(c); seen.add(c["title"])
-    for qi, q in enumerate(p.get("q") or [p["sci"]]):
-        for pg in sorted(commons_search(q), key=lambda x: x.get("index", 99)):
+        picks = p["pick"] if isinstance(p["pick"], list) else [p["pick"]]
+        for t in picks:
+            for pg in commons_file(t):
+                c = to_cand(pg, 0, 0, "pick")
+                if c: c["pinned"] = True; out.append(c); seen.add(c["title"])
+    per = {"png": 0, "white": 0, "habit": 0}
+    for qi, (tier, q) in enumerate(tier_queries(p)):
+        if per[tier] >= {"png": 14, "white": 16, "habit": 30}[tier]: continue
+        for pg in sorted(commons_search(q, limit=16), key=lambda x: x.get("index", 99)):
             if pg.get("title") in seen: continue
-            c = to_cand(pg, pg.get("index", 20), qi)
-            if c: seen.add(c["title"]); out.append(c)
+            c = to_cand(pg, pg.get("index", 20), 0, tier)
+            if c: seen.add(c["title"]); out.append(c); per[tier] += 1
+        time.sleep(0.25)
         if len(out) >= cap: break
-        time.sleep(0.3)
+    log(f"   candidates: {per} (+pick {sum(1 for c in out if c.get('pinned'))})")
     return out[:cap]
 
 # ---------------- CLIP ----------------
@@ -117,19 +132,29 @@ NEG_PROMPTS = ["a close-up photo of a single flower", "a close-up photo of fruit
                "a close-up photo of leaves", "a photo of seeds", "a diagram or chart", "a drawing or illustration",
                "a photo of a building", "a photo of an insect", "a photo of an animal", "a photo of a forest with many trees",
                "a botanical herbarium specimen", "a photo of a street", "a photo of food", "a photo of tree bark",
-               "a photo of a person"]
+               "a photo of a person", "a cartoon or clip art", "a 3D computer render", "a photo of a garden with many different plants"]
 
-def pos_prompts(p):
-    en = p["en"]; cat = p["cat"]
-    base = [f"a photo of a whole {en}", f"a {en} standing alone, full view from the ground to the top",
-            f"a {en} isolated on a plain background"]
-    if cat in ("flower", "bulb", "veg", "succulent", "grass"):
-        base += [f"a {en} in a pot", f"a {en} growing in a garden bed, whole plant"]
-    if cat in ("shrub", "hedge", "climber"):
-        base += [f"a {en} in a garden, whole plant", f"a potted {en}"]
+import re as _re
+def base_name(p):
+    b = _re.sub(r"\b(tree|trees|plant|plants|bush|shrub|with (blue |purple )?flowers|clump of|conifer|cactus)\b", "", p["en"])
+    return _re.sub(r"\s+", " ", b).strip() or p["en"]
+def species_negs(p):
+    b = base_name(p)
+    return [f"a close-up photo of {b} flowers", f"a close-up photo of {b} fruit", f"a close-up photo of {b} leaves",
+            f"a single {b} flower", f"a cut branch of {b}", f"a pile of {b} fruits", f"a bouquet of {b} in a vase"]
+def pos_prompts(p, stage=1):
+    en, cat, b = p["en"], p["cat"], base_name(p)
     if cat == "decor":
-        base = [f"a photo of a {en}", f"a {en} isolated on a white background"]
-    return base
+        return [f"a photo of a {en}", f"a {en} isolated on a white background"]
+    if stage == 2:
+        ps = [f"an entire {en} on a white background", f"a whole {en}, nothing cut off"]
+        if cat in SMALL: ps += [f"{b} plants with stems and leaves", f"a potted {b} plant"]
+        return ps
+    ps = [f"a photo of an entire {en}, from the ground to the top", f"a single {en} standing alone in an open space"]
+    if cat in ("tree", "fruit", "palm", "conifer"): ps += [f"a {en} isolated against the sky", f"a young {en} in a garden"]
+    elif cat in SMALL: ps += [f"a potted {b} plant", f"a clump of {b} plants growing in a garden bed"]
+    else: ps += [f"a {en} in a garden, whole plant visible", f"a potted {en}"]
+    return ps
 
 def clip_rank(images, pos, neg):
     C = clip()
@@ -151,10 +176,96 @@ def cutout(img):
     global _session
     from rembg import remove, new_session
     if _session is None:
-        _session = new_session(os.environ.get("REMBG_MODEL", "isnet-general-use"))
+        for name in (os.environ.get("REMBG_MODEL", "isnet-general-use"), "u2net"):
+            try:
+                _session = new_session(name); log("[rembg] model", name); break
+            except Exception as e:
+                log("[rembg] cannot load", name, e)
     rgba = remove(img.convert("RGB"), session=_session, post_process_mask=True)
     rgba.putalpha(rgba.getchannel("A").point(lambda v: 0 if v < 24 else v))
     return rgba
+
+# ---------------- CLIPSeg (text-guided mask: where is the plant?) ----------------
+SEG = None
+def seg_model():
+    global SEG
+    if SEG is None:
+        try:
+            import torch
+            from transformers import CLIPSegProcessor, CLIPSegForImageSegmentation
+            name = "CIDAS/clipseg-rd64-refined"
+            SEG = (torch, CLIPSegProcessor.from_pretrained(name), CLIPSegForImageSegmentation.from_pretrained(name).eval())
+            log("[clipseg] model ready")
+        except Exception as e:
+            log("[clipseg] unavailable:", e); SEG = False
+    return SEG
+
+def seg_prompts(p):
+    if p["cat"] == "decor": return [f"a {p['en']}"]
+    if p["cat"] in ("tree", "fruit", "palm", "conifer"): return [f"a {p['en']}", "a tree"]
+    return [f"a {p['en']}", f"{base_name(p)} plant"]
+
+def heatmap(img, prompts):
+    M = seg_model()
+    if not M: return None
+    import numpy as np
+    torch, proc, model = M
+    rgb = img.convert("RGB")
+    with torch.no_grad():
+        inp = proc(text=prompts, images=[rgb] * len(prompts), padding=True, return_tensors="pt")
+        lg = model(**inp).logits
+    if lg.ndim == 2: lg = lg[None]
+    h = torch.sigmoid(lg).mean(0).numpy()
+    hm = Image.fromarray((h * 255).clip(0, 255).astype("uint8")).resize(rgb.size, Image.BILINEAR)
+    return np.asarray(hm, dtype="float32") / 255.0
+
+def _thr(H): return max(0.22, 0.5 * float(H.max()))
+
+def seg_agree(rgba, H):
+    """F1 between the cut-out alpha and the CLIPSeg 'plant' region (1 = the cut is exactly the plant)."""
+    if H is None: return 0.5
+    import numpy as np
+    A = np.asarray(rgba.getchannel("A"), dtype="float32") / 255.0
+    Hb = (H >= _thr(H)).astype("float32"); inter = (A * Hb).sum()
+    prec = inter / (A.sum() + 1e-6); rec = inter / (Hb.sum() + 1e-6)
+    return float(2 * prec * rec / (prec + rec + 1e-6))
+
+def seg_box(H, size):
+    import numpy as np
+    from scipy import ndimage
+    m = H >= _thr(H); lab, n = ndimage.label(m)
+    if n == 0: return None
+    sizes = ndimage.sum(m, lab, range(1, n + 1)); k = int(np.argmax(sizes)) + 1
+    ys, xs = np.where(lab == k); w, h = size
+    x0, x1, y0, y1 = int(xs.min()), int(xs.max()), int(ys.min()), int(ys.max())
+    px, py = int(0.1 * (x1 - x0)) + 10, int(0.08 * (y1 - y0)) + 10
+    box = (max(0, x0 - px), max(0, y0 - py), min(w, x1 + px), min(h, y1 + py))
+    if (box[2] - box[0]) * (box[3] - box[1]) > 0.9 * w * h or (box[2] - box[0]) < 120 or (box[3] - box[1]) < 120: return None
+    return box
+
+def seg_gate(rgba, H):
+    """Keep only the parts of the cut-out that lie inside (a generous margin around) the plant region."""
+    if H is None: return rgba
+    import numpy as np
+    from scipy import ndimage
+    g = H >= _thr(H) * 0.7
+    it = max(4, int(0.035 * max(rgba.size)))
+    g = ndimage.binary_dilation(g, iterations=it)
+    gate = Image.fromarray((g * 255).astype("uint8")).filter(ImageFilter.GaussianBlur(it / 3))
+    out = rgba.copy(); a = Image.fromarray((np.asarray(rgba.getchannel("A"), dtype="float32") * np.asarray(gate, dtype="float32") / 255.0).astype("uint8"))
+    out.putalpha(a.point(lambda v: 0 if v < 24 else v)); return out
+
+def alpha_cut(im):
+    """A PNG that is already a cut-out (transparent background)."""
+    if im.mode not in ("RGBA", "LA") and not (im.mode == "P" and "transparency" in im.info): return None
+    rgba = im.convert("RGBA"); hist = rgba.getchannel("A").histogram(); n = float(sum(hist))
+    clear, solid = sum(hist[:16]) / n, sum(hist[240:]) / n
+    if 0.12 <= clear <= 0.93 and solid >= 0.05:
+        rgba.putalpha(rgba.getchannel("A").point(lambda v: 0 if v < 16 else v)); return rgba
+    return None
+
+def flat(im):
+    return on_white(im.convert("RGBA")) if im.mode in ("RGBA", "LA", "P") else im.convert("RGB")
 
 def quality(rgba):
     w, h = rgba.size; a = rgba.getchannel("A")
@@ -185,10 +296,11 @@ def on_white(rgba):
     bg = Image.new("RGB", rgba.size, (255, 255, 255)); bg.paste(rgba, (0, 0), rgba); return bg
 
 def sheet(pid, rows):
-    cell = 210; im = Image.new("RGB", (cell * max(1, len(rows)), cell + 46), (238, 242, 234)); d = ImageDraw.Draw(im)
+    cell, cols = 210, 6; nr = (len(rows) + cols - 1) // cols
+    im = Image.new("RGB", (cell * min(cols, max(1, len(rows))), nr * (cell + 46)), (238, 242, 234)); d = ImageDraw.Draw(im)
     for i, (cut, label) in enumerate(rows):
-        c = cut.copy(); c.thumbnail((cell - 12, cell - 12)); x = i * cell
-        im.paste(c, (x + (cell - c.width) // 2, cell - c.height - 4), c); d.text((x + 6, cell + 4), label[:34], fill=(20, 40, 20)); d.text((x + 6, cell + 22), f"#{i}", fill=(120, 30, 30))
+        c = cut.copy(); c.thumbnail((cell - 12, cell - 12)); x, y = (i % cols) * cell, (i // cols) * (cell + 46)
+        im.paste(c, (x + (cell - c.width) // 2, y + cell - c.height - 4), c); d.text((x + 6, y + cell + 4), label[:34], fill=(20, 40, 20)); d.text((x + 6, y + cell + 22), f"#{i}", fill=(120, 30, 30))
     im.save(CAND / f"{pid}.jpg", quality=80)
 
 def build_plants(only=None):
@@ -219,27 +331,48 @@ def build_plants(only=None):
             log("   !! no candidates for", pid)
             if keep: out.append(prev[pid])
             continue
-        pos = pos_prompts(p)
-        sc = clip_rank([t[1] for t in thumbs], pos, NEG_PROMPTS)
-        for (c, _), s in zip(thumbs, sc):
-            c["clip"] = s + (5 if c.get("pinned") else 0) - c["rank"] * 0.004
-        ranked = sorted([t[0] for t in thumbs], key=lambda c: -c["clip"])[:5]
-        rows, best = [], None
+        negs = species_negs(p) + NEG_PROMPTS if p["cat"] != "decor" else NEG_PROMPTS
+        sc = clip_rank([flat(t[1]) for t in thumbs], pos_prompts(p, 1), negs)
+        for (c, _), s_ in zip(thumbs, sc):
+            c["clip"] = s_ + (5 if c.get("pinned") else 0) - c["rank"] * 0.002
+        allc = sorted([t[0] for t in thumbs], key=lambda c: -c["clip"])
+        ranked = allc[:6]
+        ranked += [c for c in allc if c["tier"] in ("png", "white") and c not in ranked and c["clip"] >= 0.35][:3]
+        rows, best, sheet_titles = [], None, []
+        neg2 = negs + ["a blurry fragment", "an empty white image", "a cut-out of a landscape", "a cut-out of a chair or a lamp post"]
         for c in ranked:
             try:
-                big = Image.open(io.BytesIO(get(thumb_at(c["thumb"], 1280)).content)); big.load()
-                rgba = cutout(big); q, bbox = quality(rgba)
-                if not bbox: continue
-                cut = finish(rgba, bbox)
-                c2 = clip_rank([on_white(cut)], [f"a {p['en']} on a white background", f"a whole {p['en']}"], NEG_PROMPTS + ["a blurry fragment", "an empty white image"])[0]
-                total = 0.45 * c2 + 0.3 * min(1, c["clip"]) + 0.25 * q + (10 if c.get("pinned") else 0)
-                log(f"   clip={c['clip']:.2f} cut={c2:.2f} q={q:.2f} total={total:.2f} {c['title'][:70]}")
-                rows.append((cut, f"{total:.2f} {c['title'][5:30]}"))
-                c.update({"q": q, "clip2": c2, "total": total})
-                if q >= 0.35 and (best is None or total > best[0]): best = (total, cut, c)
+                w = min(1280, c.get("w") or 1280)
+                big = Image.open(io.BytesIO(get(thumb_at(c["thumb"], w)).content)); big.load()
+                variants = []
+                direct = alpha_cut(big)
+                if direct is not None:
+                    variants.append(("alpha", direct, None))
+                else:
+                    rgb = big.convert("RGB"); H = heatmap(rgb, seg_prompts(p))
+                    full = seg_gate(cutout(rgb), H); g_full = seg_agree(full, H)
+                    variants.append(("full", full, H))
+                    if H is not None and g_full < 0.62:
+                        box = seg_box(H, rgb.size)
+                        if box:
+                            crop = seg_gate(cutout(rgb.crop(box)), H[box[1]:box[3], box[0]:box[2]])
+                            variants.append(("crop", crop, H[box[1]:box[3], box[0]:box[2]]))
+                for meth, rgba, Hm in variants:
+                    q, bbox = quality(rgba)
+                    if not bbox: continue
+                    g = seg_agree(rgba, Hm) if Hm is not None else (0.75 if meth == "alpha" else 0.5)
+                    cut = finish(rgba, bbox)
+                    c2 = clip_rank([on_white(cut)], pos_prompts(p, 2), neg2)[0]
+                    bonus = {"alpha": 0.08, "png": 0.06, "white": 0.04}.get(meth if meth == "alpha" else c["tier"], 0)
+                    total = 0.38 * c2 + 0.17 * min(1, c["clip"]) + 0.2 * q + 0.25 * g + bonus + (10 if c.get("pinned") else 0)
+                    log(f"   [{c['tier']}/{meth}] clip={c['clip']:.2f} cut={c2:.2f} q={q:.2f} seg={g:.2f} total={total:.2f} {c['title'][:64]}")
+                    rows.append((cut, f"{total:.2f} {meth} {c['title'][5:26]}")); sheet_titles.append(f"{meth} | {c['title']}")
+                    if total > c.get("total", -1): c.update({"q": q, "clip2": c2, "seg": g, "total": total, "meth": meth})
+                    ok = c.get("pinned") or (q >= 0.3 and c2 >= 0.45 and g >= 0.35)
+                    if ok and (best is None or total > best[0]): best = (total, cut, c)
             except Exception as e:
                 log("   cand failed", c["title"][:60], e)
-        candlog[pid] = [{"i": i, "title": c["title"], "clip": round(c.get("clip", 0), 3), "cut": round(c.get("clip2", 0), 3), "q": round(c.get("q", 0), 2), "total": round(c.get("total", 0), 3)} for i, c in enumerate(ranked)]
+        candlog[pid] = [{"title": c["title"], "tier": c["tier"], "meth": c.get("meth"), "clip": round(c.get("clip", 0), 3), "cut": round(c.get("clip2", 0), 3), "q": round(c.get("q", 0), 2), "seg": round(c.get("seg", 0), 2), "total": round(c.get("total", 0), 3)} for c in ranked] + [{"sheet": sheet_titles}]
         if rows: sheet(pid, rows)
         if not best:
             log("   !! no usable photo for", pid)
