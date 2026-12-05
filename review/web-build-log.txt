@@ -33,10 +33,10 @@ computing gzip size...
 [2mdist/[22m[2massets/[22m[32mcairo-latin-700-normal-6fcUy4Rc.woff       [39m[1m[2m 19.74 kB[22m[1m[22m
 [2mdist/[22m[2massets/[22m[32mcairo-latin-800-normal-ReWrxM5E.woff       [39m[1m[2m 19.75 kB[22m[1m[22m
 [2mdist/[22m[2massets/[22m[35mindex-CS8F6PtM.css                         [39m[1m[2m 23.59 kB[22m[1m[22m[2m │ gzip:   5.38 kB[22m
-[2mdist/[22m[2massets/[22m[36mweb-qcKd6vkL.js                            [39m[1m[2m  0.39 kB[22m[1m[22m[2m │ gzip:   0.27 kB[22m
-[2mdist/[22m[2massets/[22m[36mweb-CwHwNK1y.js                            [39m[1m[2m  8.71 kB[22m[1m[22m[2m │ gzip:   2.98 kB[22m
-[2mdist/[22m[2massets/[22m[36mbrand-YDURWIYW.js                          [39m[1m[2m 10.96 kB[22m[1m[22m[2m │ gzip:   4.71 kB[22m
-[2mdist/[22m[2massets/[22m[36mphoto-x7P4Cjj0.js                          [39m[1m[2m 12.21 kB[22m[1m[22m[2m │ gzip:   5.16 kB[22m
-[2mdist/[22m[2massets/[22m[36mindex-CxmuKdbL.js                          [39m[1m[2m 50.14 kB[22m[1m[22m[2m │ gzip:  16.60 kB[22m
-[2mdist/[22m[2massets/[22m[36mdesigner-Can0l9id.js                       [39m[1m[2m613.08 kB[22m[1m[22m[2m │ gzip: 166.58 kB[22m
-[32m✓ built in 1.65s[39m
+[2mdist/[22m[2massets/[22m[36mweb-C0LizQjJ.js                            [39m[1m[2m  0.39 kB[22m[1m[22m[2m │ gzip:   0.27 kB[22m
+[2mdist/[22m[2massets/[22m[36mweb-CBz4mNbt.js                            [39m[1m[2m  8.71 kB[22m[1m[22m[2m │ gzip:   2.98 kB[22m
+[2mdist/[22m[2massets/[22m[36mbrand-B4xAs2N7.js                          [39m[1m[2m 10.96 kB[22m[1m[22m[2m │ gzip:   4.72 kB[22m
+[2mdist/[22m[2massets/[22m[36mphoto-46UUUMiO.js                          [39m[1m[2m 12.21 kB[22m[1m[22m[2m │ gzip:   5.16 kB[22m
+[2mdist/[22m[2massets/[22m[36mindex-CakNjdZ5.js                          [39m[1m[2m 50.21 kB[22m[1m[22m[2m │ gzip:  16.66 kB[22m
+[2mdist/[22m[2massets/[22m[36mdesigner-Be6o-dCE.js                       [39m[1m[2m613.08 kB[22m[1m[22m[2m │ gzip: 166.58 kB[22m
+[32m✓ built in 1.85s[39m

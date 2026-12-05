@@ -1,9 +1,9 @@
-✔ Copying web assets from dist to android/app/src/main/assets/public in 34.15ms
-✔ Creating capacitor.config.json in android/app/src/main/assets in 590.35μs
-✔ copy android in 44.33ms
-✔ Updating Android plugins in 2.09ms
+✔ Copying web assets from dist to android/app/src/main/assets/public in 35.30ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 740.15μs
+✔ copy android in 47.25ms
+✔ Updating Android plugins in 2.60ms
 [info] Found 2 Capacitor plugins for android:
        @capacitor/filesystem@7.1.9
        @capacitor/share@7.0.4
-✔ update android in 32.38ms
-[info] Sync finished in 0.097s
+✔ update android in 40.85ms
+[info] Sync finished in 0.111s
