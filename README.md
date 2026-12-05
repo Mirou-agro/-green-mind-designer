@@ -18,13 +18,14 @@
 
 ## كيف يُبنى؟
 عند كل `push` على الفرع `main` يقوم GitHub Actions بما يلي:
-1. يجلب صور النباتات من **Wikimedia Commons** بتراخيص حرّة، ويقصّ خلفيتها آلياً (rembg)، ويختار أفضل صورة لكل نبتة. تُحفظ المصادر في `public/plants/plants.json`.
+1. يجلب صور النباتات من **Wikimedia Commons** و**Openverse/Flickr** بتراخيص حرّة (CC0 / CC BY / CC BY-SA)، على 8 مهام متوازية. لكل نبتة: نموذج رؤية (CLIP ViT-L-14) يرتّب الصور، وCLIPSeg يحدّد مكان النبتة في الصورة، وrembg يقصّ خلفيتها، ثم تُختار أفضل قصّة. تُحفظ المصادر في `public/plants/plants.json`.
 2. يجلب القوام من **ambientCG** والسماء من **Poly Haven** (كلاهما CC0).
 3. يبني التطبيق (Vite + three.js + Capacitor) ثم ملف APK وينشره في Releases.
 
-- **لإعادة جلب صورة نبتة معيّنة**: من تبويب Actions شغّل «Build APK» واكتب معرّفها في `only_plants` (مثلاً `olive,rose`).
-- **لإضافة نبتة**: أضف سطراً في `assets-pipeline/plants.src.json`، وأضف `[assets]` إلى رسالة الـ commit.
-- **صفحات المراجعة**: `review/plants-sheet.jpg` و`review/textures-sheet.jpg`.
+- **لإعادة جلب صورة نبتة معيّنة**: أضف `[plants=olive,rose]` إلى رسالة الـ commit، أو من تبويب Actions شغّل «Build APK» واكتب المعرّفات في `only_plants`. أضف `[review]` لتجربة الصور دون بناء APK.
+- **تثبيت صورة اخترتها بنفسك**: في `plants.src.json` أضف للنبتة `"pick": "File:اسم الملف.jpg|full"` (أو عنوان مرشّح من `review/candidates/candidates.json`). بعد `|` تأتي طريقة القص كما تظهر في صفحة المرشّحين: `full` أو `crop` أو `raw` أو `alpha`.
+- **حقول اختيارية أخرى**: `q` (عبارات بحث Commons)، `ovq` (بحث Openverse)، `avoid` (كلمات تُستبعد من العناوين)، `deep` (بحث أوسع)، `hide` (إخفاء النبتة من المكتبة إلى أن توجد لها صورة جيدة).
+- **صفحات المراجعة**: `review/plants-sheet.jpg` (كل النباتات)، و`review/candidates/<id>.jpg` (كل المرشّحين المرقّمين لكل نبتة)، و`review/textures-sheet.jpg`.
 
 ## التطوير
 ```bash
@@ -34,4 +35,4 @@ npm run build && npx cap sync android
 ```
 
 ---
-Green Mind DZ — الجزائر · صور النباتات: Wikimedia Commons (CC BY / CC BY-SA / CC0) — انظر «حقوق الصور» داخل التطبيق.
+Green Mind DZ — الجزائر · صور النباتات: Wikimedia Commons وFlickr عبر Openverse (CC BY / CC BY-SA / CC0) — انظر «حقوق الصور» داخل التطبيق.
