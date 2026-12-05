@@ -1694,26 +1694,25 @@
  ],
  "cypress": [
   {
-   "title": "Openverse/flickr: Tree",
-   "thumb": "https://live.staticflickr.com/65535/51374617507_47e4b612f5_b.jpg",
-   "page": "https://www.flickr.com/photos/184393744@N06/51374617507",
-   "license": "CC BY-SA 2.0",
-   "author": "MumblerJamie",
-   "w": 1024,
-   "mime": "image/jpeg",
+   "title": "File:Real Jardín Botánico Juan Carlos I (RPS 07-06-2014) arboreto de coníferas.png",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Real_Jard%C3%ADn_Bot%C3%A1nico_Juan_Carlos_I_%28RPS_07-06-2014%29_arboreto_de_con%C3%ADferas.png/500px-Real_Jard%C3%ADn_Bot%C3%A1nico_Juan_Carlos_I_%28RPS_07-06-2014%29_arboreto_de_con%C3%ADferas.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Jard%C3%ADn_Bot%C3%A1nico_Juan_Carlos_I_(RPS_07-06-2014)_arboreto_de_con%C3%ADferas.png",
+   "license": "CC BY-SA 3.0",
+   "author": "Raimundo Pastor",
+   "w": 2000,
+   "mime": "image/png",
    "tier": "pick",
-   "ovid": "2c285f92-4983-43a4-b0c0-e584eacd861a",
-   "meth": "crop",
-   "clip": 5.996,
-   "cut": 0.562,
-   "q": 0.75,
-   "seg": 0.38,
-   "total": 10.628
+   "ovid": null,
+   "meth": "full",
+   "clip": 5.961,
+   "cut": 0.828,
+   "q": 0.4,
+   "seg": 0.19,
+   "total": 10.612
   },
   {
    "sheet": [
-    "full | Openverse/flickr: Tree",
-    "crop | Openverse/flickr: Tree"
+    "full | File:Real Jardín Botánico Juan Carlos I (RPS 07-06-2014) arboreto de coníferas.png"
    ]
   }
  ],
