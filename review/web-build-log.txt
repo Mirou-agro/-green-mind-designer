@@ -7,7 +7,7 @@ transforming...
 [32m✓[39m 40 modules transformed.
 rendering chunks...
 computing gzip size...
-[2mdist/[22m[32mindex.html                                        [39m[1m[2m  0.58 kB[22m[1m[22m[2m │ gzip:   0.36 kB[22m
+[2mdist/[22m[32mindex.html                                        [39m[1m[2m  0.58 kB[22m[1m[22m[2m │ gzip:   0.35 kB[22m
 [2mdist/[22m[2massets/[22m[32mcairo-latin-ext-400-normal-xCL67Y2R.woff2  [39m[1m[2m  7.34 kB[22m[1m[22m
 [2mdist/[22m[2massets/[22m[32mcairo-latin-ext-800-normal-ChnkP8hn.woff2  [39m[1m[2m  7.43 kB[22m[1m[22m
 [2mdist/[22m[2massets/[22m[32mcairo-latin-ext-700-normal-Cscux539.woff2  [39m[1m[2m  7.46 kB[22m[1m[22m
@@ -33,10 +33,10 @@ computing gzip size...
 [2mdist/[22m[2massets/[22m[32mcairo-latin-700-normal-6fcUy4Rc.woff       [39m[1m[2m 19.74 kB[22m[1m[22m
 [2mdist/[22m[2massets/[22m[32mcairo-latin-800-normal-ReWrxM5E.woff       [39m[1m[2m 19.75 kB[22m[1m[22m
 [2mdist/[22m[2massets/[22m[35mindex-CS8F6PtM.css                         [39m[1m[2m 23.59 kB[22m[1m[22m[2m │ gzip:   5.38 kB[22m
-[2mdist/[22m[2massets/[22m[36mweb-B5TneXjJ.js                            [39m[1m[2m  0.39 kB[22m[1m[22m[2m │ gzip:   0.27 kB[22m
-[2mdist/[22m[2massets/[22m[36mweb-CPmP3JpL.js                            [39m[1m[2m  8.71 kB[22m[1m[22m[2m │ gzip:   2.98 kB[22m
-[2mdist/[22m[2massets/[22m[36mbrand-C15rjobD.js                          [39m[1m[2m 10.96 kB[22m[1m[22m[2m │ gzip:   4.72 kB[22m
-[2mdist/[22m[2massets/[22m[36mphoto-KCr2r0Jt.js                          [39m[1m[2m 12.21 kB[22m[1m[22m[2m │ gzip:   5.16 kB[22m
-[2mdist/[22m[2massets/[22m[36mindex-zWErPQB1.js                          [39m[1m[2m 48.44 kB[22m[1m[22m[2m │ gzip:  15.79 kB[22m
-[2mdist/[22m[2massets/[22m[36mdesigner-9HGS-G56.js                       [39m[1m[2m611.21 kB[22m[1m[22m[2m │ gzip: 165.81 kB[22m
-[32m✓ built in 1.69s[39m
+[2mdist/[22m[2massets/[22m[36mweb-qcKd6vkL.js                            [39m[1m[2m  0.39 kB[22m[1m[22m[2m │ gzip:   0.27 kB[22m
+[2mdist/[22m[2massets/[22m[36mweb-CwHwNK1y.js                            [39m[1m[2m  8.71 kB[22m[1m[22m[2m │ gzip:   2.98 kB[22m
+[2mdist/[22m[2massets/[22m[36mbrand-YDURWIYW.js                          [39m[1m[2m 10.96 kB[22m[1m[22m[2m │ gzip:   4.71 kB[22m
+[2mdist/[22m[2massets/[22m[36mphoto-x7P4Cjj0.js                          [39m[1m[2m 12.21 kB[22m[1m[22m[2m │ gzip:   5.16 kB[22m
+[2mdist/[22m[2massets/[22m[36mindex-CxmuKdbL.js                          [39m[1m[2m 50.14 kB[22m[1m[22m[2m │ gzip:  16.60 kB[22m
+[2mdist/[22m[2massets/[22m[36mdesigner-Can0l9id.js                       [39m[1m[2m613.08 kB[22m[1m[22m[2m │ gzip: 166.58 kB[22m
+[32m✓ built in 1.65s[39m
