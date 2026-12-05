@@ -103,36 +103,36 @@
   "source": "https://ambientcg.com/view?id=Ground082L",
   "license": "CC0"
  },
- "deck": {
-  "id": "WoodFloor052",
-  "normal": true,
-  "rough": true,
-  "alpha": false,
-  "source": "https://ambientcg.com/view?id=WoodFloor052",
-  "license": "CC0"
- },
- "stone": {
-  "id": "Tiles143",
-  "normal": true,
-  "rough": true,
-  "alpha": false,
-  "source": "https://ambientcg.com/view?id=Tiles143",
-  "license": "CC0"
- },
- "hedge": {
-  "id": "Grass007",
-  "normal": true,
-  "rough": true,
-  "alpha": false,
-  "source": "https://ambientcg.com/view?id=Grass007",
-  "license": "CC0"
- },
  "fabric": {
   "id": "Fabric081C",
   "normal": true,
   "rough": true,
   "alpha": false,
   "source": "https://ambientcg.com/view?id=Fabric081C",
+  "license": "CC0"
+ },
+ "deck": {
+  "id": "WoodFloor061",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=WoodFloor061",
+  "license": "CC0"
+ },
+ "stone": {
+  "id": "PavingStones046",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=PavingStones046",
+  "license": "CC0"
+ },
+ "hedge": {
+  "id": "Grass008",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Grass008",
   "license": "CC0"
  }
 }

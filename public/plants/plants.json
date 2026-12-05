@@ -1,30 +1,5 @@
 [
  {
-  "id": "olive",
-  "ar": "زيتون",
-  "fr": "Olivier",
-  "sci": "Olea europaea",
-  "cat": "tree",
-  "h": 5,
-  "w": 4.5,
-  "sun": "full",
-  "water": "low",
-  "use": [
-   "garden",
-   "farm"
-  ],
-  "img": "plants/olive.webp",
-  "thumb": "plants/thumbs/olive.webp",
-  "iw": 610,
-  "ih": 760,
-  "credit": {
-   "title": "File:2021 03 25 18 03 51 evv034 Fig2B-CHIV14-tree.png",
-   "author": "Mart Krupovic, Ning Zhi, Jungang Li, Gangqing Hu, Eugene V. Koonin, Susan Wong, Sofiya Shevchenko, Keji Zhao, Neal S. Yo",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:2021_03_25_18_03_51_evv034_Fig2B-CHIV14-tree.png"
-  }
- },
- {
   "id": "orange",
   "ar": "برتقال",
   "fr": "Oranger",
@@ -40,13 +15,13 @@
   ],
   "img": "plants/orange.webp",
   "thumb": "plants/thumbs/orange.webp",
-  "iw": 1133,
-  "ih": 667,
+  "iw": 659,
+  "ih": 760,
   "credit": {
-   "title": "File:Oranges - whole-halved-segment.jpg",
-   "author": "Ivar Leidus",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
+   "title": "File:Planche botanique de l’oranger doux (Citrus sinensis).jpg",
+   "author": "Saporificifque",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Planche_botanique_de_l%E2%80%99oranger_doux_(Citrus_sinensis).jpg"
   }
  },
  {
@@ -65,13 +40,13 @@
   ],
   "img": "plants/lemon.webp",
   "thumb": "plants/thumbs/lemon.webp",
-  "iw": 952,
+  "iw": 671,
   "ih": 760,
   "credit": {
-   "title": "File:Lemon.jpg",
-   "author": "André Karwath aka Aka",
-   "license": "CC BY-SA 2.5",
-   "url": "https://commons.wikimedia.org/wiki/File:Lemon.jpg"
+   "title": "File:Five Lemons on lemon tree, Burj Bhalaike.jpg",
+   "author": "Kuldeepburjbhalaike",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Five_Lemons_on_lemon_tree,_Burj_Bhalaike.jpg"
   }
  },
  {
@@ -90,13 +65,13 @@
   ],
   "img": "plants/pomegranate.webp",
   "thumb": "plants/thumbs/pomegranate.webp",
-  "iw": 631,
-  "ih": 450,
+  "iw": 857,
+  "ih": 616,
   "credit": {
-   "title": "File:Punica granatum fruit Grenade.jpg",
-   "author": "Jebulon",
-   "license": "CC0",
-   "url": "https://commons.wikimedia.org/wiki/File:Punica_granatum_fruit_Grenade.jpg"
+   "title": "File:Pomegranate fruit and flower (Punica granatum) – Mediterranean Symbol in Shkodër.jpg",
+   "author": "Julianruizp",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Pomegranate_fruit_and_flower_(Punica_granatum)_%E2%80%93_Mediterranean_Symbol_in_Shkod%C3%ABr.jpg"
   }
  },
  {
@@ -140,13 +115,13 @@
   ],
   "img": "plants/apricot.webp",
   "thumb": "plants/thumbs/apricot.webp",
-  "iw": 608,
+  "iw": 930,
   "ih": 760,
   "credit": {
-   "title": "File:Apricots.jpg",
-   "author": "Fir0002",
+   "title": "File:Prunus armeniaca in Donetsk.jpg",
+   "author": "Andrey Butko",
    "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Apricots.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Prunus_armeniaca_in_Donetsk.jpg"
   }
  },
  {
@@ -190,13 +165,13 @@
   ],
   "img": "plants/almond.webp",
   "thumb": "plants/thumbs/almond.webp",
-  "iw": 1073,
-  "ih": 613,
+  "iw": 679,
+  "ih": 760,
   "credit": {
-   "title": "File:Almonds - in shell, shell cracked open, shelled, blanched.jpg",
-   "author": "Ivar Leidus",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg"
+   "title": "File:Prunus amygdalus - Gimmeldingen 05.jpg",
+   "author": "H. Zell",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Prunus_amygdalus_-_Gimmeldingen_05.jpg"
   }
  },
  {
@@ -263,13 +238,13 @@
   ],
   "img": "plants/washingtonia.webp",
   "thumb": "plants/thumbs/washingtonia.webp",
-  "iw": 267,
+  "iw": 532,
   "ih": 760,
   "credit": {
-   "title": "File:Washingtonia robusta (Tenerife).jpg",
-   "author": "Uvtarex",
-   "license": "CC0",
-   "url": "https://commons.wikimedia.org/wiki/File:Washingtonia_robusta_(Tenerife).jpg"
+   "title": "File:Washington Robusta Palm NISM Patalganga Jan23 D72 25125.jpg",
+   "author": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Washington_Robusta_Palm_NISM_Patalganga_Jan23_D72_25125.jpg"
   }
  },
  {
@@ -312,13 +287,13 @@
   ],
   "img": "plants/cypress.webp",
   "thumb": "plants/thumbs/cypress.webp",
-  "iw": 652,
-  "ih": 574,
+  "iw": 227,
+  "ih": 760,
   "credit": {
-   "title": "File:Schenna (IT), Chiesa di Santa Maria Assunta -- 2026 -- 3836-40.jpg",
-   "author": "Dietmar Rabich",
+   "title": "File:Cypress (Cupressus sempervirens, L) at Vicarello, Lake Bracciano, Italy.jpg",
+   "author": "Albarubescens",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Schenna_(IT),_Chiesa_di_Santa_Maria_Assunta_--_2026_--_3836-40.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Cypress_(Cupressus_sempervirens,_L)_at_Vicarello,_Lake_Bracciano,_Italy.jpg"
   }
  },
  {
@@ -336,13 +311,13 @@
   ],
   "img": "plants/thuja.webp",
   "thumb": "plants/thumbs/thuja.webp",
-  "iw": 659,
+  "iw": 1111,
   "ih": 760,
   "credit": {
-   "title": "File:Northern Whitecedar (Thuja occidentalis) - Algonquin Provincial Park, Ontario 2019-09-20.jpg",
-   "author": "Ryan Hodnett",
+   "title": "File:Thuja occidentalis Brabant20230627 20763.jpg",
+   "author": "Bff",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Northern_Whitecedar_(Thuja_occidentalis)_-_Algonquin_Provincial_Park,_Ontario_2019-09-20.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_Brabant20230627_20763.jpg"
   }
  },
  {
@@ -384,13 +359,13 @@
   ],
   "img": "plants/ficus.webp",
   "thumb": "plants/thumbs/ficus.webp",
-  "iw": 543,
+  "iw": 425,
   "ih": 760,
   "credit": {
-   "title": "File:Ficus retusa bonsai D201207 trunk.jpg",
-   "author": "Tangopaso",
-   "license": "Public domain",
-   "url": "https://commons.wikimedia.org/wiki/File:Ficus_retusa_bonsai_D201207_trunk.jpg"
+   "title": "File:Indonesian Fig (Ficus retusa).jpg",
+   "author": "Sogellizer",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Indonesian_Fig_(Ficus_retusa).jpg"
   }
  },
  {
@@ -408,13 +383,13 @@
   ],
   "img": "plants/magnolia.webp",
   "thumb": "plants/thumbs/magnolia.webp",
-  "iw": 481,
-  "ih": 738,
+  "iw": 656,
+  "ih": 699,
   "credit": {
-   "title": "File:Magnolia × soulangeana blossom.jpg",
-   "author": "James F.",
-   "license": "CC BY 1.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Magnolia_%C3%97_soulangeana_blossom.jpg"
+   "title": "File:Magnolia grandiflora - flower 1.jpg",
+   "author": "Ianaré Sévi",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Magnolia_grandiflora_-_flower_1.jpg"
   }
  },
  {
@@ -433,13 +408,13 @@
   ],
   "img": "plants/melia.webp",
   "thumb": "plants/thumbs/melia.webp",
-  "iw": 753,
+  "iw": 541,
   "ih": 760,
   "credit": {
-   "title": "File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg",
-   "author": "Zeynel Cebeci",
+   "title": "File:Melia azedarach during winter season, Burj Bhalaike.jpg",
+   "author": "Kuldeepburjbhalaike",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Melia_azedarach_-_Bead-tree,_Adana_2016-11-12_01-1.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Melia_azedarach_during_winter_season,_Burj_Bhalaike.jpg"
   }
  },
  {
@@ -506,13 +481,13 @@
   ],
   "img": "plants/oleander.webp",
   "thumb": "plants/thumbs/oleander.webp",
-  "iw": 1021,
-  "ih": 497,
+  "iw": 687,
+  "ih": 760,
   "credit": {
-   "title": "File:Two Girls with an Oleander Bush, by Gustav Klimt, c. 1890-1892, oil on canvas - California Palace of the Legion of Honor - San Francisco, CA - DSC02760.jpg",
-   "author": "Daderot",
-   "license": "Public domain",
-   "url": "https://commons.wikimedia.org/wiki/File:Two_Girls_with_an_Oleander_Bush,_by_Gustav_Klimt,_c._1890-1892,_oil_on_canvas_-_California_Palace_of_the_Legion_of_Honor_-_San_Francisco,_CA_-_DSC02760.jpg"
+   "title": "File:Nerium oleander flower and leaves.jpg",
+   "author": "Poojasasikumar",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Nerium_oleander_flower_and_leaves.jpg"
   }
  },
  {
@@ -530,13 +505,13 @@
   ],
   "img": "plants/hibiscus.webp",
   "thumb": "plants/thumbs/hibiscus.webp",
-  "iw": 370,
-  "ih": 760,
+  "iw": 718,
+  "ih": 612,
   "credit": {
-   "title": "File:Yellow Hibiscus (Hibiscus rosa-sinensis).jpg",
-   "author": "Antiidistorian",
+   "title": "File:Hibiscus rosa sinensis plenus-2-bsi-yercaud-salem-India.jpg",
+   "author": "Yercaud-elango",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Yellow_Hibiscus_(Hibiscus_rosa-sinensis).jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Hibiscus_rosa_sinensis_plenus-2-bsi-yercaud-salem-India.jpg"
   }
  },
  {
@@ -554,13 +529,13 @@
   ],
   "img": "plants/lavender.webp",
   "thumb": "plants/thumbs/lavender.webp",
-  "iw": 1040,
+  "iw": 286,
   "ih": 760,
   "credit": {
-   "title": "File:Vanessa cardui on Lavandula angustifolia-2459.jpg",
-   "author": "Isiwal",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Vanessa_cardui_on_Lavandula_angustifolia-2459.jpg"
+   "title": "File:Lavandula angustifolia in Sedovo 1.jpg",
+   "author": "Andrey Butko",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_in_Sedovo_1.jpg"
   }
  },
  {
@@ -674,13 +649,13 @@
   ],
   "img": "plants/myrtle.webp",
   "thumb": "plants/thumbs/myrtle.webp",
-  "iw": 564,
-  "ih": 557,
+  "iw": 1132,
+  "ih": 760,
   "credit": {
-   "title": "File:Myrtus communis L. subsp. communis.png",
+   "title": "File:Myrtus communis L. subsp. communis - 52505075998.png",
    "author": "LIGURIAN VASCULAR FLORA",
    "license": "CC BY 2.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Myrtus_communis_L._subsp._communis.png"
+   "url": "https://commons.wikimedia.org/wiki/File:Myrtus_communis_L._subsp._communis_-_52505075998.png"
   }
  },
  {
@@ -722,13 +697,13 @@
   ],
   "img": "plants/jasmine.webp",
   "thumb": "plants/thumbs/jasmine.webp",
-  "iw": 600,
-  "ih": 760,
+  "iw": 526,
+  "ih": 458,
   "credit": {
-   "title": "File:Jasminum officinale - Bot. Mag. 31, 1787.jpg",
-   "author": "Botanical Magazine",
-   "license": "Public domain",
-   "url": "https://commons.wikimedia.org/wiki/File:Jasminum_officinale_-_Bot._Mag._31,_1787.jpg"
+   "title": "File:JasminumSambac.jpg",
+   "author": "Taken by  Fanghong",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:JasminumSambac.jpg"
   }
  },
  {
@@ -770,13 +745,13 @@
   ],
   "img": "plants/ivy.webp",
   "thumb": "plants/thumbs/ivy.webp",
-  "iw": 555,
+  "iw": 1008,
   "ih": 760,
   "credit": {
-   "title": "File:(MHNT) Hedera helix - immature inflorescences.jpg",
-   "author": "Didier Descouens",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:(MHNT)_Hedera_helix_-_immature_inflorescences.jpg"
+   "title": "File:Plectranthus verticillatus in a ceramic pot.jpg",
+   "author": "W.carter",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Plectranthus_verticillatus_in_a_ceramic_pot.jpg"
   }
  },
  {
@@ -794,13 +769,13 @@
   ],
   "img": "plants/strelitzia.webp",
   "thumb": "plants/thumbs/strelitzia.webp",
-  "iw": 828,
-  "ih": 760,
+  "iw": 990,
+  "ih": 649,
   "credit": {
-   "title": "File:Strelitzia reginae MHNT.BOT.2009.13.52.jpg",
-   "author": "Roger Culos",
-   "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Strelitzia_reginae_MHNT.BOT.2009.13.52.jpg"
+   "title": "File:Strelitzia larger.jpg",
+   "author": "Scott Bauer, USDA",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Strelitzia_larger.jpg"
   }
  },
  {
@@ -818,13 +793,13 @@
   ],
   "img": "plants/agapanthus.webp",
   "thumb": "plants/thumbs/agapanthus.webp",
-  "iw": 635,
+  "iw": 839,
   "ih": 760,
   "credit": {
-   "title": "File:Bloemknop van een Agapanthus 'White Heaven'. 18-07-2023. (d.j.b) 02.jpg",
-   "author": "Dominicus Johannes Bergsma",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Bloemknop_van_een_Agapanthus_%27White_Heaven%27._18-07-2023._(d.j.b)_02.jpg"
+   "title": "File:Agapanthus africanus 01.JPG",
+   "author": "Prenn",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Agapanthus_africanus_01.JPG"
   }
  },
  {
@@ -842,13 +817,13 @@
   ],
   "img": "plants/geranium.webp",
   "thumb": "plants/thumbs/geranium.webp",
-  "iw": 485,
+  "iw": 1178,
   "ih": 760,
   "credit": {
-   "title": "File:Staande geranium Pelargonium zonale wit. 20-06-2025. (actm.) 02.jpg",
-   "author": "Agnes Monkelbaan\nStaande geranium Pelargonium zonale wit. 20-06-2025. (actm.) 03.jpg\nStaande geranium Pelargonium zonale",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Staande_geranium_Pelargonium_zonale_wit._20-06-2025._(actm.)_02.jpg"
+   "title": "File:Pelargonium 'Angel Eyes Randy', Jardín Botánico de Múnich, Alemania, 2013-05-04, DD 01.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Pelargonium_%27Angel_Eyes_Randy%27,_Jard%C3%ADn_Bot%C3%A1nico_de_M%C3%BAnich,_Alemania,_2013-05-04,_DD_01.jpg"
   }
  },
  {
@@ -866,13 +841,13 @@
   ],
   "img": "plants/petunia.webp",
   "thumb": "plants/thumbs/petunia.webp",
-  "iw": 480,
-  "ih": 760,
+  "iw": 795,
+  "ih": 555,
   "credit": {
-   "title": "File:Petunia violacea Edwards's Bot. Reg. 19. 1626. 1833.jpg",
-   "author": "Lindley, artist: Sarah Ann Drake",
-   "license": "Public domain",
-   "url": "https://commons.wikimedia.org/wiki/File:Petunia_violacea_Edwards%27s_Bot._Reg._19._1626._1833.jpg"
+   "title": "File:Petunia ×atkinsiana.jpg",
+   "author": "Dandy1022",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Petunia_%C3%97atkinsiana.jpg"
   }
  },
  {
@@ -890,13 +865,13 @@
   ],
   "img": "plants/marigold.webp",
   "thumb": "plants/thumbs/marigold.webp",
-  "iw": 911,
-  "ih": 634,
+  "iw": 925,
+  "ih": 641,
   "credit": {
-   "title": "File:Große Blaue Holzbiene Tagetes-20241026-RM-152720.jpg",
-   "author": "Reinhold Möller Ermell",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fe_Blaue_Holzbiene_Tagetes-20241026-RM-152720.jpg"
+   "title": "File:Tagetes erecta 26122014 (2).jpg",
+   "author": "Joydeep",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Tagetes_erecta_26122014_(2).jpg"
   }
  },
  {
@@ -914,13 +889,13 @@
   ],
   "img": "plants/tulip.webp",
   "thumb": "plants/thumbs/tulip.webp",
-  "iw": 783,
+  "iw": 723,
   "ih": 760,
   "credit": {
-   "title": "File:Red and white tulip at Myddelton House, Enfield, London.jpg",
-   "author": "Acabashi",
+   "title": "File:A bouquet of red tulips in a basket.jpg",
+   "author": "George E. Koronaios",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Red_and_white_tulip_at_Myddelton_House,_Enfield,_London.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:A_bouquet_of_red_tulips_in_a_basket.jpg"
   }
  },
  {
@@ -962,13 +937,13 @@
   ],
   "img": "plants/narcissus.webp",
   "thumb": "plants/thumbs/narcissus.webp",
-  "iw": 716,
+  "iw": 610,
   "ih": 760,
   "credit": {
-   "title": "File:Narcissus bulb fly.JPG",
-   "author": "Richard Avery",
-   "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Narcissus_bulb_fly.JPG"
+   "title": "File:Narcissus-tazetta-2014-Zachi-Evenor.jpg",
+   "author": "Zachi Evenor",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Narcissus-tazetta-2014-Zachi-Evenor.jpg"
   }
  },
  {
@@ -987,13 +962,13 @@
   ],
   "img": "plants/lilium.webp",
   "thumb": "plants/thumbs/lilium.webp",
-  "iw": 646,
+  "iw": 413,
   "ih": 760,
   "credit": {
-   "title": "File:Formosa lily, Nagai Park, Osaka.jpg",
-   "author": "Laitche",
+   "title": "File:Lilium kesselringianum in Sochi.jpg",
+   "author": "SKas",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Formosa_lily,_Nagai_Park,_Osaka.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Lilium_kesselringianum_in_Sochi.jpg"
   }
  },
  {
@@ -1035,13 +1010,13 @@
   ],
   "img": "plants/yucca.webp",
   "thumb": "plants/thumbs/yucca.webp",
-  "iw": 551,
+  "iw": 864,
   "ih": 760,
   "credit": {
-   "title": "File:Yucca gigantea kz04.jpg",
-   "author": "Krzysztof Ziarnek, Kenraiz",
+   "title": "File:Yucca elephantipes HRM2.JPG",
+   "author": "Cillas",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Yucca_gigantea_kz04.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Yucca_elephantipes_HRM2.JPG"
   }
  },
  {
@@ -1083,13 +1058,13 @@
   ],
   "img": "plants/aloe.webp",
   "thumb": "plants/thumbs/aloe.webp",
-  "iw": 541,
+  "iw": 589,
   "ih": 760,
   "credit": {
-   "title": "File:Aloe vera Lanzarote.jpg",
-   "author": "H. Zell",
+   "title": "File:Split Aloe.jpg",
+   "author": "Raul654",
    "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Aloe_vera_Lanzarote.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Split_Aloe.jpg"
   }
  },
  {
@@ -1107,13 +1082,13 @@
   ],
   "img": "plants/cycas.webp",
   "thumb": "plants/thumbs/cycas.webp",
-  "iw": 1008,
+  "iw": 720,
   "ih": 760,
   "credit": {
-   "title": "File:Cycas revoluta MHNT.BOT.2018.28.17.jpg",
-   "author": "Roger Culos",
+   "title": "File:Cycas revoluta Thunb. - šiška.JPG",
+   "author": "This image is a work by Mercy.\nWhen reusing, please credit me as: Mercy from Wikimedia Commons.\n I would appreciate bein",
    "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Cycas_revoluta_MHNT.BOT.2018.28.17.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Cycas_revoluta_Thunb._-_%C5%A1i%C5%A1ka.JPG"
   }
  },
  {
@@ -1132,13 +1107,13 @@
   ],
   "img": "plants/opuntia.webp",
   "thumb": "plants/thumbs/opuntia.webp",
-  "iw": 1102,
-  "ih": 628,
+  "iw": 757,
+  "ih": 760,
   "credit": {
-   "title": "File:Hint inciri - Indian fig - Opuntia ficus-indica 02.JPG",
-   "author": "Zeynel Cebeci",
+   "title": "File:Cactus (Opuntia phaeacantha) flower.JPG",
+   "author": "AntanO",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Hint_inciri_-_Indian_fig_-_Opuntia_ficus-indica_02.JPG"
+   "url": "https://commons.wikimedia.org/wiki/File:Cactus_(Opuntia_phaeacantha)_flower.JPG"
   }
  },
  {
@@ -1180,13 +1155,13 @@
   ],
   "img": "plants/pennisetum.webp",
   "thumb": "plants/thumbs/pennisetum.webp",
-  "iw": 1265,
-  "ih": 545,
+  "iw": 1105,
+  "ih": 715,
   "credit": {
-   "title": "File:Rose fountain grass (357071055).jpg",
+   "title": "File:Tender Fountain Grass (405627220).jpg",
    "author": "Dinesh Valke from Thane, India",
    "license": "CC BY-SA 2.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Rose_fountain_grass_(357071055).jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Tender_Fountain_Grass_(405627220).jpg"
   }
  },
  {
@@ -1204,13 +1179,13 @@
   ],
   "img": "plants/papyrus.webp",
   "thumb": "plants/thumbs/papyrus.webp",
-  "iw": 184,
-  "ih": 760,
+  "iw": 252,
+  "ih": 189,
   "credit": {
-   "title": "File:Cyperus papyrus kz09.jpg",
+   "title": "File:Cyperus papyrus kz07.jpg",
    "author": "Krzysztof Ziarnek, Kenraiz",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Cyperus_papyrus_kz09.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Cyperus_papyrus_kz07.jpg"
   }
  },
  {
@@ -1254,13 +1229,13 @@
   ],
   "img": "plants/pepper.webp",
   "thumb": "plants/thumbs/pepper.webp",
-  "iw": 595,
-  "ih": 760,
+  "iw": 876,
+  "ih": 700,
   "credit": {
-   "title": "File:Baby Bell pepper ''Capsicum annuum'' .jpg",
-   "author": "Brocken Inaglory",
-   "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Baby_Bell_pepper_%27%27Capsicum_annuum%27%27_.jpg"
+   "title": "File:Red bell pepper.jpg",
+   "author": "AntanO",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Red_bell_pepper.jpg"
   }
  },
  {
@@ -1303,13 +1278,13 @@
   ],
   "img": "plants/mint.webp",
   "thumb": "plants/thumbs/mint.webp",
-  "iw": 356,
-  "ih": 369,
+  "iw": 965,
+  "ih": 760,
   "credit": {
-   "title": "File:00 1984 Grüne Minze (Mentha Spicata) - Schmetterling (Weissling).jpg",
-   "author": "W. Bulach",
+   "title": "File:Mint leaves (Mentha spicata).jpg",
+   "author": "Commonists",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:00_1984_Gr%C3%BCne_Minze_(Mentha_Spicata)_-_Schmetterling_(Weissling).jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Mint_leaves_(Mentha_spicata).jpg"
   }
  },
  {
@@ -1328,13 +1303,13 @@
   ],
   "img": "plants/vine.webp",
   "thumb": "plants/thumbs/vine.webp",
-  "iw": 502,
+  "iw": 373,
   "ih": 760,
   "credit": {
-   "title": "File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 01.jpg",
+   "title": "File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 02.jpg",
    "author": "Agnes Monkelbaan",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Vitis_vinifera_%27Boskoop_Glory%27_Blauwe_druif._08-08-2025._(actm.)_01.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Vitis_vinifera_%27Boskoop_Glory%27_Blauwe_druif._08-08-2025._(actm.)_02.jpg"
   }
  },
  {
@@ -1352,13 +1327,13 @@
   ],
   "img": "plants/pot_terracotta.webp",
   "thumb": "plants/thumbs/pot_terracotta.webp",
-  "iw": 1261,
-  "ih": 656,
+  "iw": 675,
+  "ih": 760,
   "credit": {
-   "title": "File:Hanging terracotta flower pots with succulents Arta Mallorca.jpg",
-   "author": "Steffen Mokosch",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Hanging_terracotta_flower_pots_with_succulents_Arta_Mallorca.jpg"
+   "title": "File:Clay Pot with Crow Statues.jpg",
+   "author": "Deepika Govindaraj",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Clay_Pot_with_Crow_Statues.jpg"
   }
  },
  {
@@ -1424,13 +1399,13 @@
   ],
   "img": "plants/lamp_post.webp",
   "thumb": "plants/thumbs/lamp_post.webp",
-  "iw": 510,
+  "iw": 424,
   "ih": 760,
   "credit": {
-   "title": "File:Lamp post outside 54 Ennismore Gardens, Knightsbridge, June 2023.jpg",
-   "author": "No Swan So Fine",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Lamp_post_outside_54_Ennismore_Gardens,_Knightsbridge,_June_2023.jpg"
+   "title": "File:Lantern, old Wilkinsburg post office, 2026-06-17.jpg",
+   "author": "Cbaile19",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lantern,_old_Wilkinsburg_post_office,_2026-06-17.jpg"
   }
  }
 ]
