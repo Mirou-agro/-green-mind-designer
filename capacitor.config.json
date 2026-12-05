@@ -1,0 +1,7 @@
+{
+  "appId": "dz.greenmind.designer",
+  "appName": "Green Mind Designer",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#0B4A1E", "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

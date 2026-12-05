@@ -1,0 +1,122 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['review/**', '**.md']
+  workflow_dispatch:
+    inputs:
+      regen_assets:
+        description: 'إعادة جلب صور النباتات والقوام (true/false)'
+        default: 'false'
+      only_plants:
+        description: 'معرّفات نباتات محددة لإعادة جلبها (مفصولة بفواصل)'
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Decide whether assets must be (re)generated
+        id: need
+        run: |
+          NEED=false
+          if [ ! -f public/plants/plants.json ] || [ ! -f public/hdri/sky.hdr ]; then NEED=true; fi
+          if [ "${{ github.event.inputs.regen_assets }}" = "true" ]; then NEED=true; fi
+          if [ -n "${{ github.event.inputs.only_plants }}" ]; then NEED=true; fi
+          if git log -1 --pretty=%B | grep -q '\[assets\]'; then NEED=true; fi
+          echo "need=$NEED" >> "$GITHUB_OUTPUT"
+          echo "assets needed: $NEED"
+
+      - uses: actions/setup-python@v5
+        if: steps.need.outputs.need == 'true'
+        with:
+          python-version: '3.11'
+
+      - name: Generate real plant photos, textures and sky
+        if: steps.need.outputs.need == 'true'
+        env:
+          ONLY_PLANTS: ${{ github.event.inputs.only_plants }}
+        run: |
+          pip install --quiet "rembg[cpu]>=2.0.57" pillow requests
+          if [ "${{ github.event.inputs.regen_assets }}" = "true" ]; then rm -rf public/plants public/textures public/hdri; fi
+          python assets-pipeline/build_assets.py
+
+      - name: Commit generated assets
+        if: steps.need.outputs.need == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/plants public/textures public/hdri review
+          git commit -m "assets: real plant photos, textures and sky (auto)" || echo "nothing to commit"
+          git pull --rebase origin ${{ github.ref_name }} || true
+          git push origin HEAD:${{ github.ref_name }} || echo "push failed"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Build web app
+        shell: bash
+        run: |
+          mkdir -p review
+          npm ci 2>&1 | tail -20
+          npm run build 2>&1 | tee review/web-build-log.txt
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Build Android APK
+        shell: bash
+        run: |
+          npx cap sync android 2>&1 | tee review/cap-sync-log.txt
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon --stacktrace 2>&1 | tee ../review/gradle-log.txt | tail -60
+          mkdir -p ../dist-apk
+          cp app/build/outputs/apk/debug/app-debug.apk "../dist-apk/GreenMindDesigner-v1.${{ github.run_number }}.apk"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GreenMindDesigner-apk
+          path: dist-apk/*.apk
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.${{ github.run_number }}
+          name: Green Mind Designer v1.${{ github.run_number }}
+          body: |
+            تطبيق Green Mind DZ لتصميم الحدائق المنزلية والمزارع (3D وعلى صورة حقيقية).
+            نزّل ملف APK أدناه وثبّته على هاتف أندرويد (اسمح بالتثبيت من مصادر غير معروفة عند الطلب).
+          files: dist-apk/*.apk
+          make_latest: true
+
+      - name: Save build log for review
+        if: always()
+        run: |
+          mkdir -p review
+          echo "run ${{ github.run_number }} — ${{ job.status }} — $(date -u)" > review/last-build.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          tail -c 60000 review/gradle-log.txt > review/gradle-log-tail.txt 2>/dev/null || true
+          rm -f review/gradle-log.txt
+          git add review/last-build.txt review/*.txt
+          git commit -m "review: build ${{ github.run_number }} status" || true
+          git pull --rebase origin ${{ github.ref_name }} || true
+          git push origin HEAD:${{ github.ref_name }} || true
