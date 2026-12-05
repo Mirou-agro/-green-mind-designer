@@ -1,0 +1,1412 @@
+[
+ {
+  "id": "olive",
+  "ar": "زيتون",
+  "fr": "Olivier",
+  "sci": "Olea europaea",
+  "cat": "tree",
+  "h": 5,
+  "w": 4.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/olive.webp",
+  "thumb": "plants/thumbs/olive.webp",
+  "iw": 578,
+  "ih": 720,
+  "credit": {
+   "title": "File:2021 03 25 18 03 51 evv034 Fig2B-CHIV14-tree.png",
+   "author": "Mart Krupovic, Ning Zhi, Jungang Li, Gangqing Hu, Eugene V. Koonin, Susan Wong, Sofiya Shevchenko, Keji Zhao, Neal S. Yo",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2021_03_25_18_03_51_evv034_Fig2B-CHIV14-tree.png"
+  }
+ },
+ {
+  "id": "orange",
+  "ar": "برتقال",
+  "fr": "Oranger",
+  "sci": "Citrus sinensis",
+  "cat": "fruit",
+  "h": 4,
+  "w": 3.5,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/orange.webp",
+  "thumb": "plants/thumbs/orange.webp",
+  "iw": 1133,
+  "ih": 667,
+  "credit": {
+   "title": "File:Oranges - whole-halved-segment.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
+  }
+ },
+ {
+  "id": "lemon",
+  "ar": "ليمون",
+  "fr": "Citronnier",
+  "sci": "Citrus limon",
+  "cat": "fruit",
+  "h": 3.5,
+  "w": 3,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/lemon.webp",
+  "thumb": "plants/thumbs/lemon.webp",
+  "iw": 1088,
+  "ih": 516,
+  "credit": {
+   "title": "File:Lemon - whole and split.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg"
+  }
+ },
+ {
+  "id": "pomegranate",
+  "ar": "رمان",
+  "fr": "Grenadier",
+  "sci": "Punica granatum",
+  "cat": "fruit",
+  "h": 3,
+  "w": 2.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/pomegranate.webp",
+  "thumb": "plants/thumbs/pomegranate.webp",
+  "iw": 684,
+  "ih": 720,
+  "credit": {
+   "title": "File:Punica granatum on tree - Croatia.jpg",
+   "author": "Tieum512",
+   "license": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Punica_granatum_on_tree_-_Croatia.jpg"
+  }
+ },
+ {
+  "id": "fig",
+  "ar": "تين",
+  "fr": "Figuier",
+  "sci": "Ficus carica",
+  "cat": "fruit",
+  "h": 4,
+  "w": 4,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/fig.webp",
+  "thumb": "plants/thumbs/fig.webp",
+  "iw": 485,
+  "ih": 720,
+  "credit": {
+   "title": "File:Fig Tree (24141).jpg",
+   "author": "SarKaLay စာကလေး",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Fig_Tree_(24141).jpg"
+  }
+ },
+ {
+  "id": "apricot",
+  "ar": "مشمش",
+  "fr": "Abricotier",
+  "sci": "Prunus armeniaca",
+  "cat": "fruit",
+  "h": 4.5,
+  "w": 4,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "farm",
+   "garden"
+  ],
+  "img": "plants/apricot.webp",
+  "thumb": "plants/thumbs/apricot.webp",
+  "iw": 1074,
+  "ih": 720,
+  "credit": {
+   "title": "File:Apricot fruits on tree, Niğde 2017-08-05 01-1.jpg",
+   "author": "Zeynel Cebeci",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Apricot_fruits_on_tree,_Ni%C4%9Fde_2017-08-05_01-1.jpg"
+  }
+ },
+ {
+  "id": "apple",
+  "ar": "تفاح",
+  "fr": "Pommier",
+  "sci": "Malus domestica",
+  "cat": "fruit",
+  "h": 4,
+  "w": 3.5,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "farm",
+   "garden"
+  ],
+  "img": "plants/apple.webp",
+  "thumb": "plants/thumbs/apple.webp",
+  "iw": 970,
+  "ih": 720,
+  "credit": {
+   "title": "File:Apple-tree blossoms 2017 G3.jpg",
+   "author": "George Chernilevsky",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Apple-tree_blossoms_2017_G3.jpg"
+  }
+ },
+ {
+  "id": "almond",
+  "ar": "لوز",
+  "fr": "Amandier",
+  "sci": "Prunus dulcis",
+  "cat": "fruit",
+  "h": 5,
+  "w": 4.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "farm",
+   "garden"
+  ],
+  "img": "plants/almond.webp",
+  "thumb": "plants/thumbs/almond.webp",
+  "iw": 837,
+  "ih": 720,
+  "credit": {
+   "title": "File:Prunus dulcis fruit (Ab plant 67).jpg",
+   "author": "Andrey Butko",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Prunus_dulcis_fruit_(Ab_plant_67).jpg"
+  }
+ },
+ {
+  "id": "date_palm",
+  "ar": "نخلة التمر",
+  "fr": "Palmier dattier",
+  "sci": "Phoenix dactylifera",
+  "cat": "palm",
+  "h": 9,
+  "w": 6,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/date_palm.webp",
+  "thumb": "plants/thumbs/date_palm.webp",
+  "iw": 625,
+  "ih": 720,
+  "credit": {
+   "title": "File:Date palms backlit at sunset, Margarita Island.jpg",
+   "author": "Wilfredo Rodríguez (Wilfredor)",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Date_palms_backlit_at_sunset,_Margarita_Island.jpg"
+  }
+ },
+ {
+  "id": "canary_palm",
+  "ar": "نخيل الكناري",
+  "fr": "Palmier des Canaries",
+  "sci": "Phoenix canariensis",
+  "cat": "palm",
+  "h": 8,
+  "w": 7,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/canary_palm.webp",
+  "thumb": "plants/thumbs/canary_palm.webp",
+  "iw": 691,
+  "ih": 720,
+  "credit": {
+   "title": "File:Phoenix canariensis kz05 (cropped).jpg",
+   "author": "Krzysztof Ziarnek, Kenraiz",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_kz05_(cropped).jpg"
+  }
+ },
+ {
+  "id": "washingtonia",
+  "ar": "واشنطونيا",
+  "fr": "Washingtonia",
+  "sci": "Washingtonia robusta",
+  "cat": "palm",
+  "h": 11,
+  "w": 3.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/washingtonia.webp",
+  "thumb": "plants/thumbs/washingtonia.webp",
+  "iw": 253,
+  "ih": 720,
+  "credit": {
+   "title": "File:Washingtonia robusta (Tenerife).jpg",
+   "author": "Uvtarex",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Washingtonia_robusta_(Tenerife).jpg"
+  }
+ },
+ {
+  "id": "dwarf_palm",
+  "ar": "نخيل الدوم",
+  "fr": "Palmier nain",
+  "sci": "Chamaerops humilis",
+  "cat": "palm",
+  "h": 2,
+  "w": 2.2,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/dwarf_palm.webp",
+  "thumb": "plants/thumbs/dwarf_palm.webp",
+  "iw": 561,
+  "ih": 720,
+  "credit": {
+   "title": "File:Chamaerops humilis male flowers, Christchurch Botanic Gardens, Canterbury, New Zealand 09.jpg",
+   "author": "Michal Klajban",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_male_flowers,_Christchurch_Botanic_Gardens,_Canterbury,_New_Zealand_09.jpg"
+  }
+ },
+ {
+  "id": "cypress",
+  "ar": "سرو",
+  "fr": "Cyprès",
+  "sci": "Cupressus sempervirens",
+  "cat": "conifer",
+  "h": 10,
+  "w": 1.6,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/cypress.webp",
+  "thumb": "plants/thumbs/cypress.webp",
+  "iw": 652,
+  "ih": 574,
+  "credit": {
+   "title": "File:Schenna (IT), Chiesa di Santa Maria Assunta -- 2026 -- 3836-40.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Schenna_(IT),_Chiesa_di_Santa_Maria_Assunta_--_2026_--_3836-40.jpg"
+  }
+ },
+ {
+  "id": "thuja",
+  "ar": "تويا",
+  "fr": "Thuya",
+  "sci": "Platycladus orientalis",
+  "cat": "conifer",
+  "h": 4,
+  "w": 1.8,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/thuja.webp",
+  "thumb": "plants/thumbs/thuja.webp",
+  "iw": 624,
+  "ih": 720,
+  "credit": {
+   "title": "File:Northern Whitecedar (Thuja occidentalis) - Algonquin Provincial Park, Ontario 2019-09-20.jpg",
+   "author": "Ryan Hodnett",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Northern_Whitecedar_(Thuja_occidentalis)_-_Algonquin_Provincial_Park,_Ontario_2019-09-20.jpg"
+  }
+ },
+ {
+  "id": "jacaranda",
+  "ar": "جاكرندا",
+  "fr": "Jacaranda",
+  "sci": "Jacaranda mimosifolia",
+  "cat": "tree",
+  "h": 8,
+  "w": 7,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/jacaranda.webp",
+  "thumb": "plants/thumbs/jacaranda.webp",
+  "iw": 914,
+  "ih": 720,
+  "credit": {
+   "title": "File:Silhouette of Jacaranda tree (Jacaranda mimosifolia), Jardim da Praça de Londres, Lisbon, Portugal julesvernex2.jpg",
+   "author": "Jules Verne Times Two",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Silhouette_of_Jacaranda_tree_(Jacaranda_mimosifolia),_Jardim_da_Pra%C3%A7a_de_Londres,_Lisbon,_Portugal_julesvernex2.jpg"
+  }
+ },
+ {
+  "id": "ficus",
+  "ar": "فيكس",
+  "fr": "Ficus",
+  "sci": "Ficus microcarpa",
+  "cat": "tree",
+  "h": 6,
+  "w": 5,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/ficus.webp",
+  "thumb": "plants/thumbs/ficus.webp",
+  "iw": 821,
+  "ih": 720,
+  "credit": {
+   "title": "File:Ficus microcarpa and dead tree.JPG",
+   "author": "Imuzak",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Ficus_microcarpa_and_dead_tree.JPG"
+  }
+ },
+ {
+  "id": "magnolia",
+  "ar": "ماغنوليا",
+  "fr": "Magnolia",
+  "sci": "Magnolia grandiflora",
+  "cat": "tree",
+  "h": 8,
+  "w": 5,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/magnolia.webp",
+  "thumb": "plants/thumbs/magnolia.webp",
+  "iw": 1280,
+  "ih": 654,
+  "credit": {
+   "title": "File:Starr-070618-7344-Magnolia grandiflora-habit-Kula-Maui (24261533914).jpg",
+   "author": "Forest and Kim Starr",
+   "license": "CC BY 3.0 us",
+   "url": "https://commons.wikimedia.org/wiki/File:Starr-070618-7344-Magnolia_grandiflora-habit-Kula-Maui_(24261533914).jpg"
+  }
+ },
+ {
+  "id": "melia",
+  "ar": "زنزلخت",
+  "fr": "Lilas des Indes",
+  "sci": "Melia azedarach",
+  "cat": "tree",
+  "h": 8,
+  "w": 6,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/melia.webp",
+  "thumb": "plants/thumbs/melia.webp",
+  "iw": 713,
+  "ih": 720,
+  "credit": {
+   "title": "File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg",
+   "author": "Zeynel Cebeci",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Melia_azedarach_-_Bead-tree,_Adana_2016-11-12_01-1.jpg"
+  }
+ },
+ {
+  "id": "rose",
+  "ar": "ورد جوري",
+  "fr": "Rosier",
+  "sci": "Rosa hybrida",
+  "cat": "shrub",
+  "h": 1.2,
+  "w": 1,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/rose.webp",
+  "thumb": "plants/thumbs/rose.webp",
+  "iw": 954,
+  "ih": 720,
+  "credit": {
+   "title": "File:Rosa rubiginosa (sweet briar, eglantine), flowering shrub (SaatPilot).jpg",
+   "author": "Steffen Bauer (www.saatpilot.de)",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_(sweet_briar,_eglantine),_flowering_shrub_(SaatPilot).jpg"
+  }
+ },
+ {
+  "id": "bougainvillea",
+  "ar": "جهنمية",
+  "fr": "Bougainvillier",
+  "sci": "Bougainvillea spectabilis",
+  "cat": "climber",
+  "h": 3,
+  "w": 3,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/bougainvillea.webp",
+  "thumb": "plants/thumbs/bougainvillea.webp",
+  "iw": 770,
+  "ih": 720,
+  "credit": {
+   "title": "File:Bougainvillea plant 2.jpg",
+   "author": "পাপৰি বৰা",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bougainvillea_plant_2.jpg"
+  }
+ },
+ {
+  "id": "oleander",
+  "ar": "دفلى",
+  "fr": "Laurier-rose",
+  "sci": "Nerium oleander",
+  "cat": "shrub",
+  "h": 2.5,
+  "w": 2.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/oleander.webp",
+  "thumb": "plants/thumbs/oleander.webp",
+  "iw": 637,
+  "ih": 515,
+  "credit": {
+   "title": "File:Oleander bush in the evening.jpg",
+   "author": "Barbara-Ingeborg",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Oleander_bush_in_the_evening.jpg"
+  }
+ },
+ {
+  "id": "hibiscus",
+  "ar": "هبسكس",
+  "fr": "Hibiscus",
+  "sci": "Hibiscus rosa-sinensis",
+  "cat": "shrub",
+  "h": 2,
+  "w": 1.5,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/hibiscus.webp",
+  "thumb": "plants/thumbs/hibiscus.webp",
+  "iw": 350,
+  "ih": 720,
+  "credit": {
+   "title": "File:Yellow Hibiscus (Hibiscus rosa-sinensis).jpg",
+   "author": "Antiidistorian",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Yellow_Hibiscus_(Hibiscus_rosa-sinensis).jpg"
+  }
+ },
+ {
+  "id": "lavender",
+  "ar": "خزامى",
+  "fr": "Lavande",
+  "sci": "Lavandula angustifolia",
+  "cat": "shrub",
+  "h": 0.6,
+  "w": 0.8,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/lavender.webp",
+  "thumb": "plants/thumbs/lavender.webp",
+  "iw": 985,
+  "ih": 720,
+  "credit": {
+   "title": "File:Vanessa cardui on Lavandula angustifolia-2459.jpg",
+   "author": "Isiwal",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Vanessa_cardui_on_Lavandula_angustifolia-2459.jpg"
+  }
+ },
+ {
+  "id": "rosemary",
+  "ar": "إكليل الجبل",
+  "fr": "Romarin",
+  "sci": "Salvia rosmarinus",
+  "cat": "shrub",
+  "h": 1,
+  "w": 1,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/rosemary.webp",
+  "thumb": "plants/thumbs/rosemary.webp",
+  "iw": 491,
+  "ih": 720,
+  "credit": {
+   "title": "File:Rosmarinus officinalis133095382.jpg",
+   "author": "THOR",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis133095382.jpg"
+  }
+ },
+ {
+  "id": "boxwood",
+  "ar": "بقس",
+  "fr": "Buis",
+  "sci": "Buxus sempervirens",
+  "cat": "hedge",
+  "h": 0.8,
+  "w": 0.8,
+  "sun": "half",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/boxwood.webp",
+  "thumb": "plants/thumbs/boxwood.webp",
+  "iw": 859,
+  "ih": 712,
+  "credit": {
+   "title": "File:Buxus sempervirens topiary at RHS Garden Hyde Hall, Essex, England.jpg",
+   "author": "Acabashi",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Buxus_sempervirens_topiary_at_RHS_Garden_Hyde_Hall,_Essex,_England.jpg"
+  }
+ },
+ {
+  "id": "photinia",
+  "ar": "فوتينيا",
+  "fr": "Photinia",
+  "sci": "Photinia × fraseri",
+  "cat": "hedge",
+  "h": 2.5,
+  "w": 2,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/photinia.webp",
+  "thumb": "plants/thumbs/photinia.webp",
+  "iw": 1080,
+  "ih": 620,
+  "credit": {
+   "title": "File:Photinia shrub.jpg",
+   "author": "Kmtextor",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Photinia_shrub.jpg"
+  }
+ },
+ {
+  "id": "pittosporum",
+  "ar": "بيتوسبورم",
+  "fr": "Pittosporum",
+  "sci": "Pittosporum tobira",
+  "cat": "hedge",
+  "h": 2,
+  "w": 2,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/pittosporum.webp",
+  "thumb": "plants/thumbs/pittosporum.webp",
+  "iw": 487,
+  "ih": 720,
+  "credit": {
+   "title": "File:Піттоспорум Тобіра IMG20230909151918.jpg",
+   "author": "Сарапулов",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%96%D1%82%D1%82%D0%BE%D1%81%D0%BF%D0%BE%D1%80%D1%83%D0%BC_%D0%A2%D0%BE%D0%B1%D1%96%D1%80%D0%B0_IMG20230909151918.jpg"
+  }
+ },
+ {
+  "id": "myrtle",
+  "ar": "آس (ريحان)",
+  "fr": "Myrte",
+  "sci": "Myrtus communis",
+  "cat": "shrub",
+  "h": 2,
+  "w": 1.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/myrtle.webp",
+  "thumb": "plants/thumbs/myrtle.webp",
+  "iw": 564,
+  "ih": 557,
+  "credit": {
+   "title": "File:Myrtus communis L. subsp. communis.png",
+   "author": "LIGURIAN VASCULAR FLORA",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Myrtus_communis_L._subsp._communis.png"
+  }
+ },
+ {
+  "id": "lantana",
+  "ar": "لانتانا",
+  "fr": "Lantana",
+  "sci": "Lantana camara",
+  "cat": "shrub",
+  "h": 1,
+  "w": 1.2,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/lantana.webp",
+  "thumb": "plants/thumbs/lantana.webp",
+  "iw": 732,
+  "ih": 641,
+  "credit": {
+   "title": "File:Lantana camara floret.jpg",
+   "author": "Lokeswaran Kaliyappan",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lantana_camara_floret.jpg"
+  }
+ },
+ {
+  "id": "jasmine",
+  "ar": "ياسمين",
+  "fr": "Jasmin",
+  "sci": "Jasminum officinale",
+  "cat": "climber",
+  "h": 3,
+  "w": 2,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/jasmine.webp",
+  "thumb": "plants/thumbs/jasmine.webp",
+  "iw": 572,
+  "ih": 720,
+  "credit": {
+   "title": "File:Jasminum officinale - Bot. Mag. 31, 1787.jpg",
+   "author": "Botanical Magazine",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Jasminum_officinale_-_Bot._Mag._31,_1787.jpg"
+  }
+ },
+ {
+  "id": "wisteria",
+  "ar": "ويستيريا",
+  "fr": "Glycine",
+  "sci": "Wisteria sinensis",
+  "cat": "climber",
+  "h": 4,
+  "w": 3.5,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/wisteria.webp",
+  "thumb": "plants/thumbs/wisteria.webp",
+  "iw": 445,
+  "ih": 720,
+  "credit": {
+   "title": "File:Day 5 Tree-Wisteria (Bolusanthus speciosus) flowers ... (53213320463).jpg",
+   "author": "Bernard DUPONT from FRANCE",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Day_5_Tree-Wisteria_(Bolusanthus_speciosus)_flowers_..._(53213320463).jpg"
+  }
+ },
+ {
+  "id": "ivy",
+  "ar": "لبلاب",
+  "fr": "Lierre",
+  "sci": "Hedera helix",
+  "cat": "climber",
+  "h": 2,
+  "w": 1.5,
+  "sun": "shade",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/ivy.webp",
+  "thumb": "plants/thumbs/ivy.webp",
+  "iw": 955,
+  "ih": 720,
+  "credit": {
+   "title": "File:Plectranthus verticillatus in a ceramic pot.jpg",
+   "author": "W.carter",
+   "license": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:Plectranthus_verticillatus_in_a_ceramic_pot.jpg"
+  }
+ },
+ {
+  "id": "strelitzia",
+  "ar": "عصفور الجنة",
+  "fr": "Oiseau de paradis",
+  "sci": "Strelitzia reginae",
+  "cat": "flower",
+  "h": 1.3,
+  "w": 1,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/strelitzia.webp",
+  "thumb": "plants/thumbs/strelitzia.webp",
+  "iw": 785,
+  "ih": 720,
+  "credit": {
+   "title": "File:Strelitzia reginae MHNT.BOT.2009.13.52.jpg",
+   "author": "Roger Culos",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Strelitzia_reginae_MHNT.BOT.2009.13.52.jpg"
+  }
+ },
+ {
+  "id": "agapanthus",
+  "ar": "أغابانثوس",
+  "fr": "Agapanthe",
+  "sci": "Agapanthus africanus",
+  "cat": "flower",
+  "h": 0.8,
+  "w": 0.6,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/agapanthus.webp",
+  "thumb": "plants/thumbs/agapanthus.webp",
+  "iw": 602,
+  "ih": 720,
+  "credit": {
+   "title": "File:Bloemknop van een Agapanthus 'White Heaven'. 18-07-2023. (d.j.b) 02.jpg",
+   "author": "Dominicus Johannes Bergsma",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bloemknop_van_een_Agapanthus_%27White_Heaven%27._18-07-2023._(d.j.b)_02.jpg"
+  }
+ },
+ {
+  "id": "geranium",
+  "ar": "عطرشة",
+  "fr": "Géranium",
+  "sci": "Pelargonium",
+  "cat": "flower",
+  "h": 0.5,
+  "w": 0.5,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/geranium.webp",
+  "thumb": "plants/thumbs/geranium.webp",
+  "iw": 544,
+  "ih": 720,
+  "credit": {
+   "title": "File:Geranium Flower pot 154925.jpg",
+   "author": "Sabina Bajracharya",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Geranium_Flower_pot_154925.jpg"
+  }
+ },
+ {
+  "id": "petunia",
+  "ar": "بتونيا",
+  "fr": "Pétunia",
+  "sci": "Petunia × atkinsiana",
+  "cat": "flower",
+  "h": 0.3,
+  "w": 0.45,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/petunia.webp",
+  "thumb": "plants/thumbs/petunia.webp",
+  "iw": 642,
+  "ih": 720,
+  "credit": {
+   "title": "File:Petunia Pot (2582450057).jpg",
+   "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Petunia_Pot_(2582450057).jpg"
+  }
+ },
+ {
+  "id": "marigold",
+  "ar": "قطيفة",
+  "fr": "Tagète",
+  "sci": "Tagetes erecta",
+  "cat": "flower",
+  "h": 0.5,
+  "w": 0.4,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/marigold.webp",
+  "thumb": "plants/thumbs/marigold.webp",
+  "iw": 804,
+  "ih": 715,
+  "credit": {
+   "title": "File:French marigold garden 2009 G1.jpg",
+   "author": "George Chernilevsky",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:French_marigold_garden_2009_G1.jpg"
+  }
+ },
+ {
+  "id": "tulip",
+  "ar": "توليب",
+  "fr": "Tulipe",
+  "sci": "Tulipa",
+  "cat": "bulb",
+  "h": 0.45,
+  "w": 0.25,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/tulip.webp",
+  "thumb": "plants/thumbs/tulip.webp",
+  "iw": 742,
+  "ih": 720,
+  "credit": {
+   "title": "File:Red and white tulip at Myddelton House, Enfield, London.jpg",
+   "author": "Acabashi",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Red_and_white_tulip_at_Myddelton_House,_Enfield,_London.jpg"
+  }
+ },
+ {
+  "id": "hyacinth",
+  "ar": "ياقوتية",
+  "fr": "Jacinthe",
+  "sci": "Hyacinthus orientalis",
+  "cat": "bulb",
+  "h": 0.3,
+  "w": 0.2,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/hyacinth.webp",
+  "thumb": "plants/thumbs/hyacinth.webp",
+  "iw": 808,
+  "ih": 720,
+  "credit": {
+   "title": "File:Growing-and-caring-for-hyacinth-plants.jpg",
+   "author": "Sera.B.profile",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Growing-and-caring-for-hyacinth-plants.jpg"
+  }
+ },
+ {
+  "id": "narcissus",
+  "ar": "نرجس",
+  "fr": "Narcisse",
+  "sci": "Narcissus",
+  "cat": "bulb",
+  "h": 0.4,
+  "w": 0.25,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/narcissus.webp",
+  "thumb": "plants/thumbs/narcissus.webp",
+  "iw": 571,
+  "ih": 720,
+  "credit": {
+   "title": "File:Jan Brueghel the Elder - Flowers in a Vase with a Clump of Cyclamen and Precious Stones.jpg",
+   "author": "Jan Brueghel the Elder",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Elder_-_Flowers_in_a_Vase_with_a_Clump_of_Cyclamen_and_Precious_Stones.jpg"
+  }
+ },
+ {
+  "id": "lilium",
+  "ar": "ليليوم",
+  "fr": "Lys",
+  "sci": "Lilium",
+  "cat": "bulb",
+  "h": 1,
+  "w": 0.4,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/lilium.webp",
+  "thumb": "plants/thumbs/lilium.webp",
+  "iw": 612,
+  "ih": 720,
+  "credit": {
+   "title": "File:Formosa lily, Nagai Park, Osaka.jpg",
+   "author": "Laitche",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Formosa_lily,_Nagai_Park,_Osaka.jpg"
+  }
+ },
+ {
+  "id": "chrysanthemum",
+  "ar": "أقحوان",
+  "fr": "Chrysanthème",
+  "sci": "Chrysanthemum morifolium",
+  "cat": "flower",
+  "h": 0.6,
+  "w": 0.6,
+  "sun": "full",
+  "water": "med",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/chrysanthemum.webp",
+  "thumb": "plants/thumbs/chrysanthemum.webp",
+  "iw": 388,
+  "ih": 720,
+  "credit": {
+   "title": "File:Chrysanthemum - September 2022 - Sarah Stierch.jpg",
+   "author": "Missvain",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Chrysanthemum_-_September_2022_-_Sarah_Stierch.jpg"
+  }
+ },
+ {
+  "id": "yucca",
+  "ar": "يوكا",
+  "fr": "Yucca",
+  "sci": "Yucca gigantea",
+  "cat": "succulent",
+  "h": 2.5,
+  "w": 1.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/yucca.webp",
+  "thumb": "plants/thumbs/yucca.webp",
+  "iw": 819,
+  "ih": 720,
+  "credit": {
+   "title": "File:Yucca elephantipes HRM2.JPG",
+   "author": "Cillas",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Yucca_elephantipes_HRM2.JPG"
+  }
+ },
+ {
+  "id": "agave",
+  "ar": "أغاف",
+  "fr": "Agave",
+  "sci": "Agave americana",
+  "cat": "succulent",
+  "h": 1.3,
+  "w": 2,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/agave.webp",
+  "thumb": "plants/thumbs/agave.webp",
+  "iw": 730,
+  "ih": 720,
+  "credit": {
+   "title": "File:Variegated Century Plant -- Agave americana 'Marginata'.jpg",
+   "author": "Jim Evans",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Variegated_Century_Plant_--_Agave_americana_%27Marginata%27.jpg"
+  }
+ },
+ {
+  "id": "aloe",
+  "ar": "ألوفيرا",
+  "fr": "Aloès",
+  "sci": "Aloe vera",
+  "cat": "succulent",
+  "h": 0.6,
+  "w": 0.6,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/aloe.webp",
+  "thumb": "plants/thumbs/aloe.webp",
+  "iw": 488,
+  "ih": 720,
+  "credit": {
+   "title": "File:Aloe Vera in a metal Pot.jpg",
+   "author": "Slyronit",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Aloe_Vera_in_a_metal_Pot.jpg"
+  }
+ },
+ {
+  "id": "cycas",
+  "ar": "سيكاس",
+  "fr": "Cycas",
+  "sci": "Cycas revoluta",
+  "cat": "succulent",
+  "h": 1.5,
+  "w": 1.8,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/cycas.webp",
+  "thumb": "plants/thumbs/cycas.webp",
+  "iw": 955,
+  "ih": 720,
+  "credit": {
+   "title": "File:Cycas revoluta MHNT.BOT.2018.28.17.jpg",
+   "author": "Roger Culos",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Cycas_revoluta_MHNT.BOT.2018.28.17.jpg"
+  }
+ },
+ {
+  "id": "opuntia",
+  "ar": "تين شوكي",
+  "fr": "Figuier de Barbarie",
+  "sci": "Opuntia ficus-indica",
+  "cat": "succulent",
+  "h": 2.5,
+  "w": 2.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/opuntia.webp",
+  "thumb": "plants/thumbs/opuntia.webp",
+  "iw": 1102,
+  "ih": 628,
+  "credit": {
+   "title": "File:Hint inciri - Indian fig - Opuntia ficus-indica 02.JPG",
+   "author": "Zeynel Cebeci",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Hint_inciri_-_Indian_fig_-_Opuntia_ficus-indica_02.JPG"
+  }
+ },
+ {
+  "id": "pampas",
+  "ar": "حشيشة البامبا",
+  "fr": "Herbe de la pampa",
+  "sci": "Cortaderia selloana",
+  "cat": "grass",
+  "h": 2.5,
+  "w": 1.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/pampas.webp",
+  "thumb": "plants/thumbs/pampas.webp",
+  "iw": 710,
+  "ih": 586,
+  "credit": {
+   "title": "File:Cortaderia selloana, Parque Quinta Normal.jpg",
+   "author": "Rjcastillo",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Cortaderia_selloana,_Parque_Quinta_Normal.jpg"
+  }
+ },
+ {
+  "id": "pennisetum",
+  "ar": "عشب الذيل",
+  "fr": "Pennisetum",
+  "sci": "Pennisetum setaceum",
+  "cat": "grass",
+  "h": 0.9,
+  "w": 0.8,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/pennisetum.webp",
+  "thumb": "plants/thumbs/pennisetum.webp",
+  "iw": 1105,
+  "ih": 715,
+  "credit": {
+   "title": "File:Tender Fountain Grass (405627220).jpg",
+   "author": "Dinesh Valke from Thane, India",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Tender_Fountain_Grass_(405627220).jpg"
+  }
+ },
+ {
+  "id": "papyrus",
+  "ar": "بردي",
+  "fr": "Papyrus",
+  "sci": "Cyperus papyrus",
+  "cat": "grass",
+  "h": 2,
+  "w": 1.2,
+  "sun": "full",
+  "water": "high",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/papyrus.webp",
+  "thumb": "plants/thumbs/papyrus.webp",
+  "iw": 174,
+  "ih": 720,
+  "credit": {
+   "title": "File:Cyperus papyrus kz09.jpg",
+   "author": "Krzysztof Ziarnek, Kenraiz",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Cyperus_papyrus_kz09.jpg"
+  }
+ },
+ {
+  "id": "tomato",
+  "ar": "طماطم",
+  "fr": "Tomate",
+  "sci": "Solanum lycopersicum",
+  "cat": "veg",
+  "h": 1.2,
+  "w": 0.6,
+  "sun": "full",
+  "water": "high",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/tomato.webp",
+  "thumb": "plants/thumbs/tomato.webp",
+  "iw": 526,
+  "ih": 720,
+  "credit": {
+   "title": "File:Tomato plant 2026 G2.jpg",
+   "author": "George Chernilevsky",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Tomato_plant_2026_G2.jpg"
+  }
+ },
+ {
+  "id": "pepper",
+  "ar": "فلفل",
+  "fr": "Poivron",
+  "sci": "Capsicum annuum",
+  "cat": "veg",
+  "h": 0.7,
+  "w": 0.5,
+  "sun": "full",
+  "water": "high",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/pepper.webp",
+  "thumb": "plants/thumbs/pepper.webp",
+  "iw": 564,
+  "ih": 720,
+  "credit": {
+   "title": "File:Baby Bell pepper ''Capsicum annuum'' .jpg",
+   "author": "Brocken Inaglory",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Baby_Bell_pepper_%27%27Capsicum_annuum%27%27_.jpg"
+  }
+ },
+ {
+  "id": "lettuce",
+  "ar": "خس",
+  "fr": "Laitue",
+  "sci": "Lactuca sativa",
+  "cat": "veg",
+  "h": 0.25,
+  "w": 0.35,
+  "sun": "full",
+  "water": "high",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/lettuce.webp",
+  "thumb": "plants/thumbs/lettuce.webp",
+  "iw": 774,
+  "ih": 720,
+  "credit": {
+   "title": "File:2018-06-01 (129) Lactuca sativa (garden lettuce) Nature at Bichlhäusl in Frankenfels, Austria.jpg",
+   "author": "GT1976",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:2018-06-01_(129)_Lactuca_sativa_(garden_lettuce)_Nature_at_Bichlh%C3%A4usl_in_Frankenfels,_Austria.jpg"
+  }
+ },
+ {
+  "id": "mint",
+  "ar": "نعناع",
+  "fr": "Menthe",
+  "sci": "Mentha spicata",
+  "cat": "veg",
+  "h": 0.4,
+  "w": 0.5,
+  "sun": "half",
+  "water": "high",
+  "use": [
+   "garden"
+  ],
+  "img": "plants/mint.webp",
+  "thumb": "plants/thumbs/mint.webp",
+  "iw": 801,
+  "ih": 720,
+  "credit": {
+   "title": "File:Starr-170622-0751-Persicaria odorata-in pot home gardens-Residences Sand Island-Midway Atoll (35648270733).jpg",
+   "author": "Forest and Kim Starr",
+   "license": "CC BY 3.0 us",
+   "url": "https://commons.wikimedia.org/wiki/File:Starr-170622-0751-Persicaria_odorata-in_pot_home_gardens-Residences_Sand_Island-Midway_Atoll_(35648270733).jpg"
+  }
+ },
+ {
+  "id": "vine",
+  "ar": "كرمة العنب",
+  "fr": "Vigne",
+  "sci": "Vitis vinifera",
+  "cat": "fruit",
+  "h": 1.8,
+  "w": 1.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "farm",
+   "garden"
+  ],
+  "img": "plants/vine.webp",
+  "thumb": "plants/thumbs/vine.webp",
+  "iw": 475,
+  "ih": 720,
+  "credit": {
+   "title": "File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 01.jpg",
+   "author": "Agnes Monkelbaan",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Vitis_vinifera_%27Boskoop_Glory%27_Blauwe_druif._08-08-2025._(actm.)_01.jpg"
+  }
+ },
+ {
+  "id": "pot_terracotta",
+  "ar": "أصيص فخار",
+  "fr": "Pot en terre cuite",
+  "sci": "",
+  "cat": "decor",
+  "h": 0.6,
+  "w": 0.6,
+  "sun": "",
+  "water": "",
+  "use": [
+   "photo"
+  ],
+  "img": "plants/pot_terracotta.webp",
+  "thumb": "plants/thumbs/pot_terracotta.webp",
+  "iw": 639,
+  "ih": 720,
+  "credit": {
+   "title": "File:Clay Pot with Crow Statues.jpg",
+   "author": "Deepika Govindaraj",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Clay_Pot_with_Crow_Statues.jpg"
+  }
+ },
+ {
+  "id": "bench",
+  "ar": "مقعد حديقة",
+  "fr": "Banc de jardin",
+  "sci": "",
+  "cat": "decor",
+  "h": 0.9,
+  "w": 1.6,
+  "sun": "",
+  "water": "",
+  "use": [
+   "photo"
+  ],
+  "img": "plants/bench.webp",
+  "thumb": "plants/thumbs/bench.webp",
+  "iw": 952,
+  "ih": 720,
+  "credit": {
+   "title": "File:Wooden bench in Copped Hall Kitchen Garden, Epping, Essex, England.jpg",
+   "author": "Acabashi",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Wooden_bench_in_Copped_Hall_Kitchen_Garden,_Epping,_Essex,_England.jpg"
+  }
+ },
+ {
+  "id": "boulder",
+  "ar": "صخرة زينة",
+  "fr": "Rocher",
+  "sci": "",
+  "cat": "decor",
+  "h": 0.7,
+  "w": 1.1,
+  "sun": "",
+  "water": "",
+  "use": [
+   "photo"
+  ],
+  "img": "plants/boulder.webp",
+  "thumb": "plants/thumbs/boulder.webp",
+  "iw": 607,
+  "ih": 473,
+  "credit": {
+   "title": "File:Huge isolated boulder east of Cnoc Scoraig, Ullapool - geograph.org.uk - 4157364.jpg",
+   "author": "ian shiell",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Huge_isolated_boulder_east_of_Cnoc_Scoraig,_Ullapool_-_geograph.org.uk_-_4157364.jpg"
+  }
+ }
+]

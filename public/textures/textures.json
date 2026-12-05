@@ -1,0 +1,138 @@
+{
+ "grass": {
+  "id": "Grass004",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Grass004",
+  "license": "CC0"
+ },
+ "gravel": {
+  "id": "Gravel022",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Gravel022",
+  "license": "CC0"
+ },
+ "pavers": {
+  "id": "PavingStones070",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=PavingStones070",
+  "license": "CC0"
+ },
+ "tiles": {
+  "id": "Tiles074",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Tiles074",
+  "license": "CC0"
+ },
+ "soil": {
+  "id": "Ground037",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Ground037",
+  "license": "CC0"
+ },
+ "mulch": {
+  "id": "Ground080",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Ground080",
+  "license": "CC0"
+ },
+ "deck": {
+  "id": "WoodFloor041",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=WoodFloor041",
+  "license": "CC0"
+ },
+ "wood": {
+  "id": "Wood049",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Wood049",
+  "license": "CC0"
+ },
+ "bricks": {
+  "id": "Bricks090",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Bricks090",
+  "license": "CC0"
+ },
+ "stone": {
+  "id": "Rock030",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Rock030",
+  "license": "CC0"
+ },
+ "plaster": {
+  "id": "Plaster003",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Plaster003",
+  "license": "CC0"
+ },
+ "roof": {
+  "id": "RoofingTiles006",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=RoofingTiles006",
+  "license": "CC0"
+ },
+ "concrete": {
+  "id": "Concrete034",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Concrete034",
+  "license": "CC0"
+ },
+ "sand": {
+  "id": "Ground054",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Ground054",
+  "license": "CC0"
+ },
+ "hedge": {
+  "id": "Foliage001",
+  "normal": true,
+  "rough": true,
+  "alpha": true,
+  "source": "https://ambientcg.com/view?id=Foliage001",
+  "license": "CC0"
+ },
+ "metal": {
+  "id": "Metal032",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Metal032",
+  "license": "CC0"
+ },
+ "fabric": {
+  "id": "Fabric030",
+  "normal": true,
+  "rough": true,
+  "alpha": false,
+  "source": "https://ambientcg.com/view?id=Fabric030",
+  "license": "CC0"
+ }
+}
