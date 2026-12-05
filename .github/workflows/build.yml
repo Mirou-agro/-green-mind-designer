@@ -44,9 +44,9 @@ jobs:
         run: |
           MSG="$(git log -1 --pretty=%B)"
           ONLY="${{ github.event.inputs.only_plants }}"
-          O=$(echo "$MSG" | grep -o '\[plants=[^]]*\]' | head -1 | sed 's/\[plants=\(.*\)\]/\1/'); if [ -n "$O" ]; then ONLY="$O"; fi
+          O=$(echo "$MSG" | grep -o '\[plants=[^]]*\]' | head -1 | sed 's/\[plants=\(.*\)\]/\1/' || true); if [ -n "$O" ]; then ONLY="$O"; fi
           RETEX="${{ github.event.inputs.retex }}"
-          T=$(echo "$MSG" | grep -o '\[retex=[^]]*\]' | head -1 | sed 's/\[retex=\(.*\)\]/\1/'); if [ -n "$T" ]; then RETEX="$T"; fi
+          T=$(echo "$MSG" | grep -o '\[retex=[^]]*\]' | head -1 | sed 's/\[retex=\(.*\)\]/\1/' || true); if [ -n "$T" ]; then RETEX="$T"; fi
           if [ "${{ github.event.inputs.regen_assets }}" = "true" ] || echo "$MSG" | grep -q '\[assets-all\]'; then
             ONLY=$(python3 -c "import json;print(','.join(p['id'] for p in json.load(open('assets-pipeline/plants.src.json'))))")
           fi
