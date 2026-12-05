@@ -15,13 +15,13 @@
   ],
   "img": "plants/olive.webp",
   "thumb": "plants/thumbs/olive.webp",
-  "iw": 653,
-  "ih": 568,
+  "iw": 611,
+  "ih": 608,
   "credit": {
-   "title": "File:Lun olive tree in the wind.jpg",
-   "author": "Palauenc05",
-   "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Lun_olive_tree_in_the_wind.jpg"
+   "title": "Openverse/flickr: Olive Tree",
+   "author": "Chris Hunkeler",
+   "license": "CC BY-SA 2.0",
+   "url": "https://www.flickr.com/photos/14913305@N00/52743836678"
   }
  },
  {
@@ -40,7 +40,7 @@
   ],
   "img": "plants/orange.webp",
   "thumb": "plants/thumbs/orange.webp",
-  "iw": 863,
+  "iw": 856,
   "ih": 760,
   "credit": {
    "title": "File:Citrus Sinensis and ×Paradisi (cropped).png",
@@ -408,13 +408,13 @@
   ],
   "img": "plants/magnolia.webp",
   "thumb": "plants/thumbs/magnolia.webp",
-  "iw": 936,
-  "ih": 721,
+  "iw": 348,
+  "ih": 760,
   "credit": {
-   "title": "File:Magnolia Catajo 001.png",
-   "author": "Pampuco",
+   "title": "File:Magnolia grandiflora \"Sempreverde\".jpg",
+   "author": "Al*from*Lig",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Magnolia_Catajo_001.png"
+   "url": "https://commons.wikimedia.org/wiki/File:Magnolia_grandiflora_%22Sempreverde%22.jpg"
   }
  },
  {
@@ -506,13 +506,13 @@
   ],
   "img": "plants/oleander.webp",
   "thumb": "plants/thumbs/oleander.webp",
-  "iw": 276,
-  "ih": 511,
+  "iw": 454,
+  "ih": 431,
   "credit": {
-   "title": "File:Oleander bush by Prahlad balaji.jpg",
-   "author": "Prahlad balaji",
+   "title": "File:OleanderInPot.jpg",
+   "author": "This Photo was taken by Miha Peče.  Feel free to use my photos, but please mention me as the author.  I would much appre",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Oleander_bush_by_Prahlad_balaji.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:OleanderInPot.jpg"
   }
  },
  {
