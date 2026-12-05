@@ -1,310 +1,421 @@
-[hdri] kloofendal_48d_partly_cloudy_puresky
-[texture] grass <- Grass004
-[texture] gravel <- Gravel022
-[texture] pavers <- PavingStones070
-[texture] tiles <- Tiles074
-[texture] soil <- Ground037
-[texture] mulch <- Ground080
-[texture] deck <- WoodFloor041
-[texture] wood <- Wood049
-  texture bricks Bricks076 failed: 404 Client Error: Not Found for url: https://ambientcg.com/get?file=Bricks076_1K-JPG.zip
-[texture] bricks <- Bricks090
-[texture] stone <- Rock030
-[texture] plaster <- Plaster003
-  texture roof RoofingTiles013 failed: 404 Client Error: Not Found for url: https://ambientcg.com/get?file=RoofingTiles013_1K-JPG.zip
-[texture] roof <- RoofingTiles006
-[texture] concrete <- Concrete034
-[texture] sand <- Ground054
-  texture hedge Leaves006 failed: 404 Client Error: Not Found for url: https://ambientcg.com/get?file=Leaves006_1K-JPG.zip
-[texture] hedge <- Foliage001
-[texture] metal <- Metal032
-[texture] fabric <- Fabric030
-[plant] olive — Olea europaea
-   cand q=0.10 total=2.90 File:Lun olive tree 1600 years.jpg
-   cand q=0.00 total=1.84 File:Lun Olive-Gardens (2).jpg
-   cand q=0.70 total=8.72 File:2021 03 25 18 03 51 evv034 Fig2B-CHIV14-tree.png
-   cand q=0.10 total=2.64 File:Olive tree (Olea europaea) branch with immature olives, Praça João do Rio, 
-   cand q=0.40 total=5.54 File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a.jpg
-   cand q=0.10 total=2.53 File:Lun olive tree 1600 years trunc.jpg
-   cand q=0.10 total=2.49 File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, b.jpg
-   -> saved 578x720 from File:2021 03 25 18 03 51 evv034 Fig2B-CHIV14-tree.png (CC BY-SA 4.0, Mart Krupovic, Ning Zhi, Jungang Li, Gangqing Hu, Eugene V. Koonin, Susan Wong, Sofiya Shevchenko, Keji Zhao, Neal S. Yo)
-[plant] orange — Citrus sinensis
-   cand q=1.00 total=11.85 File:Oranges - whole-halved-segment.jpg
-   -> saved 1133x667 from File:Oranges - whole-halved-segment.jpg (CC BY-SA 4.0, Ivar Leidus)
-[plant] lemon — Citrus limon
-   cand q=1.00 total=11.79 File:Lemon - whole and split.jpg
-   -> saved 1088x516 from File:Lemon - whole and split.jpg (CC BY-SA 4.0, Ivar Leidus)
-[plant] pomegranate — Punica granatum
-   cand q=0.10 total=2.79 File:Punica granatum (pomegranate), pomegranate shrub with an orange-red flower 
-   cand q=0.10 total=2.49 File:Punica granatum Habitus 2010-9-26 DehesaBoyaldePuertollano.jpg
-   cand q=0.10 total=2.45 File:Granado (Punica granatum), Mahdia, Túnez, 2016-09-03, DD 02.jpg
-   cand q=0.10 total=2.43 File:Starr-030418-0025-Punica granatum-habit-Kula-Maui (24630403275).jpg
-   cand q=0.75 total=8.89 File:Punica granatum fruit Grenade.jpg
-   cand q=1.00 total=11.37 File:Punica granatum on tree - Croatia.jpg
-   -> saved 684x720 from File:Punica granatum on tree - Croatia.jpg (CC BY 3.0, Tieum512)
-[plant] fig — Ficus carica
-   cand q=0.10 total=2.74 File:Ficus carica hemiepiphyte on Plane tree, Topkapi Palace, Istanbul, Turkey.j
-   cand q=0.94 total=11.05 File:Fig Tree (24141).jpg
-   -> saved 485x720 from File:Fig Tree (24141).jpg (CC BY-SA 4.0, SarKaLay စာကလေး)
-[plant] apricot — Prunus armeniaca
-   cand q=0.95 total=11.25 File:Apricot fruits on tree, Niğde 2017-08-05 01-1.jpg
-   -> saved 1074x720 from File:Apricot fruits on tree, Niğde 2017-08-05 01-1.jpg (CC BY-SA 4.0, Zeynel Cebeci)
-[plant] apple — Malus domestica
-   cand q=1.00 total=11.85 File:Apple-tree blossoms 2017 G3.jpg
-   -> saved 970x720 from File:Apple-tree blossoms 2017 G3.jpg (Public domain, George Chernilevsky)
-[plant] almond — Prunus dulcis
-   cand q=1.00 total=11.69 File:Prunus dulcis fruit (Ab plant 67).jpg
-   -> saved 837x720 from File:Prunus dulcis fruit (Ab plant 67).jpg (CC BY-SA 3.0, Andrey Butko)
-[plant] date_palm — Phoenix dactylifera
-   cand q=0.40 total=5.54 File:Isolated village, Eastern hajar Mountains, Sultanate of Oman.jpg
-   cand q=0.70 total=8.48 File:Phoenix Dactylifera Date Palm at Garden of the Groves Botanical Garden in G
-   cand q=0.75 total=8.95 File:Boat on Euphrates.jpg
-   cand q=0.68 total=8.20 File:Palm tree (Phoenix dactylifera) (ca 2009).jpg
-   cand q=1.00 total=11.39 File:Date palms backlit at sunset, Margarita Island.jpg
-   -> saved 625x720 from File:Date palms backlit at sunset, Margarita Island.jpg (CC0, Wilfredo Rodríguez (Wilfredor))
-[plant] canary_palm — Phoenix canariensis
-   cand q=0.10 total=2.54 File:Starr-060905-8747-Phoenix canariensis-habit-Lilikoi Gulch Haiku-Maui (24236
-   cand q=0.45 total=5.99 File:Starr-060905-8746-Phoenix canariensis-habit-Lilikoi Gulch Haiku-Maui (24865
-   cand q=1.00 total=11.45 File:Phoenix canariensis kz05 (cropped).jpg
-   -> saved 691x720 from File:Phoenix canariensis kz05 (cropped).jpg (CC BY-SA 4.0, Krzysztof Ziarnek, Kenraiz)
-[plant] washingtonia — Washingtonia robusta
-   cand q=0.10 total=2.64 File:Washingtonia robusta lined street, Los Angeles.jpg
-   cand q=0.75 total=8.95 File:Washingtonia robusta - Lanzarote.JPG
-   cand q=0.10 total=2.40 File:2022-02-20 Washingtonia robusta, Las Flores, Todos Santos, Baja California 
-   cand q=0.75 total=8.85 File:Starr-010914-0064-Washingtonia robusta-tall tree-Lahaina-Maui (24433882032)
-   cand q=1.00 total=11.34 File:Washingtonia robusta (Tenerife).jpg
-   -> saved 253x720 from File:Washingtonia robusta (Tenerife).jpg (CC0, Uvtarex)
-[plant] dwarf_palm — Chamaerops humilis
-   cand q=0.00 total=1.84 File:Chamaerops humilis male flowers, Christchurch Botanic Gardens, Canterbury, 
-   cand q=0.40 total=5.79 File:Chamaerops humilis male flowers, Christchurch Botanic Gardens, Canterbury, 
-   cand q=1.00 total=11.74 File:Chamaerops humilis male flowers, Christchurch Botanic Gardens, Canterbury, 
-   -> saved 561x720 from File:Chamaerops humilis male flowers, Christchurch Botanic Gardens, Canterbury, New Zealand 09.jpg (CC BY-SA 4.0, Michal Klajban)
-[plant] cypress — Cupressus sempervirens
-   cand q=0.09 total=2.49 File:Ridge of Cypress Trees.jpg
-   cand q=1.00 total=11.45 File:Schenna (IT), Chiesa di Santa Maria Assunta -- 2026 -- 3836-40.jpg
-   -> saved 652x574 from File:Schenna (IT), Chiesa di Santa Maria Assunta -- 2026 -- 3836-40.jpg (CC BY-SA 4.0, Dietmar Rabich)
-[plant] thuja — Platycladus orientalis
-   cand q=1.00 total=11.79 File:Northern Whitecedar (Thuja occidentalis) - Algonquin Provincial Park, Ontar
-   -> saved 624x720 from File:Northern Whitecedar (Thuja occidentalis) - Algonquin Provincial Park, Ontario 2019-09-20.jpg (CC BY-SA 4.0, Ryan Hodnett)
-[plant] jacaranda — Jacaranda mimosifolia
-   cand q=0.40 total=5.84 File:Jacaranda tree (Jacaranda mimosifolia), Parque urbano vale da montanha, Lis
-   cand q=0.10 total=2.74 File:Jacaranda tree (Jacaranda mimosifolia) in bloom, Miguel Bombarda Avenue, Li
-   cand q=0.10 total=2.72 File:Jacaranda tree .jpg
-   cand q=0.09 total=2.58 File:Jacaranda tree (Jacaranda mimosifolia) in bloom, Miguel Bombarda Avenue, Li
-   cand q=0.00 total=1.67 File:Jacaranda tree 3.jpg
-   cand q=0.45 total=6.13 File:Silhouette of Jacaranda tree (Jacaranda mimosifolia), Jardim da Praça de Lo
-   cand q=0.10 total=2.61 File:Jacaranda tree 2.jpg
-   -> saved 914x720 from File:Silhouette of Jacaranda tree (Jacaranda mimosifolia), Jardim da Praça de Londres, Lisbon, Portugal julesvernex2.jpg (CC BY-SA 4.0, Jules Verne Times Two)
-[plant] ficus — Ficus microcarpa
-   cand q=1.00 total=11.63 File:Ficus microcarpa and dead tree.JPG
-   -> saved 821x720 from File:Ficus microcarpa and dead tree.JPG (Public domain, Imuzak)
-[plant] magnolia — Magnolia grandiflora
-   cand q=0.40 total=5.72 File:UCB Magnolia grandiflora habit.JPG
-   cand q=0.10 total=2.67 File:Starr-090421-6303-Magnolia grandiflora-flowering habit-Pukalani-Maui (24584
-   cand q=0.40 total=5.61 File:Starr-110307-2544-Magnolia grandiflora-habit with Kim-Kula Botanical Garden
-   cand q=0.10 total=2.56 File:Tree 005 magnolia little gem habit 001.png
-   cand q=0.40 total=5.53 File:Magnolia Hedge Dallas.jpg
-   cand q=0.10 total=2.51 File:Tree 005 magnolia little gem habit 003.jpg
-   cand q=0.73 total=8.75 File:Starr-070618-7344-Magnolia grandiflora-habit-Kula-Maui (24261533914).jpg
-   -> saved 1280x654 from File:Starr-070618-7344-Magnolia grandiflora-habit-Kula-Maui (24261533914).jpg (CC BY 3.0 us, Forest and Kim Starr)
-[plant] melia — Melia azedarach
-   cand q=1.00 total=11.85 File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg
-   -> saved 713x720 from File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg (CC BY-SA 4.0, Zeynel Cebeci)
-[plant] rose — Rosa hybrida
-   cand q=0.40 total=5.90 File:Bush Rose Garden - Salem, Oregon.jpg
-   cand q=0.10 total=2.85 File:Bush Rose Garden - Salem, Oregon - 14616961595.jpg
-   cand q=0.40 total=5.79 File:Bush Rose Garden - Salem, Oregon - 14430311160.jpg
-   cand q=0.08 total=2.53 File:Bush Rose Garden - Salem, Oregon - 14614897124.jpg
-   cand q=1.00 total=11.72 File:Rosa rubiginosa (sweet briar, eglantine), flowering shrub (SaatPilot).jpg
-   -> saved 954x720 from File:Rosa rubiginosa (sweet briar, eglantine), flowering shrub (SaatPilot).jpg (CC BY 4.0, Steffen Bauer (www.saatpilot.de))
-[plant] bougainvillea — Bougainvillea spectabilis
-   cand q=0.10 total=2.64 File:Wild green shrub with beautiful orange flowers.jpg
-   cand q=0.40 total=5.34 File:Bougainvillea 15.jpg
-   cand q=1.00 total=11.33 File:Bougainvillea plant 2.jpg
-   -> saved 770x720 from File:Bougainvillea plant 2.jpg (CC BY-SA 4.0, পাপৰি বৰা)
-[plant] oleander — Nerium oleander
-   cand q=0.10 total=2.79 File:Oleander (Nerium oleander) habit.jpg
-   cand q=0.10 total=2.74 File:Nerium oleander plant.jpg
-   cand q=0.72 total=8.89 File:Two Girls with an Oleander Bush, by Gustav Klimt, c. 1890-1892, oil on canv
-   cand q=0.10 total=2.61 File:Oleander bush by Prahlad balaji.jpg
-   cand q=0.10 total=2.56 File:Oleander bush by Prahlad balaji (cropped).jpg
-   cand q=1.00 total=11.46 File:Oleander bush in the evening.jpg
-   -> saved 637x515 from File:Oleander bush in the evening.jpg (CC BY-SA 4.0, Barbara-Ingeborg)
-[plant] hibiscus — Hibiscus rosa-sinensis
-   cand q=0.40 total=5.46 File:Hibiscus surattensis- Bush Sorrel, Wild Sour, Assam susor.jpg
-   cand q=1.00 total=11.45 File:Yellow Hibiscus (Hibiscus rosa-sinensis).jpg
-   -> saved 350x720 from File:Yellow Hibiscus (Hibiscus rosa-sinensis).jpg (CC BY-SA 4.0, Antiidistorian)
-[plant] lavender — Lavandula angustifolia
-   cand q=0.40 total=5.67 File:Sandy Coastline Dune Stabilization Hedge Mallotonia Gnaphalodes Tourneforti
-   cand q=1.00 total=11.45 File:Vanessa cardui on Lavandula angustifolia-2459.jpg
-   -> saved 985x720 from File:Vanessa cardui on Lavandula angustifolia-2459.jpg (CC BY-SA 4.0, Isiwal)
-[plant] rosemary — Salvia rosmarinus
-   cand q=0.56 total=7.31 File:Rosemary bush, Livermead - geograph.org.uk - 7788339.jpg
-   cand q=0.40 total=5.48 File:Rosmarinus officinalis (rosemary), flowering shrubs (SaatPilot).jpg
-   cand q=0.92 total=10.64 File:Rosmarinus officinalis MHNT.BOT.2008.1.19.jpg
-   cand q=1.00 total=11.39 File:Rosmarinus officinalis133095382.jpg
-   -> saved 491x720 from File:Rosmarinus officinalis133095382.jpg (CC BY 2.0, THOR)
-[plant] boxwood — Buxus sempervirens
-   cand q=1.00 total=11.72 File:Buxus sempervirens topiary at RHS Garden Hyde Hall, Essex, England.jpg
-   -> saved 859x712 from File:Buxus sempervirens topiary at RHS Garden Hyde Hall, Essex, England.jpg (CC BY-SA 4.0, Acabashi)
-[plant] photinia — Photinia × fraseri
-   cand q=1.00 total=11.72 File:Photinia shrub.jpg
-   -> saved 1080x620 from File:Photinia shrub.jpg (CC BY 4.0, Kmtextor)
-[plant] pittosporum — Pittosporum tobira
-   cand q=0.22 total=3.89 File:Pittosporum undulatum tree in Singleton Court, ca.1920 (CHS-5400).jpg
-   cand q=0.10 total=2.67 File:Hedge Pittosporum tobira July 2026-1.jpg
-   cand q=0.10 total=2.54 File:Pittosporum tobira Nana in the garden of the Musee d'Histoire naturelle in 
-   cand q=0.73 total=8.79 File:Pittosporum tobira EMatte.jpg
-   cand q=0.40 total=5.39 File:Pittosporum tobira - Flickr - peganum.jpg
-   cand q=0.87 total=10.08 File:Піттоспорум Тобіра IMG20230909151918.jpg
-   cand q=0.10 total=2.29 File:Піттоспорум Тобіра IMG20230909151856.jpg
-   -> saved 487x720 from File:Піттоспорум Тобіра IMG20230909151918.jpg (CC BY-SA 4.0, Сарапулов)
-[plant] myrtle — Myrtus communis
-   cand q=0.10 total=2.90 File:Common Myrtle, Myrtus communis, Highdown Gardens, Worthing 1.jpg
-   cand q=0.75 total=8.89 File:Myrtus communis L. subsp. communis - 52504998280.png
-   cand q=0.94 total=10.74 File:Myrtus communis L. subsp. communis - 52504522196.png
-   cand q=1.00 total=11.29 File:Myrtus communis L. subsp. communis.png
-   -> saved 564x557 from File:Myrtus communis L. subsp. communis.png (CC BY 2.0, LIGURIAN VASCULAR FLORA)
-[plant] lantana — Lantana camara
-   cand q=0.10 total=2.90 File:Lantana camara shrub.jpg
-   cand q=0.10 total=2.74 File:Lantana camara tree.jpg
-   cand q=0.40 total=5.49 File:Lantana bush.jpg
-   cand q=0.10 total=2.48 File:Lantana camara plant DC1.jpg
-   cand q=1.00 total=11.39 File:Lantana camara floret.jpg
-   -> saved 732x641 from File:Lantana camara floret.jpg (CC0, Lokeswaran Kaliyappan)
-[plant] jasmine — Jasminum officinale
-   cand q=0.40 total=5.45 File:Jasminum officinale (2464481307).jpg
-   cand q=0.10 total=2.40 File:Jasminum officinale (517634955).jpg
-   cand q=0.68 total=8.18 File:Jasminum officinale-IMG 3470.jpg
-   cand q=1.00 total=11.29 File:Jasminum officinale - Bot. Mag. 31, 1787.jpg
-   -> saved 572x720 from File:Jasminum officinale - Bot. Mag. 31, 1787.jpg (Public domain, Botanical Magazine)
-[plant] wisteria — Wisteria sinensis
-   cand q=0.40 total=5.84 File:Wisteria sinensis, Christchurch Botanic Gardens, Canterbury, New Zealand 19
-   cand q=0.10 total=2.56 File:Heart-shaped padlocks hanging from the branches of a wisteria tree, Giusti 
-   cand q=1.00 total=11.51 File:Day 5 Tree-Wisteria (Bolusanthus speciosus) flowers ... (53213320463).jpg
-   -> saved 445x720 from File:Day 5 Tree-Wisteria (Bolusanthus speciosus) flowers ... (53213320463).jpg (CC BY-SA 2.0, Bernard DUPONT from FRANCE)
-[plant] ivy — Hedera helix
-   cand q=1.00 total=11.72 File:Plectranthus verticillatus in a ceramic pot.jpg
-   -> saved 955x720 from File:Plectranthus verticillatus in a ceramic pot.jpg (CC0, W.carter)
-[plant] strelitzia — Strelitzia reginae
-   cand q=1.00 total=11.45 File:Strelitzia reginae MHNT.BOT.2009.13.52.jpg
-   -> saved 785x720 from File:Strelitzia reginae MHNT.BOT.2009.13.52.jpg (CC BY-SA 3.0, Roger Culos)
-[plant] agapanthus — Agapanthus africanus
-   cand q=1.00 total=11.45 File:Bloemknop van een Agapanthus 'White Heaven'. 18-07-2023. (d.j.b) 02.jpg
-   -> saved 602x720 from File:Bloemknop van een Agapanthus 'White Heaven'. 18-07-2023. (d.j.b) 02.jpg (CC BY-SA 4.0, Dominicus Johannes Bergsma)
-[plant] geranium — Pelargonium
-   cand q=1.00 total=11.72 File:Geranium Flower pot 154925.jpg
-   -> saved 544x720 from File:Geranium Flower pot 154925.jpg (CC BY-SA 4.0, Sabina Bajracharya)
-[plant] petunia — Petunia × atkinsiana
-   cand q=1.00 total=11.72 File:Petunia Pot (2582450057).jpg
-   -> saved 642x720 from File:Petunia Pot (2582450057).jpg (CC BY-SA 2.0, daryl_mitchell from Saskatoon, Saskatchewan, Canada)
-[plant] marigold — Tagetes erecta
-   cand q=0.45 total=6.03 File:Marigold garden (Tagetes patula).jpg
-   cand q=0.34 total=4.87 File:Marigold Flower plant.jpg
-   cand q=1.00 total=11.48 File:French marigold garden 2009 G1.jpg
-   -> saved 804x715 from File:French marigold garden 2009 G1.jpg (Public domain, George Chernilevsky)
-[plant] tulip — Tulipa
-   cand q=0.10 total=2.54 File:Lazoor Tulip Garden 2020-04-29 06.jpg
-   cand q=1.00 total=11.45 File:Red and white tulip at Myddelton House, Enfield, London.jpg
-   -> saved 742x720 from File:Red and white tulip at Myddelton House, Enfield, London.jpg (CC BY-SA 4.0, Acabashi)
-[plant] hyacinth — Hyacinthus orientalis
-   cand q=1.00 total=11.67 File:Growing-and-caring-for-hyacinth-plants.jpg
-   -> saved 808x720 from File:Growing-and-caring-for-hyacinth-plants.jpg (CC BY 4.0, Sera.B.profile)
-[plant] narcissus — Narcissus
-   cand q=0.45 total=6.40 File:Goodnestone House and Garden, A clump of daffodils completely in flower - g
-   cand q=0.93 total=11.15 File:Jan Brueghel the Elder - Flowers in a Vase with a Clump of Cyclamen and Pre
-   -> saved 571x720 from File:Jan Brueghel the Elder - Flowers in a Vase with a Clump of Cyclamen and Precious Stones.jpg (Public domain, Jan Brueghel the Elder)
-[plant] lilium — Lilium
-   cand q=1.00 total=11.90 File:Formosa lily, Nagai Park, Osaka.jpg
-   -> saved 612x720 from File:Formosa lily, Nagai Park, Osaka.jpg (CC BY-SA 4.0, Laitche)
-[plant] chrysanthemum — Chrysanthemum morifolium
-   cand q=0.97 total=11.15 File:Chrysanthemum - September 2022 - Sarah Stierch.jpg
-   -> saved 388x720 from File:Chrysanthemum - September 2022 - Sarah Stierch.jpg (CC BY 4.0, Missvain)
-[plant] yucca — Yucca gigantea
-   cand q=0.03 total=1.70 File:Yucca gigantea - Jardín Botánico Canario Viera y Clavijo - Gran Canaria.jpg
-   cand q=0.70 total=8.39 File:Yucca elephantipes HRM2.JPG
-   cand q=0.10 total=2.38 File:Yucca arkansana in Christchurch Botanic Gardens 01.jpg
-   cand q=0.40 total=5.34 File:Yucca gigantea kz01.jpg
-   cand q=0.40 total=5.29 File:Yucca gigantea kz05.jpg
-   cand q=0.70 total=8.24 File:Yucca gigantea kz03.jpg
-   cand q=0.66 total=7.76 File:Yucca gigantea kz02.jpg
-   -> saved 819x720 from File:Yucca elephantipes HRM2.JPG (CC BY-SA 4.0, Cillas)
-[plant] agave — Agave americana
-   cand q=1.00 total=11.90 File:Variegated Century Plant -- Agave americana 'Marginata'.jpg
-   -> saved 730x720 from File:Variegated Century Plant -- Agave americana 'Marginata'.jpg (CC BY-SA 4.0, Jim Evans)
-[plant] aloe — Aloe vera
-   cand q=0.77 total=9.38 File:A potted aloe vera plant.jpg
-   cand q=0.10 total=2.58 File:Aloe vera plant in a container.jpg
-   cand q=0.97 total=11.24 File:Aloe Vera in a metal Pot.jpg
-   -> saved 488x720 from File:Aloe Vera in a metal Pot.jpg (CC BY-SA 4.0, Slyronit)
-[plant] cycas — Cycas revoluta
-   cand q=1.00 total=11.45 File:Cycas revoluta MHNT.BOT.2018.28.17.jpg
-   -> saved 955x720 from File:Cycas revoluta MHNT.BOT.2018.28.17.jpg (CC BY-SA 3.0, Roger Culos)
-[plant] opuntia — Opuntia ficus-indica
-   cand q=0.40 total=5.45 File:Prickly pears.jpg
-   cand q=1.00 total=11.39 File:Hint inciri - Indian fig - Opuntia ficus-indica 02.JPG
-   -> saved 1102x628 from File:Hint inciri - Indian fig - Opuntia ficus-indica 02.JPG (CC BY-SA 4.0, Zeynel Cebeci)
-[plant] pampas — Cortaderia selloana
-   cand q=0.10 total=2.45 File:Cortaderia selloana A74194920240831.jpg
-   cand q=0.10 total=2.40 File:Cortaderia selloana 20260613.jpg
-   cand q=1.00 total=11.34 File:Cortaderia selloana, Parque Quinta Normal.jpg
-   -> saved 710x586 from File:Cortaderia selloana, Parque Quinta Normal.jpg (CC BY-SA 4.0, Rjcastillo)
-[plant] pennisetum — Pennisetum setaceum
-   cand q=0.98 total=11.23 File:Tender Fountain Grass (405627220).jpg
-   -> saved 1105x715 from File:Tender Fountain Grass (405627220).jpg (CC BY-SA 2.0, Dinesh Valke from Thane, India)
-[plant] papyrus — Cyperus papyrus
-   cand q=0.33 total=4.77 File:Cyperus papyrus kz10.jpg
-   cand q=0.73 total=8.73 File:Cyperus papyrus kz11.jpg
-   cand q=1.00 total=11.34 File:Cyperus papyrus kz09.jpg
-   -> saved 174x720 from File:Cyperus papyrus kz09.jpg (CC BY-SA 4.0, Krzysztof Ziarnek, Kenraiz)
-[plant] tomato — Solanum lycopersicum
-   cand q=1.00 total=11.90 File:Tomato plant 2026 G2.jpg
-   -> saved 526x720 from File:Tomato plant 2026 G2.jpg (CC BY 4.0, George Chernilevsky)
-[plant] pepper — Capsicum annuum
-   cand q=1.00 total=11.45 File:Baby Bell pepper ''Capsicum annuum'' .jpg
-   -> saved 564x720 from File:Baby Bell pepper ''Capsicum annuum'' .jpg (CC BY-SA 3.0, Brocken Inaglory)
-[plant] lettuce — Lactuca sativa
-   cand q=0.40 total=5.74 File:2018-06-18 (109) Lactuca sativa (garden lettuce) at Bichlhäusl in Frankenfe
-   cand q=1.00 total=11.69 File:2018-06-01 (129) Lactuca sativa (garden lettuce) Nature at Bichlhäusl in Fr
-   -> saved 774x720 from File:2018-06-01 (129) Lactuca sativa (garden lettuce) Nature at Bichlhäusl in Frankenfels, Austria.jpg (CC BY-SA 4.0, GT1976)
-[plant] mint — Mentha spicata
-   cand q=0.40 total=5.67 File:Mint plants.jpg
-   cand q=0.40 total=5.61 File:Clay pot nests of a potter wasp Eumeninae on a mint stem in Dnipropetrovsk 
-   cand q=0.48 total=6.34 File:Clay pot nests of a potter wasp Eumeninae on a mint stem in Dnipropetrovsk 
-   cand q=1.00 total=11.51 File:Starr-170622-0751-Persicaria odorata-in pot home gardens-Residences Sand Is
-   -> saved 801x720 from File:Starr-170622-0751-Persicaria odorata-in pot home gardens-Residences Sand Island-Midway Atoll (35648270733).jpg (CC BY 3.0 us, Forest and Kim Starr)
-[plant] vine — Vitis vinifera
-   cand q=0.44 total=5.81 File:Edle Weinrebe, 'Vitis vinifera' subsp. 'vinifera.jpg
-   cand q=0.10 total=2.40 File:Vitis vinifera and Papaver rhoeas, Castelnau-de-Guers, Hérault 02.jpg
-   cand q=0.93 total=10.60 File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 01.jpg
-   cand q=0.40 total=5.30 File:Main Street Grapevine Texas by Raymond Lafourchette.jpg
-   cand q=0.83 total=9.61 File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 02.jpg
-   cand q=0.55 total=6.77 File:Grape worker.jpg
-   cand q=0.91 total=10.35 File:2011 02 23 006 Weinranke.jpg
-   -> saved 475x720 from File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 01.jpg (CC BY-SA 4.0, Agnes Monkelbaan)
-[plant] pot_terracotta — أصيص فخار
-   cand q=0.00 total=1.61 File:Terraccotta Flower Pot.jpg
-   cand q=0.69 total=8.44 File:Aniello Ascione - Carnations in a terracotta pot, with grapes, watermelon a
-   cand q=0.73 total=8.79 File:Clay pot 02.jpg
-   cand q=1.00 total=11.48 File:Clay Pot with Crow Statues.jpg
-   -> saved 639x720 from File:Clay Pot with Crow Statues.jpg (CC BY 4.0, Deepika Govindaraj)
-[plant] bench — مقعد حديقة
-   cand q=0.40 total=5.90 File:Front view of a wooden outdoor bench in Singapore Botanic Gardens with plan
-   cand q=0.40 total=5.84 File:Outdoor wooden bench in Singapore Botanic Gardens at golden hour.jpg
-   cand q=0.75 total=9.29 File:Garden wooden bench Heyrons High Easter Essex 01.jpg
-   cand q=1.00 total=11.74 File:Wooden bench in Copped Hall Kitchen Garden, Epping, Essex, England.jpg
-   -> saved 952x720 from File:Wooden bench in Copped Hall Kitchen Garden, Epping, Essex, England.jpg (CC BY-SA 4.0, Acabashi)
-[plant] boulder — صخرة زينة
-   cand q=0.75 total=9.29 File:Isolated boulder amongst the spruce trees - geograph.org.uk - 3230292.jpg
-   cand q=0.40 total=5.69 File:Isolated boulder east of Leanaidh near Scardroy - geograph.org.uk - 2979268
-   cand q=1.00 total=11.58 File:Huge isolated boulder east of Cnoc Scoraig, Ullapool - geograph.org.uk - 41
-   -> saved 607x473 from File:Huge isolated boulder east of Cnoc Scoraig, Ullapool - geograph.org.uk - 4157364.jpg (CC BY-SA 2.0, ian shiell)
-[plant] lamp_post — فانوس حديقة
-   cand q=0.40 total=5.90 File:Lamp post opposite 50 Ennismore Gardens, June 2023.jpg
-   cand q=0.40 total=5.84 File:Lamp post outside 6 Ennismore Gardens, June 2023.jpg
-   cand q=0.42 total=5.99 File:Lamp post on pavement outside 44 Ennismore Gardens, Knightsbridge, June 202
-   cand q=0.40 total=5.74 File:Lamp post on Henrietta Street, Covent Garden, September 2021.jpg
-   cand q=0.43 total=6.01 File:Lamp post outside 54 Ennismore Gardens, Knightsbridge, June 2023.jpg
-   cand q=0.40 total=5.63 File:Lamp post outside 39 Ennismore Gardens, Knightsbridge, June 2023.jpg
-   cand q=0.42 total=5.78 File:Lamp post outside 61 Ennismore Gardens, Knightsbridge, June 2023.jpg
-   !! no usable photo for lamp_post
+[texture] tiles <- Tiles144
+[texture] soil <- Ground082S
+[texture] mulch <- Ground082L
+[texture] deck <- WoodFloor052
+[texture] stone <- Tiles143
+[texture] hedge <- Grass007
+[texture] fabric <- Fabric081C
+[plant] olive — olive tree
+[clip] unavailable: operator torchvision::nms does not exist
+   clip=0.50 cut=0.50 q=0.10 total=0.40 File:Lun olive tree 1600 years.jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Olea europaea, Murviel-lès-Béziers.jpg
+   clip=0.48 cut=0.50 q=0.70 total=0.55 File:2021 03 25 18 03 51 evv034 Fig2B-CHIV14-tree.png
+   -> File:2021 03 25 18 03 51 evv034 Fig2B-CHIV14-tree.png (CC BY-SA 4.0, Mart Krupovic, Ning Zhi, Jungang Li, Gangqing Hu, Eugene V. Koonin, Susan Wong, Sofiya Shevchenko, Keji Zhao, Neal S. Yo)
+[plant] orange — orange tree
+   clip=0.50 cut=0.50 q=0.62 total=0.53 File:Ambersweet oranges.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Oranges - whole-halved-segment.jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Citrus-sinensis-fruto.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:British School - Ornamental Garden with a Figure, Ducks and an Or
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Orange Garden in Sittong.jpg
+   -> File:Oranges - whole-halved-segment.jpg (CC BY-SA 4.0, Ivar Leidus)
+[plant] lemon — lemon tree
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Lemon.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Citrus flower 2019-06-13 09-54-06 (C)-PSD.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Lemon - whole and split.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:Unripe fruits of Citrus limon.jpg
+   clip=0.48 cut=0.50 q=0.39 total=0.47 File:Lemon tree - Tower Hill Botanical Garden.jpg
+   -> File:Lemon.jpg (CC BY-SA 2.5, André Karwath aka Aka)
+[plant] pomegranate — pomegranate tree
+   clip=0.50 cut=0.50 q=0.10 total=0.40 File:Granado (Punica granatum), Mahdia, Túnez, 2016-09-03, DD 02.jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Punica granatum fruit Grenade.jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Punica granatum (pomegranate), close-up of orange-red flowers and
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:Punica granatum (pomegranate), pomegranate shrub with an orange-r
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Punica protopunica Socotra.JPG
+   -> File:Punica granatum fruit Grenade.jpg (CC0, Jebulon)
+[plant] fig — fig tree
+   clip=0.50 cut=0.50 q=0.10 total=0.40 File:Ficus carica. Santiago de Compostela. Galiza.jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Ficus carica. Santiago de Compostela.jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Ficus carica July 2026-1.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Fig Tree leaves (Ficus carica).jpg
+   clip=0.48 cut=0.50 q=0.78 total=0.56 File:Ficus auriculata.jpg
+   -> File:Ficus auriculata.jpg (CC BY-SA 3.0, കാക്കര)
+[plant] apricot — apricot tree
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Apricots.jpg
+   clip=0.49 cut=0.50 q=0.45 total=0.49 File:Prunus armeniaca flowers in Kharkov.jpg
+   clip=0.49 cut=0.50 q=0.95 total=0.61 File:Apricot fruits on tree, Niğde 2017-08-05 01-1.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:Prunus armeniaca in Hatay, Altınözü.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.39 File:Prunus armeniaca, Apricot, Khubani (खुबानी).jpg
+   -> File:Apricots.jpg (CC BY-SA 3.0, Fir0002)
+[plant] apple — apple tree
+   clip=0.50 cut=0.50 q=0.10 total=0.40 File:Tree with red apples in Barkedal 4.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Apple-tree blossoms 2017 G3.jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Malus domestica (Apple) flowers 3.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Malus domestica (Apple) flowers 2.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.39 File:Siemianowice Malus domestica bark.jpg
+   -> File:Apple-tree blossoms 2017 G3.jpg (Public domain, George Chernilevsky)
+[plant] almond — almond tree
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Almonds - in shell, shell cracked open, shelled, blanched.jpg
+   clip=0.49 cut=0.50 q=0.79 total=0.57 File:Prunus dulcis LC0009.jpg
+   clip=0.49 cut=0.50 q=0.66 total=0.54 File:Vincent van Gogh - Almond blossom - Google Art Project.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Prunus dulcis fruit (Ab plant 67).jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Almond shell.jpg
+   -> File:Almonds - in shell, shell cracked open, shelled, blanched.jpg (CC BY-SA 4.0, Ivar Leidus)
+[plant] date_palm — date palm tree
+   clip=0.50 cut=0.50 q=0.75 total=0.56 File:Boat on Euphrates.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Date palms backlit at sunset, Margarita Island.jpg
+   clip=0.48 cut=0.50 q=0.45 total=0.48 File:Phoenix dactylifera0.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Phoenix dactylifera2.jpg
+   clip=0.48 cut=0.50 q=0.45 total=0.48 File:Phoenix dactylifera, date palm 7026.jpg
+   -> File:Date palms backlit at sunset, Margarita Island.jpg (CC0, Wilfredo Rodríguez (Wilfredor))
+[plant] canary_palm — canary island date palm tree
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Phoenix canariensis kz05 (cropped).jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Phoenix canariensis 003.jpg
+   clip=0.49 cut=0.50 q=0.35 total=0.46 File:Low-key image of Canary Island date palm bark (Phoenix canariensi
+   clip=0.48 cut=0.50 q=0.45 total=0.48 File:Haria - Phoenix canariensis 01.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.39 File:Phoenix canariensis qtl1.jpg
+   -> File:Phoenix canariensis kz05 (cropped).jpg (CC BY-SA 4.0, Krzysztof Ziarnek, Kenraiz)
+[plant] washingtonia — mexican fan palm tree
+   clip=0.50 cut=0.50 q=0.75 total=0.56 File:Washingtonia robusta - Lanzarote.JPG
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:2022-02-20 Washingtonia robusta, Las Flores, Todos Santos, Baja C
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Washingtonia robusta (Tenerife).jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Washingtonia Robusta Muğla IMG 9264.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:2023-03-29 Washingtonia robusta, Cataviña, Ensenada, Baja Califor
+   -> File:Washingtonia robusta (Tenerife).jpg (CC0, Uvtarex)
+[plant] dwarf_palm — european fan palm shrub
+   clip=0.50 cut=0.50 q=0.28 total=0.44 File:Chamaerops humilis (fruits).jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Chamaerops humilis (Zingaro)015.jpg
+   clip=0.47 cut=0.50 q=0.45 total=0.48 File:Chamaerops humilis kz27.jpg
+   clip=0.47 cut=0.50 q=0.78 total=0.56 File:Chamaerops humilis kz06.jpg
+   clip=0.47 cut=0.50 q=0.40 total=0.47 File:European fan palm detail.jpg
+   -> File:Chamaerops humilis (Zingaro)015.jpg (CC BY-SA 2.5, tato grasso)
+[plant] cypress — italian cypress tree
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Schenna (IT), Chiesa di Santa Maria Assunta -- 2026 -- 3836-40.jp
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Mediterranean cypress (Cupressus sempervirens) bark, Jardim da Pr
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Ermita de Santo Domingo, Lécera, Zaragoza, España, 2017-01-04, DD
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Cypress Halefka.JPG
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Cupressus sempervirens kz02.jpg
+   -> File:Schenna (IT), Chiesa di Santa Maria Assunta -- 2026 -- 3836-40.jpg (CC BY-SA 4.0, Dietmar Rabich)
+[plant] thuja — thuja conifer shrub
+   clip=0.50 cut=0.50 q=0.40 total=0.47 File:Lasius niger y Cinara tujafilina en Thuja orientalis.jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Thuja occidentalis - cone 1 (aka).jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Northern Whitecedar (Thuja occidentalis) - Algonquin Provincial P
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Thuja occidentalis qtl1.jpg
+   clip=0.48 cut=0.50 q=0.70 total=0.55 File:Platycladus orientalis MHNT.BOT.2007.52.7.jpg
+   -> File:Northern Whitecedar (Thuja occidentalis) - Algonquin Provincial Park, Ontario 2019-09-20.jpg (CC BY-SA 4.0, Ryan Hodnett)
+[plant] jacaranda — jacaranda tree
+   clip=0.50 cut=0.50 q=0.75 total=0.56 File:Jacaranda (Jacaranda mimosifolia) - Lisbon - Portugal.jpg
+   clip=0.49 cut=0.50 q=0.40 total=0.47 File:Jacaranda tree (Jacaranda mimosifolia), Parque urbano vale da mon
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Jacaranda (Jacaranda mimosifolia) at Penafiel Palace - Lisbon - P
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:Jacaranda tree (Jacaranda mimosifolia) in bloom, Miguel Bombarda 
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:Jacaranda tree .jpg
+   -> File:Jacaranda (Jacaranda mimosifolia) - Lisbon - Portugal.jpg (CC BY-SA 4.0, NorbertNagel)
+[plant] ficus — ficus tree
+   clip=0.50 cut=0.50 q=0.40 total=0.47 File:Ficus microcarpa - La Gomera 02.jpg
+   clip=0.49 cut=0.50 q=0.03 total=0.38 File:Trunk of a Ficus microcarpa tree at Kambalakonda WIldlife Sanctua
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Ficus Microcarpa Beringin Cina.jpg
+   clip=0.48 cut=0.50 q=0.60 total=0.52 File:Ficus retusa bonsai D201207 trunk.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.39 File:Ficus microcarpa hemiepiphyte Burke St Boulia Central Western Que
+   -> File:Ficus retusa bonsai D201207 trunk.jpg (Public domain, Tangopaso)
+[plant] magnolia — southern magnolia tree
+   clip=0.50 cut=0.50 q=0.75 total=0.56 File:Magnolia flower Duke campus.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Magnolia × soulangeana blossom.jpg
+   clip=0.49 cut=0.50 q=0.98 total=0.62 File:Sunstar between the branches of a southern magnolia (Magnolia gra
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Magnolia grandiflora - flower 1.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:UCB Magnolia grandiflora habit.JPG
+   -> File:Magnolia × soulangeana blossom.jpg (CC BY 1.0, James F.)
+[plant] melia — chinaberry tree
+   clip=0.50 cut=0.50 q=0.40 total=0.47 File:Pond of Kuruwapari Chaudharitol- Inaruwa, Kosi Municipality-WLV-2
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Melia azedarach during winter season, Burj Bhalaike.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:Pigeons perched on a chinaberry tree (Melia azedarach), Jardim da
+   clip=0.48 cut=0.50 q=0.61 total=0.52 File:Melia azedarach 2848.jpg
+   -> File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg (CC BY-SA 4.0, Zeynel Cebeci)
+[plant] rose — rose bush with flowers
+   clip=0.50 cut=0.50 q=0.40 total=0.47 File:Bush Rose Garden - Salem, Oregon.jpg
+   clip=0.49 cut=0.50 q=0.40 total=0.47 File:Bush Rose Garden - Salem, Oregon - 14636926893.jpg
+   clip=0.49 cut=0.50 q=0.08 total=0.39 File:Bush Rose Garden - Salem, Oregon - 14614897124.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Bush Rose Garden - Salem, Oregon - 14430311160.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Rosa rubiginosa (sweet briar, eglantine), flowering shrub (SaatPi
+   -> File:Rosa rubiginosa (sweet briar, eglantine), flowering shrub (SaatPilot).jpg (CC BY 4.0, Steffen Bauer (www.saatpilot.de))
+[plant] bougainvillea — bougainvillea shrub with flowers
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Bougainvillea 15.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:Bougainvillea spectabilis 01.JPG
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:Common Emigrant (Catopsilia pomona) on a Bougainvillea species in
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Bougainvillea spectabilis in Kyiv.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.39 File:Wild green shrub with beautiful orange flowers.jpg
+   -> File:Bougainvillea spectabilis in Kyiv.jpg (CC BY 4.0, Ввласенко)
+[plant] oleander — oleander shrub with flowers
+   clip=0.50 cut=0.50 q=0.10 total=0.40 File:Nerium oleander Tunisia 01.jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Nerium oleander Tassili.png
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Oleander (Nerium oleander) habit.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:Nerium oleander plant.jpg
+   clip=0.48 cut=0.50 q=0.72 total=0.55 File:Two Girls with an Oleander Bush, by Gustav Klimt, c. 1890-1892, o
+   -> File:Two Girls with an Oleander Bush, by Gustav Klimt, c. 1890-1892, oil on canvas - California Palace of the Legion of Honor - San Francisco, CA - DSC02760.jpg (Public domain, Daderot)
+[plant] hibiscus — hibiscus shrub
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Yellow Hibiscus (Hibiscus rosa-sinensis).jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Hibiscus rosa sinensis plenus-3-bsi-yercaud-salem-India.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Hibiscus rosa sinensis plenus-2-bsi-yercaud-salem-India.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:Hibiscus rosa sinensis-2-xavier cottage-yercaud-salem-India.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:Hibiscus rosa sinensis-1-xavier cottage-yercaud-salem-India.jpg
+   -> File:Yellow Hibiscus (Hibiscus rosa-sinensis).jpg (CC BY-SA 4.0, Antiidistorian)
+[plant] lavender — lavender bush
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Vanessa cardui on Lavandula angustifolia-2459.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Lavandula angustifolia in Sedovo 1.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:Lavendel Mailette (Lavandula angustifolia) Blumengärten Hirschste
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Tournefortia gnaphalodes (bay lavender) (San Salvador Island, Bah
+   clip=0.48 cut=0.50 q=0.10 total=0.39 File:Lavandula angustifolia june.jpg
+   -> File:Vanessa cardui on Lavandula angustifolia-2459.jpg (CC BY-SA 4.0, Isiwal)
+[plant] rosemary — rosemary bush
+   clip=0.50 cut=0.50 q=0.92 total=0.60 File:Rosmarinus officinalis MHNT.BOT.2008.1.19.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Rosmarinus officinalis133095382.jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Rosmarinus officinalis (1).jpg
+   clip=0.48 cut=0.50 q=0.68 total=0.54 File:Rosmarinus officinalis in Vieussan.jpg
+   clip=0.48 cut=0.50 q=0.56 total=0.51 File:Rosemary bush, Livermead - geograph.org.uk - 7788339.jpg
+   -> File:Rosmarinus officinalis133095382.jpg (CC BY 2.0, THOR)
+[plant] boxwood — boxwood shrub
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Buxus sempervirens topiary at RHS Garden Hyde Hall, Essex, Englan
+   clip=0.47 cut=0.50 q=0.99 total=0.61 File:Buis taillé FR 2013.jpg
+   clip=0.47 cut=0.50 q=0.99 total=0.62 File:Buxus sempervirens bush.jpg
+   clip=0.47 cut=0.50 q=0.08 total=0.39 File:Vitoria - Jardín de la Muralla 02.jpg
+   clip=0.46 cut=0.50 q=1.00 total=0.61 File:Print, Design for Garden Parterres with Scroll Motifs and Boxwood
+   -> File:Buxus sempervirens topiary at RHS Garden Hyde Hall, Essex, England.jpg (CC BY-SA 4.0, Acabashi)
+[plant] photinia — photinia red robin shrub
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Photinia × fraseri 'Red Robin' kz03.jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Photinia fraseri 'Red Robin'.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Photinia × fraseri 'Red Robin' kz02.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:Photinia × fraseri 'Red Robin' kz01.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Photinia shrub.jpg
+   -> File:Photinia × fraseri 'Red Robin' kz03.jpg (CC BY-SA 4.0, Krzysztof Ziarnek, Kenraiz)
+[plant] pittosporum — pittosporum tobira shrub
+   clip=0.50 cut=0.50 q=0.73 total=0.56 File:Pittosporum tobira EMatte.jpg
+   clip=0.49 cut=0.50 q=0.40 total=0.47 File:Pittosporum tobira - Flickr - peganum.jpg
+   clip=0.49 cut=0.50 q=0.87 total=0.59 File:Піттоспорум Тобіра IMG20230909151918.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:Піттоспорум Тобіра IMG20230909151856.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Japanese Cheesewood -- Pittosporum tobira.jpg
+   -> File:Japanese Cheesewood -- Pittosporum tobira.jpg (CC BY-SA 4.0, Jim Evans)
+[plant] myrtle — myrtle shrub
+   clip=0.50 cut=0.50 q=0.10 total=0.40 File:Common Myrtle, Myrtus communis, Highdown Gardens, Worthing 1.jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Myrtus communis L. subsp. communis - 52504998280.png
+   clip=0.49 cut=0.50 q=0.94 total=0.61 File:Myrtus communis L. subsp. communis - 52504522196.png
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Myrtus communis L. subsp. communis.png
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:(MHNT) Myrtus communis subsp. tarentina.jpg
+   -> File:Myrtus communis L. subsp. communis.png (CC BY 2.0, LIGURIAN VASCULAR FLORA)
+[plant] lantana — lantana shrub with flowers
+   clip=0.50 cut=0.50 q=0.10 total=0.40 File:Lantana camara shrub.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Lantana camara floret.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Грмушка Lantana (Lantana camara).jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:Lantana camara tree.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:LantanaFlowerLeaves.jpg
+   -> File:Lantana camara floret.jpg (CC0, Lokeswaran Kaliyappan)
+[plant] jasmine — jasmine shrub
+   clip=0.50 cut=0.50 q=0.40 total=0.47 File:Jasminum officinale (2464481307).jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Jasminum officinale (517634955).jpg
+   clip=0.49 cut=0.50 q=0.68 total=0.54 File:Jasminum officinale-IMG 3470.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Jasminum officinale - Bot. Mag. 31, 1787.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:JasminumSambac.jpg
+   -> File:Jasminum officinale - Bot. Mag. 31, 1787.jpg (Public domain, Botanical Magazine)
+[plant] wisteria — wisteria tree with purple flowers
+   clip=0.50 cut=0.50 q=0.10 total=0.40 File:Wisteria sinensis, Gibraltar.JPG
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Wisteria sinensis 01.jpg
+   clip=0.48 cut=0.50 q=0.83 total=0.58 File:Wisteria sinensis in Estaing 01.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:029 Great tit standing on flowering Wisteria in Glâne District Ph
+   clip=0.48 cut=0.50 q=0.94 total=0.60 File:Wisteria sinensis ‘Alba’ (white Chinese wisteria), hanging white 
+   -> File:Wisteria sinensis 01.jpg (CC BY-SA 4.0, Krzysztof Golik)
+[plant] ivy — ivy plant
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:(MHNT) Hedera helix - immature inflorescences.jpg
+   clip=0.49 cut=0.50 q=0.71 total=0.55 File:Hedera helix Dover.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Hedera helix Siemianowice.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Plectranthus verticillatus in a ceramic pot.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Hedera helix MHNT.BOT.2021.17.9.jpg
+   -> File:(MHNT) Hedera helix - immature inflorescences.jpg (CC BY-SA 4.0, Didier Descouens)
+[plant] strelitzia — bird of paradise plant
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Strelitzia reginae MHNT.BOT.2009.13.52.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Strelitzia larger.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Strelitzia reginae-20091014-RM-115622.jpg
+   clip=0.48 cut=0.50 q=0.70 total=0.55 File:Bird of Paradise flower.JPG
+   clip=0.48 cut=0.50 q=0.63 total=0.53 File:Strelitzia reginae-184210.jpg
+   -> File:Strelitzia reginae MHNT.BOT.2009.13.52.jpg (CC BY-SA 3.0, Roger Culos)
+[plant] agapanthus — agapanthus plant with blue flowers
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Bloemknop van een Agapanthus 'White Heaven'. 18-07-2023. (d.j.b) 
+   clip=0.49 cut=0.50 q=0.40 total=0.47 File:Agapanthus -- 2021 -- 3928.jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Agapanthus 'White Heaven', ingetogen schoonheid van de ontluikend
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Agapanthus praecox Snow White. 03-08-2024 (d.j.b.).jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Agapanthus africanus 01.JPG
+   -> File:Bloemknop van een Agapanthus 'White Heaven'. 18-07-2023. (d.j.b) 02.jpg (CC BY-SA 4.0, Dominicus Johannes Bergsma)
+[plant] geranium — geranium plant
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Staande geranium Pelargonium zonale wit. 20-06-2025. (actm.) 02.j
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Rose Geranium.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Pelargonium 'Angel Eyes Randy', Jardín Botánico de Múnich, Aleman
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:(MHNT) Pelargonium graveolens flower and leaves.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Geranium Flower pot 154925.jpg
+   -> File:Staande geranium Pelargonium zonale wit. 20-06-2025. (actm.) 02.jpg (CC BY-SA 4.0, Agnes Monkelbaan
+Staande geranium Pelargonium zonale wit. 20-06-2025. (actm.) 03.jpg
+Staande geranium Pelargonium zonale)
+[plant] petunia — petunia plant
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Petunia violacea Edwards's Bot. Reg. 19. 1626. 1833.jpg
+   clip=0.49 cut=0.50 q=0.91 total=0.60 File:Petunia × hybrida - Karlsruhe.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Petunia ×atkinsiana.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Petunia (Petunia ×atkinsiana).jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Petunia Pot (2582450057).jpg
+   -> File:Petunia violacea Edwards's Bot. Reg. 19. 1626. 1833.jpg (Public domain, Lindley, artist: Sarah Ann Drake)
+[plant] marigold — marigold plant
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Große Blaue Holzbiene Tagetes-20241026-RM-152720.jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Intercropping coconut n Tagetes erecta.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Tagetes erecta 26122014 (2).jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Ringelblume mit Raureif-20211123-RM-110947.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Tagetes erecta Mallika buds.jpg
+   -> File:Große Blaue Holzbiene Tagetes-20241026-RM-152720.jpg (CC BY-SA 4.0, Reinhold Möller Ermell)
+[plant] tulip — clump of tulip plants
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Red and white tulip at Myddelton House, Enfield, London.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Tulip agenensis ZE.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Red tulip (Tulipa agenensis).jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:A bouquet of red tulips in a basket.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Red tulips on a black table.jpg
+   -> File:Red and white tulip at Myddelton House, Enfield, London.jpg (CC BY-SA 4.0, Acabashi)
+[plant] hyacinth — hyacinth plants
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Hyacinthus orientalis et apis melifera.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Hyacinthus orientalis Blüte 01.JPG
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Pink Hyacinthus orientalis in Ontario.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Growing-and-caring-for-hyacinth-plants.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Hyacinthus orientalis 121824854.jpg
+   -> File:Hyacinthus orientalis et apis melifera.jpg (CC BY-SA 3.0, Dinkum)
+[plant] narcissus — clump of daffodil plants
+   clip=0.50 cut=0.50 q=0.45 total=0.49 File:Goodnestone House and Garden, A clump of daffodils completely in 
+   clip=0.49 cut=0.50 q=0.93 total=0.61 File:Jan Brueghel the Elder - Flowers in a Vase with a Clump of Cyclam
+   clip=0.49 cut=0.50 q=0.43 total=0.48 File:Narcissus 'Tête á Tête' at Nuthurst, West Sussex, England 01.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Narcissus bulb fly.JPG
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Narcissus 'Ice Follies' 02.jpg
+   -> File:Narcissus bulb fly.JPG (CC BY-SA 3.0, Richard Avery)
+[plant] lilium — lily plant with flowers
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Formosa lily, Nagai Park, Osaka.jpg
+   clip=0.49 cut=0.50 q=0.40 total=0.47 File:Polistes on Lilium.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Lilium kesselringianum in Sochi.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Lilium longiflorum (Easter Lily).JPG
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Asiatic hybrid lilium stereogram flipped.jpg
+   -> File:Formosa lily, Nagai Park, Osaka.jpg (CC BY-SA 4.0, Laitche)
+[plant] chrysanthemum — chrysanthemum plant
+   clip=0.50 cut=0.50 q=0.97 total=0.62 File:Chrysanthemum - September 2022 - Sarah Stierch.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Pink chrysanthemum 'Mei-Kyo' in Övre Tuntorp.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Flower pots in the rustic setup.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Chrysantheme rot tautropfen -20191024-RM-102058.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Chrysanthemum morifolium 08NOV.jpg
+   -> File:Pink chrysanthemum 'Mei-Kyo' in Övre Tuntorp.jpg (CC BY-SA 4.0, W.carter)
+[plant] yucca — yucca plant
+   clip=0.50 cut=0.50 q=0.03 total=0.38 File:Yucca gigantea - Jardín Botánico Canario Viera y Clavijo - Gran C
+   clip=0.49 cut=0.50 q=0.70 total=0.55 File:Yucca elephantipes HRM2.JPG
+   clip=0.49 cut=0.50 q=0.40 total=0.47 File:Yucca gigantea kz01.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Yucca gigantea kz05.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Yucca gigantea kz04.jpg
+   -> File:Yucca gigantea kz04.jpg (CC BY-SA 4.0, Krzysztof Ziarnek, Kenraiz)
+[plant] agave — agave plant
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Variegated Century Plant -- Agave americana 'Marginata'.jpg
+   clip=0.49 cut=0.50 q=0.70 total=0.55 File:Agave July 2011-1.jpg
+   clip=0.49 cut=0.50 q=0.99 total=0.62 File:Agave americana 009.JPG
+   clip=0.48 cut=0.50 q=0.45 total=0.48 File:20250702 Agave americana.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Agave americana - JARDIN D'ESSAI OUIDAH - 20.jpg
+   -> File:Variegated Century Plant -- Agave americana 'Marginata'.jpg (CC BY-SA 4.0, Jim Evans)
+[plant] aloe — aloe vera plant
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Aloe vera Lanzarote.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Aloe vera MHNT.BOT.2011.3.95.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Split Aloe.jpg
+   clip=0.48 cut=0.50 q=0.77 total=0.56 File:A potted aloe vera plant.jpg
+   clip=0.47 cut=0.50 q=0.10 total=0.39 File:Aloe vera plant in a container.jpg
+   -> File:Aloe vera Lanzarote.jpg (CC BY-SA 3.0, H. Zell)
+[plant] cycas — sago palm cycas plant
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Cycas revoluta MHNT.BOT.2018.28.17.jpg
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Cycas revoluta1327A.JPG
+   clip=0.49 cut=0.50 q=0.98 total=0.62 File:Cycas revoluta Thunb. - šiška.JPG
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:Cycas du Japon - JARDIN D'ESSAI OUIDAH - 15.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:2016 Cycas revoluta. Funchal. Madeira. Portugal-111.jpg
+   -> File:Cycas revoluta MHNT.BOT.2018.28.17.jpg (CC BY-SA 3.0, Roger Culos)
+[plant] opuntia — prickly pear cactus plant
+   clip=0.50 cut=0.50 q=0.40 total=0.47 File:Prickly pears.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Hint inciri - Indian fig - Opuntia ficus-indica 02.JPG
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Opuntia ficus-indica, Springbokvlakte.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Opuntia ficus indica Spain.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Cactus (Opuntia phaeacantha) flower.JPG
+   -> File:Hint inciri - Indian fig - Opuntia ficus-indica 02.JPG (CC BY-SA 4.0, Zeynel Cebeci)
+[plant] pampas — pampas grass plant
+   clip=0.50 cut=0.50 q=0.10 total=0.40 File:Cortaderia selloana A74194920240831.jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Cortaderia selloana 20260613.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Cortaderia selloana, Parque Quinta Normal.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:Cortaderia selloana 145033784.jpg
+   clip=0.48 cut=0.50 q=0.09 total=0.39 File:Cortaderia selloana 44913616.jpg
+   -> File:Cortaderia selloana, Parque Quinta Normal.jpg (CC BY-SA 4.0, Rjcastillo)
+[plant] pennisetum — fountain grass plant
+   clip=0.50 cut=0.50 q=0.98 total=0.62 File:Tender Fountain Grass (405627220).jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Purple fountain grass (405627779).jpg
+   clip=0.49 cut=0.50 q=0.45 total=0.48 File:Fountain grass (405628386).jpg
+   clip=0.48 cut=0.50 q=0.98 total=0.62 File:Fountain grass (357069265).jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Rose fountain grass (357071055).jpg
+   -> File:Rose fountain grass (357071055).jpg (CC BY-SA 2.0, Dinesh Valke from Thane, India)
+[plant] papyrus — papyrus plant
+   clip=0.50 cut=0.50 q=0.73 total=0.56 File:Cyperus papyrus kz11.jpg
+   clip=0.49 cut=0.50 q=0.33 total=0.46 File:Cyperus papyrus kz10.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Cyperus papyrus kz09.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:Cyperus papyrus kz08.jpg
+   clip=0.48 cut=0.50 q=0.06 total=0.39 File:Riserva Fiume Ciane-Saline 2024 h –papyrus.jpg
+   -> File:Cyperus papyrus kz09.jpg (CC BY-SA 4.0, Krzysztof Ziarnek, Kenraiz)
+[plant] tomato — tomato plant
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Tomato plant 2026 G2.jpg
+   clip=0.49 cut=0.50 q=0.40 total=0.47 File:Organic home-grown tomatoes - unripe to ripe.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Tomato je.jpg
+   clip=0.48 cut=0.50 q=0.84 total=0.58 File:Solanum lycopersicum 'Brandywine Red' (tomato), ripe fruits on th
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Tomato plant 2026 G3.jpg
+   -> File:Tomato plant 2026 G2.jpg (CC BY 4.0, George Chernilevsky)
+[plant] pepper — pepper plant
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Baby Bell pepper ''Capsicum annuum'' .jpg
+   clip=0.49 cut=0.50 q=0.45 total=0.49 File:Capsicum annuum MHNT.BOT.2007.40.74.jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Capsicum annuum var. Fiesta - MHNT.jpg
+   clip=0.48 cut=0.50 q=0.10 total=0.40 File:Capsicum - Mercado Municipal Funchal 02.jpg
+   clip=0.48 cut=0.50 q=0.75 total=0.56 File:Capsicum annuum 'Black Pearl' 03039.jpg
+   -> File:Baby Bell pepper ''Capsicum annuum'' .jpg (CC BY-SA 3.0, Brocken Inaglory)
+[plant] lettuce — lettuce plant
+   clip=0.50 cut=0.50 q=1.00 total=0.62 File:Lactuca sativa 'Lollo Bionda'.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Lactuca sativa 'Ashbrook'.jpg
+   clip=0.49 cut=0.50 q=1.00 total=0.62 File:Romaine lettuce.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:2018-06-18 (109) Lactuca sativa (garden lettuce) at Bichlhäusl in
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:2018-06-01 (129) Lactuca sativa (garden lettuce) Nature at Bichlh
+   -> File:Lactuca sativa 'Lollo Bionda'.jpg (CC BY-SA 4.0, DeFacto)
+[plant] mint — mint plant
+   clip=0.50 cut=0.50 q=0.40 total=0.47 File:00 1984 Grüne Minze (Mentha Spicata) - Schmetterling (Weissling).
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Mentha spicata 15-p.bot-mentha.spic-10.jpg
+   clip=0.49 cut=0.50 q=0.40 total=0.47 File:Mentha spicata var. viridis kz01.jpg
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Starr-080608-7435-Mentha spicata-leaves-Water plant Sand Island-M
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Mentha spicata var. viridis kz02.jpg
+   -> File:00 1984 Grüne Minze (Mentha Spicata) - Schmetterling (Weissling).jpg (CC BY-SA 4.0, W. Bulach)
+[plant] vine — grapevine plant
+   clip=0.50 cut=0.50 q=0.44 total=0.48 File:Edle Weinrebe, 'Vitis vinifera' subsp. 'vinifera.jpg
+   clip=0.49 cut=0.50 q=0.10 total=0.40 File:Vitis vinifera and Papaver rhoeas, Castelnau-de-Guers, Hérault 02
+   clip=0.49 cut=0.50 q=0.93 total=0.60 File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 
+   clip=0.48 cut=0.50 q=0.83 total=0.58 File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 
+   clip=0.48 cut=0.50 q=0.55 total=0.51 File:Grape worker.jpg
+   -> File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 01.jpg (CC BY-SA 4.0, Agnes Monkelbaan)
+[plant] pot_terracotta — terracotta flower pot
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Hanging terracotta flower pots with succulents Arta Mallorca.jpg
+   clip=0.48 cut=0.50 q=0.51 total=0.50 File:Paul Cézanne - Terracotta Pots and Flowers (Pots en terre cuite e
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Terraccotta Flower Pot.jpg
+   clip=0.47 cut=0.50 q=0.69 total=0.54 File:Aniello Ascione - Carnations in a terracotta pot, with grapes, wa
+   clip=0.47 cut=0.50 q=0.73 total=0.55 File:Clay pot 02.jpg
+   -> File:Hanging terracotta flower pots with succulents Arta Mallorca.jpg (CC BY-SA 4.0, Steffen Mokosch)
+[plant] bench — wooden garden bench
+   clip=0.50 cut=0.50 q=0.40 total=0.47 File:Front view of a wooden outdoor bench in Singapore Botanic Gardens
+   clip=0.49 cut=0.50 q=0.40 total=0.47 File:Outdoor wooden bench in Singapore Botanic Gardens at golden hour.
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Garden wooden bench Heyrons High Easter Essex 01.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Wooden bench in Copped Hall Kitchen Garden, Epping, Essex, Englan
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Bredevoort (NL), Parkbank -- 2016 -- 1398.jpg
+   -> File:Wooden bench in Copped Hall Kitchen Garden, Epping, Essex, England.jpg (CC BY-SA 4.0, Acabashi)
+[plant] boulder — large boulder rock
+   clip=0.49 cut=0.50 q=0.75 total=0.56 File:Isolated boulder amongst the spruce trees - geograph.org.uk - 323
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:Isolated boulder east of Leanaidh near Scardroy - geograph.org.uk
+   clip=0.48 cut=0.50 q=0.10 total=0.39 File:Cote Granite Rose pano.jpg
+   clip=0.48 cut=0.50 q=1.00 total=0.62 File:Granite boulder beside Argyll and Sutherland Highlanders War Memo
+   clip=0.47 cut=0.50 q=1.00 total=0.62 File:Huge isolated boulder east of Cnoc Scoraig, Ullapool - geograph.o
+   -> File:Granite boulder beside Argyll and Sutherland Highlanders War Memorial, Oban, July 2020.jpg (CC BY 4.0, Blood Red Sandman)
+[plant] lamp_post — garden lamp post
+   clip=0.50 cut=0.50 q=0.40 total=0.47 File:Lamp post opposite 50 Ennismore Gardens, June 2023.jpg
+   clip=0.49 cut=0.50 q=0.40 total=0.47 File:Lamp post outside 6 Ennismore Gardens, June 2023.jpg
+   clip=0.49 cut=0.50 q=0.42 total=0.48 File:Lamp post on pavement outside 44 Ennismore Gardens, Knightsbridge
+   clip=0.48 cut=0.50 q=0.40 total=0.47 File:View of a row of lamp posts from the Classic Car Boot Sale - geog
+   clip=0.48 cut=0.50 q=0.43 total=0.48 File:Lamp post outside 54 Ennismore Gardens, Knightsbridge, June 2023.
+   -> File:Lamp post outside 54 Ennismore Gardens, Knightsbridge, June 2023.jpg (CC BY-SA 4.0, No Swan So Fine)
