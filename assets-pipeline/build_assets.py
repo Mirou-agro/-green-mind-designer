@@ -192,6 +192,10 @@ def sheet(pid, rows):
     im.save(CAND / f"{pid}.jpg", quality=80)
 
 def build_plants(only=None):
+    if not clip():
+        log("!! CLIP unavailable — keeping existing plant photos (no regeneration)")
+        pj0 = OUT_P / "plants.json"
+        return json.loads(pj0.read_text("utf-8")) if pj0.exists() else []
     src = json.loads((ROOT / "assets-pipeline" / "plants.src.json").read_text("utf-8"))
     pj = OUT_P / "plants.json"; prev = {}
     if pj.exists():
@@ -270,6 +274,7 @@ def contact_sheet(plants):
 
 # ---------------- textures (ambientCG, CC0) ----------------
 # key, preferred ids, search queries, target colour (None = keep first), forbid opacity map
+PREFIX = {"stone": ("Rock", "Rocks", "PavingStones", "Bricks", "Cobblestone", "Stone"), "hedge": ("Moss", "Leaves", "Foliage", "Hedge", "Ivy", "Grass"), "deck": ("Planks", "WoodFloor", "WoodSiding")}
 TEX = [
     ("grass", ["Grass004"], ["grass"], None, True),
     ("gravel", ["Gravel022"], ["gravel"], None, True),
@@ -277,15 +282,15 @@ TEX = [
     ("tiles", [], ["terracotta tiles", "tiles", "floor tiles"], (178, 98, 62), True),
     ("soil", [], ["soil", "ground dirt", "ground"], (92, 66, 48), True),
     ("mulch", [], ["bark mulch", "wood chips", "forest ground"], (88, 60, 38), True),
-    ("deck", [], ["wood planks", "wood floor", "decking"], (150, 108, 72), True),
+    ("deck", [], ["planks", "wood planks", "wood siding"], (150, 108, 72), True),
     ("wood", ["Wood049"], ["wood"], None, True),
     ("bricks", ["Bricks090"], ["bricks"], None, True),
-    ("stone", [], ["stone wall", "rock wall", "cobblestone wall"], (176, 166, 150), True),
+    ("stone", [], ["stone wall", "rocks", "cobblestone", "rock"], (170, 160, 146), True),
     ("plaster", ["Plaster003"], ["plaster"], None, True),
     ("roof", ["RoofingTiles006"], ["roofing tiles"], None, True),
     ("concrete", ["Concrete034"], ["concrete"], None, True),
     ("sand", ["Ground054"], ["sand"], None, True),
-    ("hedge", [], ["hedge", "leaves", "ivy", "foliage", "moss"], (62, 100, 48), True),
+    ("hedge", [], ["moss", "hedge", "leaves", "ivy", "grass"], (58, 92, 44), True),
     ("metal", ["Metal032"], ["corrugated metal"], None, True),
     ("fabric", [], ["fabric", "canvas fabric", "linen"], (226, 218, 200), True),
 ]
@@ -335,9 +340,13 @@ def build_textures(force=False):
     for key, ids, qs, target, forbid in TEX:
         if key in rec and (OUT_T / f"{key}_color.jpg").exists() and not force: continue
         cands = [(aid, None) for aid in ids]
+        pre = PREFIX.get(key)
         for q in qs:
             for a in acg_search(q):
-                if a.get("assetId") and a["assetId"] not in [c[0] for c in cands]: cands.append((a["assetId"], preview_url(a)))
+                aid = a.get("assetId")
+                if not aid or aid in [c[0] for c in cands]: continue
+                if pre and not aid.startswith(pre): continue
+                cands.append((aid, preview_url(a)))
         if target:
             scored = []
             for aid, pv in cands[:30]:

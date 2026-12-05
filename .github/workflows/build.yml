@@ -55,8 +55,9 @@ jobs:
         env:
           ONLY_PLANTS: ${{ github.event.inputs.only_plants }}
         run: |
-          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet open_clip_torch "rembg[cpu]>=2.0.57" pillow requests
+          python -c "import torch, torchvision, open_clip; print('torch', torch.__version__, 'tv', torchvision.__version__)"
           MSG="$(git log -1 --pretty=%B)"
           export RETEX="${{ github.event.inputs.retex }}"
           T=$(echo "$MSG" | grep -o '\[retex=[^]]*\]' | head -1 | sed 's/\[retex=\(.*\)\]/\1/'); if [ -n "$T" ]; then export RETEX="$T"; fi
