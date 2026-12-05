@@ -45,7 +45,7 @@ def get(url, **kw):
             time.sleep(2 * (i + 1))
 
 OK_LIC = re.compile(r"^(cc0|cc-zero|public domain|pd|cc[- ]?by(-sa)?([- ]?\d(\.\d)?)?)", re.I)
-NEG = re.compile(r"(herbari|drawing|illustra|\bmap\b|diagram|phylogen|tree of life|seeds?\b|macro|insect|\bbee\b|butterfly|logo|stamp|painting|plate|köhler|kohler|sketch|scan|section|market|food|dish|juice|sliced|museum|postcard|aerial|satellite|church|chapel|castle|cathedral|street|\bcity\b|town|village|wood ?cut|lithograph|engraving)", re.I)
+NEG = re.compile(r"(herbari|drawing|illustra|\bmap\b|diagram|phylogen|tree of life|seeds?\b|macro|insect|\bbee\b|butterfly|logo|stamp|painting|plate|köhler|kohler|sketch|scan|section|market|food|dish|juice|sliced|museum|postcard|aerial|satellite|church|chapel|castle|cathedral|street|\bcity\b|town|village|wood ?cut|lithograph|engraving|\(PSF\)|clip ?art|icon|silhouette|vector|cartoon|emoji|coat of arms)", re.I)
 
 def strip_html(s):
     return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()[:120]
@@ -89,7 +89,8 @@ def tier_queries(p):
     sci, en = p["sci"], p["en"]
     png = [f'"{sci}" filemime:image/png', f'{en} filemime:image/png']
     white = [f'{sci} "white background"', f'{en} "white background"', f'{en} isolated', f'{sci} isolated']
-    if p["cat"] in SMALL or p["cat"] in ("shrub", "climber"): white += [f'{en} pot', f'{sci} pot']
+    if p["cat"] in SMALL or p["cat"] in ("shrub", "climber", "hedge"): white += [f'{en} pot', f'{sci} pot']
+    if p["cat"] in ("tree", "fruit", "palm", "conifer"): white += [f'young {en}', f'{en} in a pot', f'{sci} sapling', f'{en} nursery']
     if p["cat"] == "decor": png, white = [f'{en} filemime:image/png'], [f'{en} isolated', f'{en} "white background"']
     return [("png", q) for q in png] + [("white", q) for q in white] + [("habit", q) for q in (p.get("q") or [sci])]
 
@@ -98,20 +99,66 @@ def gather(p, cap=60):
     if p.get("pick"):
         picks = p["pick"] if isinstance(p["pick"], list) else [p["pick"]]
         for t in picks:
+            if t.startswith("ov:"):
+                c = ov_cand(ov_one(t), 0)
+                if c: c["pinned"] = True; c["tier"] = "pick"; out.append(c); seen.add(c["title"])
+                continue
             for pg in commons_file(t):
                 c = to_cand(pg, 0, 0, "pick")
                 if c: c["pinned"] = True; out.append(c); seen.add(c["title"])
     per = {"png": 0, "white": 0, "habit": 0}
     for qi, (tier, q) in enumerate(tier_queries(p)):
-        if per[tier] >= {"png": 14, "white": 16, "habit": 30}[tier]: continue
+        if per[tier] >= {"png": 14, "white": 22, "habit": 30}[tier]: continue
         for pg in sorted(commons_search(q, limit=16), key=lambda x: x.get("index", 99)):
             if pg.get("title") in seen: continue
             c = to_cand(pg, pg.get("index", 20), 0, tier)
             if c: seen.add(c["title"]); out.append(c); per[tier] += 1
         time.sleep(0.25)
         if len(out) >= cap: break
+    out = out[:cap]; per["ov"] = 0
+    for q in ov_queries(p):
+        for i, r in enumerate(ov_search(q)):
+            c = ov_cand(r, i)
+            if c and c["title"] not in seen: seen.add(c["title"]); out.append(c); per["ov"] += 1
+        time.sleep(1.5)
     log(f"   candidates: {per} (+pick {sum(1 for c in out if c.get('pinned'))})")
-    return out[:cap]
+    return out
+
+# ---------------- Openverse (Flickr CC photos) ----------------
+OV = "https://api.openverse.org/v1/images/"
+OV_OK = True
+def ov_lic(r):
+    l = (r.get("license") or "").lower(); v = r.get("license_version") or ""
+    return "CC0" if l == "cc0" else "Public domain" if l == "pdm" else f"CC {l.upper()} {v}".strip()
+def ov_cand(r, rank):
+    if not r or r.get("source") == "wikimedia" or (r.get("width") or 0) < 700 or (r.get("height") or 0) < 600: return None
+    if (r.get("license") or "").lower() not in ("cc0", "pdm", "by", "by-sa"): return None
+    t = strip_html(r.get("title") or "untitled")
+    if NEG.search(t): return None
+    return {"title": f"Openverse/{r.get('source', '?')}: {t}", "thumb": r.get("url"), "page": r.get("foreign_landing_url") or r.get("url"),
+            "license": ov_lic(r), "author": strip_html(r.get("creator") or "") or r.get("source", "Flickr"), "rank": rank,
+            "tier": "ov", "mime": "image/jpeg", "w": r.get("width") or 1024, "ovid": r.get("id")}
+def ov_search(q, n=20):
+    global OV_OK
+    if not OV_OK: return []
+    for i in range(3):
+        try:
+            r = S.get(OV, params={"q": q, "license": "cc0,pdm,by,by-sa", "category": "photograph", "page_size": n, "mature": "false"}, timeout=40)
+            if r.status_code == 429:
+                log("   openverse rate-limited", r.headers.get("Retry-After")); time.sleep(20 * (i + 1)); continue
+            if r.status_code in (401, 403): log("   openverse refused", r.status_code); OV_OK = False; return []
+            r.raise_for_status(); return r.json().get("results", [])
+        except Exception as e:
+            log("   openverse failed", q, e); time.sleep(3)
+    return []
+def ov_one(oid):
+    try: return S.get(OV + oid.split(":", 1)[1] + "/", timeout=40).json()
+    except Exception as e: log("   openverse pick failed", oid, e); return None
+def ov_queries(p):
+    en, b = p["en"], base_name(p)
+    if p["cat"] == "decor": return [f"garden {en}"]
+    if p["cat"] in ("tree", "fruit", "palm", "conifer"): return [en, f"young {en}"]
+    return [en, f"{b} plant in a pot"]
 
 # ---------------- CLIP ----------------
 CLIP = None
@@ -264,6 +311,13 @@ def alpha_cut(im):
         rgba.putalpha(rgba.getchannel("A").point(lambda v: 0 if v < 16 else v)); return rgba
     return None
 
+def colourfulness(rgba):
+    import numpy as np
+    sm = rgba.copy(); sm.thumbnail((160, 160)); a = np.asarray(sm.getchannel("A")) > 128
+    if a.sum() < 50: return 0.0
+    hsv = np.asarray(sm.convert("RGB").convert("HSV"), dtype="float32") / 255.0
+    return float(hsv[..., 1][a].mean())
+
 def flat(im):
     return on_white(im.convert("RGBA")) if im.mode in ("RGBA", "LA", "P") else im.convert("RGB")
 
@@ -336,8 +390,9 @@ def build_plants(only=None):
         for (c, _), s_ in zip(thumbs, sc):
             c["clip"] = s_ + (5 if c.get("pinned") else 0) - c["rank"] * 0.002
         allc = sorted([t[0] for t in thumbs], key=lambda c: -c["clip"])
-        ranked = allc[:6]
-        ranked += [c for c in allc if c["tier"] in ("png", "white") and c not in ranked and c["clip"] >= 0.35][:3]
+        ranked = [c for c in allc if c.get("pinned")] + [c for c in allc if not c.get("pinned")][:6]
+        ranked += [c for c in allc if c["tier"] in ("png", "white") and c not in ranked and c["clip"] >= 0.35][:2]
+        ranked += [c for c in allc if c["tier"] == "ov" and c not in ranked and c["clip"] >= 0.35][:3]
         rows, best, sheet_titles = [], None, []
         neg2 = negs + ["a blurry fragment", "an empty white image", "a cut-out of a landscape", "a cut-out of a chair or a lamp post"]
         for c in ranked:
@@ -360,6 +415,9 @@ def build_plants(only=None):
                 for meth, rgba, Hm in variants:
                     q, bbox = quality(rgba)
                     if not bbox: continue
+                    sat = colourfulness(rgba)
+                    if p["cat"] != "decor" and sat < 0.12:
+                        log(f"   [{c['tier']}/{meth}] skipped: no colour (drawing?) sat={sat:.2f} {c['title'][:60]}"); continue
                     g = seg_agree(rgba, Hm) if Hm is not None else (0.75 if meth == "alpha" else 0.5)
                     cut = finish(rgba, bbox)
                     c2 = clip_rank([on_white(cut)], pos_prompts(p, 2), neg2)[0]
