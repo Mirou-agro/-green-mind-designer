@@ -85,6 +85,15 @@ def to_cand(p, rank, qi, tier="habit"):
             "license": lic, "author": strip_html((em.get("Artist", {}) or {}).get("value", "")) or "Wikimedia Commons",
             "rank": rank + qi * 3, "tier": tier, "mime": ii.get("mime"), "w": ii.get("width", 0)}
 
+CAND_KEYS = ("title", "thumb", "page", "license", "author", "w", "mime", "tier", "ovid")
+def known_cand(pid, title):
+    cj = CAND / "candidates.json"
+    if not cj.exists(): return None
+    for c in json.loads(cj.read_text("utf-8")).get(pid, []):
+        if c.get("title") == title and c.get("thumb"):
+            d = {k: c.get(k) for k in CAND_KEYS}; d.update({"rank": 0, "tier": "pick"}); return d
+    return None
+
 SMALL = ("flower", "bulb", "veg", "succulent", "grass")
 def tier_queries(p):
     sci, en = p["sci"], p["en"]
@@ -101,6 +110,11 @@ def gather(p, cap=60):
         picks = p["pick"] if isinstance(p["pick"], list) else [p["pick"]]
         for t in picks:
             t, _, meth = t.partition("|")
+            if not t.startswith(("File:", "ov:")):
+                c = known_cand(p["id"], t)
+                if c: c.update({"pinned": True, "pmeth": meth or None}); out.append(c); seen.add(c["title"])
+                else: log("   !! pinned candidate not found in candidates.json:", t[:70])
+                continue
             if t.startswith("ov:"):
                 c = ov_cand(ov_one(t), 0)
                 if c: c.update({"pinned": True, "tier": "pick", "pmeth": meth or None}); out.append(c); seen.add(c["title"])
@@ -120,11 +134,14 @@ def gather(p, cap=60):
         time.sleep(0.25)
         if len(out) >= cap: break
     out = out[:cap]; per["ov"] = 0
-    for q in ov_queries(p):
+    for q in p.get("ovq") or ov_queries(p):
         for i, r in enumerate(ov_search(q)):
             c = ov_cand(r, i)
             if c and c["title"] not in seen: seen.add(c["title"]); out.append(c); per["ov"] += 1
         time.sleep(1.5)
+    if p.get("avoid"):
+        rx = re.compile(p["avoid"], re.I); n0 = len(out)
+        out = [c for c in out if c.get("pinned") or not rx.search(c["title"])]; log(f"   avoid filter removed {n0 - len(out)}")
     log(f"   candidates: {per} (+pick {sum(1 for c in out if c.get('pinned'))})")
     return out
 
@@ -452,7 +469,7 @@ def build_plants(only=None, shard=None):
                     if ok and (best is None or total > best[0]): best = (total, cut, c)
             except Exception as e:
                 log("   cand failed", c["title"][:60], e)
-        candlog[pid] = [{"title": c["title"], "tier": c["tier"], "meth": c.get("meth"), "clip": round(c.get("clip", 0), 3), "cut": round(c.get("clip2", 0), 3), "q": round(c.get("q", 0), 2), "seg": round(c.get("seg", 0), 2), "total": round(c.get("total", 0), 3)} for c in ranked] + [{"sheet": sheet_titles}]
+        candlog[pid] = [{**{k: c.get(k) for k in CAND_KEYS}, "meth": c.get("meth"), "clip": round(c.get("clip", 0), 3), "cut": round(c.get("clip2", 0), 3), "q": round(c.get("q", 0), 2), "seg": round(c.get("seg", 0), 2), "total": round(c.get("total", 0), 3)} for c in ranked] + [{"sheet": sheet_titles}]
         if rows: sheet(pid, rows)
         if not best:
             log("   !! no usable photo for", pid)
