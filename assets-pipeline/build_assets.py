@@ -426,9 +426,10 @@ def build_plants(only=None, shard=None):
         for (c, _), s_ in zip(thumbs, sc):
             c["clip"] = s_ + (5 if c.get("pinned") else 0) - c["rank"] * 0.002
         allc = sorted([t[0] for t in thumbs], key=lambda c: -c["clip"])
-        ranked = [c for c in allc if c.get("pinned")] + [c for c in allc if not c.get("pinned")][:6]
-        ranked += [c for c in allc if c["tier"] in ("png", "white") and c not in ranked and c["clip"] >= 0.35][:2]
-        ranked += [c for c in allc if c["tier"] == "ov" and c not in ranked and c["clip"] >= 0.35][:3]
+        deep = 1 if p.get("deep") else 0
+        ranked = [c for c in allc if c.get("pinned")] + [c for c in allc if not c.get("pinned")][:6 + 3 * deep]
+        ranked += [c for c in allc if c["tier"] in ("png", "white") and c not in ranked and c["clip"] >= 0.35][:2 + deep]
+        ranked += [c for c in allc if c["tier"] == "ov" and c not in ranked and c["clip"] >= 0.35][:3 + 3 * deep]
         rows, best, sheet_titles = [], None, []
         neg2 = negs + ["a blurry fragment", "an empty white image", "a cut-out of a landscape", "a cut-out of a chair or a lamp post"]
         for c in ranked:
