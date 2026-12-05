@@ -12,6 +12,9 @@ on:
       only_plants:
         description: 'معرّفات نباتات محددة لإعادة جلبها (مفصولة بفواصل)'
         default: ''
+      retex:
+        description: 'قوام لإعادة اختياره (مثل tiles,hedge)'
+        default: ''
 
 permissions:
   contents: write
@@ -23,7 +26,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,7 +39,9 @@ jobs:
           if [ ! -f public/plants/plants.json ] || [ ! -f public/hdri/sky.hdr ]; then NEED=true; fi
           if [ "${{ github.event.inputs.regen_assets }}" = "true" ]; then NEED=true; fi
           if [ -n "${{ github.event.inputs.only_plants }}" ]; then NEED=true; fi
-          if git log -1 --pretty=%B | grep -q '\[assets\]'; then NEED=true; fi
+          MSG="$(git log -1 --pretty=%B)"
+          if echo "$MSG" | grep -q '\[assets'; then NEED=true; fi
+          if echo "$MSG" | grep -q '\[retex='; then NEED=true; fi
           echo "need=$NEED" >> "$GITHUB_OUTPUT"
           echo "assets needed: $NEED"
 
@@ -50,8 +55,14 @@ jobs:
         env:
           ONLY_PLANTS: ${{ github.event.inputs.only_plants }}
         run: |
-          pip install --quiet "rembg[cpu]>=2.0.57" pillow requests
-          if [ "${{ github.event.inputs.regen_assets }}" = "true" ]; then rm -rf public/plants public/textures public/hdri; fi
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet open_clip_torch "rembg[cpu]>=2.0.57" pillow requests
+          MSG="$(git log -1 --pretty=%B)"
+          export RETEX="${{ github.event.inputs.retex }}"
+          T=$(echo "$MSG" | grep -o '\[retex=[^]]*\]' | head -1 | sed 's/\[retex=\(.*\)\]/\1/'); if [ -n "$T" ]; then export RETEX="$T"; fi
+          O=$(echo "$MSG" | grep -o '\[plants=[^]]*\]' | head -1 | sed 's/\[plants=\(.*\)\]/\1/'); if [ -n "$O" ]; then export ONLY_PLANTS="$O"; fi
+          if [ "${{ github.event.inputs.regen_assets }}" = "true" ] || echo "$MSG" | grep -q '\[assets-all\]'; then rm -rf public/plants review/candidates; fi
+          echo "RETEX=$RETEX ONLY_PLANTS=$ONLY_PLANTS"
           python assets-pipeline/build_assets.py
 
       - name: Commit generated assets
