@@ -30,8 +30,9 @@ API = "https://commons.wikimedia.org/w/api.php"
 S = requests.Session(); S.headers.update(UA)
 LOG = []
 
+T0 = time.time()
 def log(*a):
-    s = " ".join(str(x) for x in a); print(s, flush=True); LOG.append(s)
+    s = f"[{int(time.time() - T0):>5}s] " + " ".join(str(x) for x in a); print(s, flush=True); LOG.append(s)
 
 def get(url, **kw):
     for i in range(4):
@@ -99,13 +100,16 @@ def gather(p, cap=60):
     if p.get("pick"):
         picks = p["pick"] if isinstance(p["pick"], list) else [p["pick"]]
         for t in picks:
+            t, _, meth = t.partition("|")
             if t.startswith("ov:"):
                 c = ov_cand(ov_one(t), 0)
-                if c: c["pinned"] = True; c["tier"] = "pick"; out.append(c); seen.add(c["title"])
+                if c: c.update({"pinned": True, "tier": "pick", "pmeth": meth or None}); out.append(c); seen.add(c["title"])
                 continue
             for pg in commons_file(t):
                 c = to_cand(pg, 0, 0, "pick")
-                if c: c["pinned"] = True; out.append(c); seen.add(c["title"])
+                if c: c.update({"pinned": True, "pmeth": meth or None}); out.append(c); seen.add(c["title"])
+        if out and not p.get("explore"):
+            log(f"   pinned only: {[c['title'][:50] for c in out]}"); return out
     per = {"png": 0, "white": 0, "habit": 0}
     for qi, (tier, q) in enumerate(tier_queries(p)):
         if per[tier] >= {"png": 14, "white": 22, "habit": 30}[tier]: continue
@@ -358,22 +362,36 @@ def sheet(pid, rows):
         im.paste(c, (x + (cell - c.width) // 2, y + cell - c.height - 4), c); d.text((x + 6, y + cell + 4), label[:34], fill=(20, 40, 20)); d.text((x + 6, y + cell + 22), f"#{i}", fill=(120, 30, 30))
     im.save(CAND / f"{pid}.jpg", quality=80)
 
-def build_plants(only=None):
+def todo_ids(src, only):
+    pj = OUT_P / "plants.json"; prev = {}
+    if pj.exists():
+        try: prev = {p["id"]: p for p in json.loads(pj.read_text("utf-8"))}
+        except Exception: prev = {}
+    ids = []
+    for p in src:
+        keep = p["id"] in prev and (OUT_P / f"{p['id']}.webp").exists()
+        if only: (p["id"] in only) and ids.append(p["id"])
+        elif not keep or p.get("refresh"): ids.append(p["id"])
+    return ids, prev
+
+def build_plants(only=None, shard=None):
     if not clip():
         log("!! CLIP unavailable — keeping existing plant photos (no regeneration)")
         pj0 = OUT_P / "plants.json"
         return json.loads(pj0.read_text("utf-8")) if pj0.exists() else []
     src = json.loads((ROOT / "assets-pipeline" / "plants.src.json").read_text("utf-8"))
-    pj = OUT_P / "plants.json"; prev = {}
-    if pj.exists():
-        try: prev = {p["id"]: p for p in json.loads(pj.read_text("utf-8"))}
-        except Exception: prev = {}
+    pj = OUT_P / "plants.json"
+    todo, prev = todo_ids(src, only)
+    if shard:
+        i, n = shard; todo = todo[i::n]
+    log(f"[plants] to process: {todo}")
     out, candlog = [], {}
     for p in src:
         pid = p["id"]; img_path = OUT_P / f"{pid}.webp"
         keep = pid in prev and img_path.exists()
-        if keep and ((only and pid not in only) or (not only and not p.get("refresh"))):
-            out.append(prev[pid]); continue
+        if pid not in todo:
+            if keep: out.append(prev[pid])
+            continue
         log(f"[plant] {pid} — {p['en']}")
         cands = gather(p)
         thumbs = []
@@ -411,7 +429,7 @@ def build_plants(only=None):
                     import numpy as np
                     ma, mf = float(np.asarray(raw.getchannel("A")).sum()), float(np.asarray(full.getchannel("A")).sum())
                     if ma > 0 and mf < 0.5 * ma: variants.append(("raw", raw, H))
-                    if H is not None and g_full < 0.62:
+                    if H is not None and (g_full < 0.62 or c.get("pmeth") == "crop"):
                         box = seg_box(H, rgb.size)
                         if box:
                             crop = seg_gate(cutout(rgb.crop(box)), H[box[1]:box[3], box[0]:box[2]])
@@ -430,7 +448,7 @@ def build_plants(only=None):
                     log(f"   [{c['tier']}/{meth}] clip={c['clip']:.2f} cut={c2:.2f} q={q:.2f} seg={g:.2f} total={total:.2f} {c['title'][:64]}")
                     rows.append((cut, f"{total:.2f} {meth} {c['title'][5:26]}")); sheet_titles.append(f"{meth} | {c['title']}")
                     if total > c.get("total", -1): c.update({"q": q, "clip2": c2, "seg": g, "total": total, "meth": meth})
-                    ok = c.get("pinned") or (q >= 0.3 and c2 >= 0.5 and g >= 0.3)
+                    ok = (c.get("pinned") and (not c.get("pmeth") or c["pmeth"] == meth)) or (not c.get("pinned") and q >= 0.3 and c2 >= 0.5 and g >= 0.3)
                     if ok and (best is None or total > best[0]): best = (total, cut, c)
             except Exception as e:
                 log("   cand failed", c["title"][:60], e)
@@ -448,6 +466,10 @@ def build_plants(only=None):
                     "credit": {"title": c["title"], "author": c["author"], "license": c["license"], "url": c["page"]}})
         out.append(rec)
         log(f"   -> {c['title']} ({c['license']}, {c['author']})")
+    if shard:
+        part = [r for r in out if r["id"] in todo]
+        (REVIEW / f"plants.part-{shard[0]}.json").write_text(json.dumps({"done": part, "todo": todo, "cand": candlog}, ensure_ascii=False), "utf-8")
+        return out
     pj.write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
     old = {}
     cj = CAND / "candidates.json"
@@ -466,6 +488,33 @@ def contact_sheet(plants):
         im.thumbnail((cell - 16, cell - 16)); x, y = (i % cols) * cell, (i // cols) * (cell + 30)
         sh.paste(im, (x + (cell - im.width) // 2, y + cell - im.height - 6), im); d.text((x + 6, y + cell + 4), p["id"], fill=(20, 40, 20))
     sh.save(REVIEW / "plants-sheet.jpg", quality=82)
+
+def merge_parts():
+    src = json.loads((ROOT / "assets-pipeline" / "plants.src.json").read_text("utf-8"))
+    pj = OUT_P / "plants.json"; prev = {}
+    if pj.exists():
+        try: prev = {p["id"]: p for p in json.loads(pj.read_text("utf-8"))}
+        except Exception: prev = {}
+    done, cand = {}, {}
+    for f in sorted(REVIEW.glob("plants.part-*.json")):
+        d = json.loads(f.read_text("utf-8"))
+        for r in d["done"]: done[r["id"]] = r
+        cand.update(d.get("cand", {})); f.unlink()
+    out = []
+    for p in src:
+        r = done.get(p["id"]) or prev.get(p["id"])
+        if r and (OUT_P / f"{p['id']}.webp").exists():
+            for k in ("ar", "fr", "sci", "cat", "h", "w", "sun", "water", "use"): r[k] = p[k]
+            out.append(r)
+        else: log("   !! missing photo for", p["id"])
+    pj.write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
+    cj = CAND / "candidates.json"; old = {}
+    if cj.exists():
+        try: old = json.loads(cj.read_text("utf-8"))
+        except Exception: old = {}
+    old.update(cand); cj.write_text(json.dumps(old, ensure_ascii=False, indent=1), "utf-8")
+    log(f"[merge] {len(done)} new/updated, {len(out)}/{len(src)} plants with photos")
+    return out
 
 # ---------------- textures (ambientCG, CC0) ----------------
 # key, preferred ids, search queries, target colour (None = keep first), forbid opacity map
@@ -583,17 +632,34 @@ def texture_sheet(rec):
     sh.save(REVIEW / "textures-sheet.jpg", quality=80)
 
 if __name__ == "__main__":
-    only = [s.strip() for s in os.environ.get("ONLY_PLANTS", "").split(",") if s.strip()]
-    retex = [s.strip() for s in os.environ.get("RETEX", "").split(",") if s.strip()]
+    mode = sys.argv[1] if len(sys.argv) > 1 else "all"
+    only = [x.strip() for x in os.environ.get("ONLY_PLANTS", "").split(",") if x.strip()]
+    retex = [x.strip() for x in os.environ.get("RETEX", "").split(",") if x.strip()]
+    logname = "assets-log.txt"
     try:
-        build_hdri()
-        if retex:
-            tj = OUT_T / "textures.json"; rec = json.loads(tj.read_text("utf-8")) if tj.exists() else {}
-            for k in retex: rec.pop(k, None)
-            tj.write_text(json.dumps(rec, indent=1), "utf-8")
-        rec = build_textures(); texture_sheet(rec)
-        plants = build_plants(only or None); contact_sheet(plants)
+        if mode == "list":
+            src = json.loads((ROOT / "assets-pipeline" / "plants.src.json").read_text("utf-8"))
+            print(json.dumps(todo_ids(src, only or None)[0])); sys.exit(0)
+        if mode == "plants":
+            i, n = (int(x) for x in os.environ.get("SHARD", "0/1").split("/"))
+            logname = f"assets-log-{i}.txt"
+            build_plants(only or None, (i, n))
+        else:
+            build_hdri()
+            if retex:
+                tj = OUT_T / "textures.json"; rec = json.loads(tj.read_text("utf-8")) if tj.exists() else {}
+                for k in retex: rec.pop(k, None)
+                tj.write_text(json.dumps(rec, indent=1), "utf-8")
+            rec = build_textures(); texture_sheet(rec)
+            plants = merge_parts() if mode == "merge" else build_plants(only or None)
+            contact_sheet(plants)
+    except SystemExit:
+        raise
     except Exception:
         log(traceback.format_exc())
-    (REVIEW / "assets-log.txt").write_text("\n".join(LOG), "utf-8")
+    if mode == "merge":
+        parts = sorted(REVIEW.glob("assets-log-*.txt"))
+        LOG[:0] = sum([f.read_text("utf-8").splitlines() + [""] for f in parts], [])
+        for f in parts: f.unlink()
+    (REVIEW / logname).write_text("\n".join(LOG), "utf-8")
     log("done")

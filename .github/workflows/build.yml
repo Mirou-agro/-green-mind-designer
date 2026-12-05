@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       regen_assets:
-        description: 'إعادة جلب صور النباتات والقوام (true/false)'
+        description: 'إعادة جلب صور كل النباتات (true/false)'
         default: 'false'
       only_plants:
         description: 'معرّفات نباتات محددة لإعادة جلبها (مفصولة بفواصل)'
@@ -15,6 +15,9 @@ on:
       retex:
         description: 'قوام لإعادة اختياره (مثل tiles,hedge)'
         default: ''
+      apk:
+        description: 'بناء APK ونشر إصدار (true/false)'
+        default: 'true'
 
 permissions:
   contents: write
@@ -24,53 +27,110 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    outputs:
+      plants: ${{ steps.p.outputs.plants }}
+      shards: ${{ steps.p.outputs.shards }}
+      need_plants: ${{ steps.p.outputs.need_plants }}
+      need_assets: ${{ steps.p.outputs.need_assets }}
+      retex: ${{ steps.p.outputs.retex }}
+      apk: ${{ steps.p.outputs.apk }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref_name }}
-
-      - name: Decide whether assets must be (re)generated
-        id: need
+      - name: Decide what to build
+        id: p
+        shell: bash
         run: |
-          NEED=false
-          if [ ! -f public/plants/plants.json ] || [ ! -f public/hdri/sky.hdr ]; then NEED=true; fi
-          if [ "${{ github.event.inputs.regen_assets }}" = "true" ]; then NEED=true; fi
-          if [ -n "${{ github.event.inputs.only_plants }}" ]; then NEED=true; fi
           MSG="$(git log -1 --pretty=%B)"
-          if echo "$MSG" | grep -q '\[assets'; then NEED=true; fi
-          if echo "$MSG" | grep -q '\[retex='; then NEED=true; fi
-          if echo "$MSG" | grep -q '\[plants='; then NEED=true; fi
-          APK=true; if echo "$MSG" | grep -q '\[review\]'; then APK=false; fi
+          ONLY="${{ github.event.inputs.only_plants }}"
+          O=$(echo "$MSG" | grep -o '\[plants=[^]]*\]' | head -1 | sed 's/\[plants=\(.*\)\]/\1/'); if [ -n "$O" ]; then ONLY="$O"; fi
+          RETEX="${{ github.event.inputs.retex }}"
+          T=$(echo "$MSG" | grep -o '\[retex=[^]]*\]' | head -1 | sed 's/\[retex=\(.*\)\]/\1/'); if [ -n "$T" ]; then RETEX="$T"; fi
+          if [ "${{ github.event.inputs.regen_assets }}" = "true" ] || echo "$MSG" | grep -q '\[assets-all\]'; then
+            ONLY=$(python3 -c "import json;print(','.join(p['id'] for p in json.load(open('assets-pipeline/plants.src.json'))))")
+          fi
+          if [ -z "$ONLY" ]; then
+            ONLY=$(python3 -c "import json,os;src=json.load(open('assets-pipeline/plants.src.json'));pj='public/plants/plants.json';prev={p['id'] for p in json.load(open(pj))} if os.path.exists(pj) else set();print(','.join(p['id'] for p in src if p['id'] not in prev or not os.path.exists('public/plants/'+p['id']+'.webp') or p.get('refresh')))")
+          fi
+          N=$(echo "$ONLY" | tr ',' '\n' | grep -c . || true)
+          S=$(( N < 8 ? N : 8 )); [ "$S" -lt 1 ] && S=1
+          SH=$(python3 -c "print(list(range($S)))")
+          NEED_A=false
+          if [ "$N" -gt 0 ] || [ -n "$RETEX" ] || [ ! -f public/hdri/sky.hdr ] || [ ! -f public/textures/textures.json ]; then NEED_A=true; fi
+          APK=true
+          if echo "$MSG" | grep -q '\[review\]' || [ "${{ github.event.inputs.apk }}" = "false" ]; then APK=false; fi
+          echo "plants=$ONLY" >> "$GITHUB_OUTPUT"
+          echo "shards=$SH" >> "$GITHUB_OUTPUT"
+          echo "need_plants=$([ "$N" -gt 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          echo "need_assets=$NEED_A" >> "$GITHUB_OUTPUT"
+          echo "retex=$RETEX" >> "$GITHUB_OUTPUT"
           echo "apk=$APK" >> "$GITHUB_OUTPUT"
-          echo "need=$NEED" >> "$GITHUB_OUTPUT"
-          echo "assets needed: $NEED"
+          echo "plants($N)=$ONLY shards=$SH retex=$RETEX assets=$NEED_A apk=$APK"
 
+  plants:
+    needs: prepare
+    if: needs.prepare.outputs.need_plants == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.prepare.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        if: steps.need.outputs.need == 'true'
         with:
           python-version: '3.11'
-
-      - name: Generate real plant photos, textures and sky
-        if: steps.need.outputs.need == 'true'
-        env:
-          ONLY_PLANTS: ${{ github.event.inputs.only_plants }}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+            ~/.u2net
+          key: models-v3-${{ runner.os }}
+      - name: Install vision models
         run: |
           pip install --quiet torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet open_clip_torch "rembg[cpu]>=2.0.57" "transformers>=4.40,<5" pillow requests scipy
-          python -c "import torch, torchvision, open_clip; print('torch', torch.__version__, 'tv', torchvision.__version__)"
-          MSG="$(git log -1 --pretty=%B)"
-          export RETEX="${{ github.event.inputs.retex }}"
-          T=$(echo "$MSG" | grep -o '\[retex=[^]]*\]' | head -1 | sed 's/\[retex=\(.*\)\]/\1/'); if [ -n "$T" ]; then export RETEX="$T"; fi
-          O=$(echo "$MSG" | grep -o '\[plants=[^]]*\]' | head -1 | sed 's/\[plants=\(.*\)\]/\1/'); if [ -n "$O" ]; then export ONLY_PLANTS="$O"; fi
-          if [ "${{ github.event.inputs.regen_assets }}" = "true" ] || echo "$MSG" | grep -q '\[assets-all\]'; then rm -rf public/plants review/candidates; fi
-          echo "RETEX=$RETEX ONLY_PLANTS=$ONLY_PLANTS"
-          python assets-pipeline/build_assets.py
+      - name: Pick real plant photos (shard ${{ matrix.shard }})
+        env:
+          ONLY_PLANTS: ${{ needs.prepare.outputs.plants }}
+          SHARD: ${{ matrix.shard }}/${{ strategy.job-total }}
+        run: python assets-pipeline/build_assets.py plants
+      - name: Collect changed files
+        if: always()
+        run: |
+          git add -A public/plants review
+          mkdir -p out
+          git diff --cached --name-only -- public/plants review | while read f; do [ -f "$f" ] && mkdir -p "out/$(dirname "$f")" && cp "$f" "out/$f"; done
+          find out -type f | head -50
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: plants-${{ matrix.shard }}
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 3
 
+  merge:
+    needs: [prepare, plants]
+    if: ${{ always() && needs.prepare.outputs.need_assets == 'true' && needs.plants.result != 'cancelled' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: plants-*
+          merge-multiple: true
+          path: .
+      - name: Textures, sky and merge plant photos
+        env:
+          RETEX: ${{ needs.prepare.outputs.retex }}
+        run: |
+          pip install --quiet pillow requests
+          python assets-pipeline/build_assets.py merge
       - name: Commit generated assets
-        if: steps.need.outputs.need == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -78,6 +138,16 @@ jobs:
           git commit -m "assets: real plant photos, textures and sky (auto)" || echo "nothing to commit"
           git pull --rebase origin ${{ github.ref_name }} || true
           git push origin HEAD:${{ github.ref_name }} || echo "push failed"
+
+  apk:
+    needs: [prepare, merge]
+    if: ${{ always() && needs.prepare.result == 'success' && needs.prepare.outputs.apk == 'true' && needs.merge.result != 'failure' && needs.merge.result != 'cancelled' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-node@v4
         with:
@@ -92,13 +162,11 @@ jobs:
           npm run build 2>&1 | tee review/web-build-log.txt
 
       - uses: actions/setup-java@v4
-        if: steps.need.outputs.apk == 'true'
         with:
           distribution: temurin
           java-version: '21'
 
       - name: Build Android APK
-        if: steps.need.outputs.apk == 'true'
         shell: bash
         run: |
           npx cap sync android 2>&1 | tee review/cap-sync-log.txt
@@ -109,13 +177,11 @@ jobs:
           cp app/build/outputs/apk/debug/app-debug.apk "../dist-apk/GreenMindDesigner-v1.${{ github.run_number }}.apk"
 
       - uses: actions/upload-artifact@v4
-        if: steps.need.outputs.apk == 'true'
         with:
           name: GreenMindDesigner-apk
           path: dist-apk/*.apk
 
       - name: Publish release
-        if: steps.need.outputs.apk == 'true'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.${{ github.run_number }}
