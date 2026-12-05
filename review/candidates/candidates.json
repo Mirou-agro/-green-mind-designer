@@ -252,77 +252,130 @@
  ],
  "lemon": [
   {
-   "title": "File:Lemon tree in the Rooftop Garden.jpg",
+   "title": "File:Casa de Pilatos, Jardín Grande, Lemon Tree (283714414).jpg",
    "tier": "habit",
-   "meth": "crop",
-   "clip": 0.993,
-   "cut": 0.162,
-   "q": 0.54,
-   "seg": 0.34,
-   "total": 0.424
+   "meth": null,
+   "clip": 0.989,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
    "title": "File:Lemon tree from my garden.jpg",
    "tier": "habit",
-   "meth": "crop",
-   "clip": 0.991,
-   "cut": 0.001,
-   "q": 0.1,
-   "seg": 0.03,
-   "total": 0.196
-  },
-  {
-   "title": "File:Casa de Pilatos, Jardín Grande, Lemon Tree (283714414).jpg",
-   "tier": "habit",
    "meth": "full",
    "clip": 0.988,
-   "cut": 0.002,
-   "q": 0.4,
-   "seg": 0.0,
-   "total": 0.249
+   "cut": 0.055,
+   "q": 0.1,
+   "seg": 0.01,
+   "total": 0.21
   },
   {
-   "title": "File:Lemon tree full of Lemons, Burj Bhalaike.jpg",
+   "title": "Openverse/flickr: A very Melbourne holiday - yoga under the lemon tree with a Hills Hoist nearby, big spider on the car and super-spicy ba",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.986,
+   "cut": 0.623,
+   "q": 0.73,
+   "seg": 0.25,
+   "total": 0.613
+  },
+  {
+   "title": "File:Lemon tree in the Rooftop Garden.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.985,
+   "cut": 0.949,
+   "q": 0.51,
+   "seg": 0.3,
+   "total": 0.706
+  },
+  {
+   "title": "File:Lemon tree - Tower Hill Botanical Garden.jpg",
+   "tier": "habit",
+   "meth": "raw",
+   "clip": 0.984,
+   "cut": 0.0,
+   "q": 0.39,
+   "seg": 0.0,
+   "total": 0.245
+  },
+  {
+   "title": "File:Unripe fruits of Citrus limon.jpg",
    "tier": "habit",
    "meth": "full",
    "clip": 0.984,
-   "cut": 0.773,
+   "cut": 0.677,
    "q": 0.75,
-   "seg": 0.34,
-   "total": 0.696
+   "seg": 0.19,
+   "total": 0.623
   },
   {
-   "title": "File:2018-01-04 Lemon tree, Albufeira.JPG",
-   "tier": "habit",
+   "title": "File:Лимони.jpg",
+   "tier": "white",
    "meth": "crop",
-   "clip": 0.982,
-   "cut": 0.994,
-   "q": 1.0,
-   "seg": 0.61,
-   "total": 0.896
+   "clip": 0.983,
+   "cut": 0.402,
+   "q": 0.45,
+   "seg": 0.18,
+   "total": 0.496
   },
   {
-   "title": "File:Lemon tree (3723384937).jpg",
-   "tier": "habit",
+   "title": "File:Citronnier-2025.jpg",
+   "tier": "white",
    "meth": "full",
-   "clip": 0.975,
-   "cut": 0.001,
-   "q": 0.1,
-   "seg": 0.01,
-   "total": 0.188
+   "clip": 0.967,
+   "cut": 0.992,
+   "q": 0.82,
+   "seg": 0.54,
+   "total": 0.88
+  },
+  {
+   "title": "Openverse/flickr: lemon tree blossoms IMG_7971",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.969,
+   "cut": 0.42,
+   "q": 0.37,
+   "seg": 0.28,
+   "total": 0.468
+  },
+  {
+   "title": "Openverse/flickr: Lemon tree baby, just planted",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.962,
+   "cut": 0.923,
+   "q": 1.0,
+   "seg": 0.8,
+   "total": 0.914
+  },
+  {
+   "title": "Openverse/flickr: Lemon Tree",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.908,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
    "sheet": [
+    "full | File:Lemon tree from my garden.jpg",
+    "raw | Openverse/flickr: A very Melbourne holiday - yoga under the lemon tree with a Hills Hoist nearby, big spider on the car and super-spicy ba",
+    "crop | Openverse/flickr: A very Melbourne holiday - yoga under the lemon tree with a Hills Hoist nearby, big spider on the car and super-spicy ba",
     "full | File:Lemon tree in the Rooftop Garden.jpg",
     "crop | File:Lemon tree in the Rooftop Garden.jpg",
-    "full | File:Lemon tree from my garden.jpg",
-    "crop | File:Lemon tree from my garden.jpg",
-    "full | File:Casa de Pilatos, Jardín Grande, Lemon Tree (283714414).jpg",
-    "full | File:Lemon tree full of Lemons, Burj Bhalaike.jpg",
-    "crop | File:Lemon tree full of Lemons, Burj Bhalaike.jpg",
-    "full | File:2018-01-04 Lemon tree, Albufeira.JPG",
-    "crop | File:2018-01-04 Lemon tree, Albufeira.JPG",
-    "full | File:Lemon tree (3723384937).jpg"
+    "raw | File:Lemon tree - Tower Hill Botanical Garden.jpg",
+    "full | File:Unripe fruits of Citrus limon.jpg",
+    "full | File:Лимони.jpg",
+    "crop | File:Лимони.jpg",
+    "full | File:Citronnier-2025.jpg",
+    "full | Openverse/flickr: lemon tree blossoms IMG_7971",
+    "crop | Openverse/flickr: lemon tree blossoms IMG_7971",
+    "full | Openverse/flickr: Lemon tree baby, just planted"
    ]
   }
  ],
@@ -378,14 +431,14 @@
    "total": 0.189
   },
   {
-   "title": "File:Punica granatum 3zz.jpg",
-   "tier": "habit",
-   "meth": null,
+   "title": "Openverse/flickr: Pomegranate",
+   "tier": "ov",
+   "meth": "crop",
    "clip": 0.981,
-   "cut": 0,
-   "q": 0,
-   "seg": 0,
-   "total": 0
+   "cut": 0.066,
+   "q": 0.4,
+   "seg": 0.21,
+   "total": 0.324
   },
   {
    "title": "File:Grenades testour.png",
@@ -408,16 +461,6 @@
    "total": 0.522
   },
   {
-   "title": "Openverse/flickr: Pomegranate",
-   "tier": "ov",
-   "meth": "crop",
-   "clip": 0.981,
-   "cut": 0.066,
-   "q": 0.4,
-   "seg": 0.21,
-   "total": 0.324
-  },
-  {
    "title": "Openverse/flickr: 2025-10-12_10-47-04_GR_Crete_JH_N9",
    "tier": "ov",
    "meth": "crop",
@@ -438,523 +481,1353 @@
    "total": 0.43
   },
   {
+   "title": "Openverse/flickr: A Bunch of Pomegranates",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.845,
+   "cut": 0.233,
+   "q": 1.0,
+   "seg": 0.53,
+   "total": 0.565
+  },
+  {
    "sheet": [
     "full | Openverse/flickr: a pomegranate tree",
     "crop | Openverse/flickr: a pomegranate tree",
     "full | File:Granado (Punica granatum), Mahdia, Túnez, 2016-09-03, DD 02.jpg",
     "raw | File:Pomegranate tree in April season.jpg",
-    "full | File:নবীন বেদানা গাছ Young Peanut tree.jpg",
     "full | Openverse/flickr: Pomegranate",
     "crop | Openverse/flickr: Pomegranate",
+    "full | File:নবীন বেদানা গাছ Young Peanut tree.jpg",
     "raw | Openverse/flickr: 2025-10-12_10-47-04_GR_Crete_JH_N9",
     "crop | Openverse/flickr: 2025-10-12_10-47-04_GR_Crete_JH_N9",
     "full | Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9",
-    "crop | Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9"
+    "crop | Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9",
+    "full | Openverse/flickr: A Bunch of Pomegranates",
+    "crop | Openverse/flickr: A Bunch of Pomegranates"
    ]
   }
  ],
  "fig": [
   {
-   "i": 0,
-   "title": "File:Ficus carica July 2026-1.jpg",
-   "clip": 0.984,
-   "cut": 0.526,
-   "q": 0.1,
-   "total": 0.557
+   "title": "File:PSM V44 D212 Young fig tree from tejon ranch.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.997,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 1,
-   "title": "File:Ficus auriculata.jpg",
-   "clip": 0.984,
-   "cut": 0.927,
-   "q": 0.78,
-   "total": 0.906
+   "title": "Openverse/flickr: Fig tree",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.986,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 2,
-   "title": "File:Ficus carica hemiepiphyte on Plane tree, Topkapi Palace, Istanbul, Turkey.jpg",
-   "clip": 0.98,
-   "cut": 0.34,
-   "q": 0.1,
-   "total": 0.472
+   "title": "File:Young Sacred Fig Delhi Park.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.985,
+   "cut": 0.134,
+   "q": 0.09,
+   "seg": 0.16,
+   "total": 0.318
   },
   {
-   "i": 3,
    "title": "File:Ficus carica 451027968.jpg",
-   "clip": 0.976,
-   "cut": 0.015,
-   "q": 0.1,
-   "total": 0.325
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.977,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 4,
-   "title": "File:Starr-140925-1988-Ficus carica-Brown Turkey fruiting habit-Pali o Waipio Huelo-Maui (25128323052).jpg",
-   "clip": 0.964,
-   "cut": 0.003,
-   "q": 0.1,
-   "total": 0.316
+   "title": "File:Indonesian Fig - Strangler Fig (Ficus retusa).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.976,
+   "cut": 0.001,
+   "q": 0.09,
+   "seg": 0.06,
+   "total": 0.24
+  },
+  {
+   "title": "File:Peepul Tree In Wall.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.968,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Indonesian Fig (Ficus retusa).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.965,
+   "cut": 0.9,
+   "q": 0.96,
+   "seg": 0.41,
+   "total": 0.841
+  },
+  {
+   "title": "File:Britannica Fig Ficus elastica.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.843,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Strangler Fig tree",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.963,
+   "cut": 0.179,
+   "q": 0.54,
+   "seg": 0.32,
+   "total": 0.42
+  },
+  {
+   "title": "Openverse/flickr: Fairy-lit Fig Tree",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.938,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Fig tree cuttings",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.925,
+   "cut": 0.001,
+   "q": 0.96,
+   "seg": 0.62,
+   "total": 0.506
+  },
+  {
+   "sheet": [
+    "full | File:Young Sacred Fig Delhi Park.jpg",
+    "full | File:Indonesian Fig - Strangler Fig (Ficus retusa).jpg",
+    "full | File:Indonesian Fig (Ficus retusa).jpg",
+    "full | Openverse/flickr: Strangler Fig tree",
+    "full | Openverse/flickr: Fig tree cuttings"
+   ]
   }
  ],
  "apricot": [
   {
-   "i": 0,
-   "title": "File:Apricots.jpg",
-   "clip": 0.994,
-   "cut": 0.94,
-   "q": 1.0,
-   "total": 0.971
+   "title": "Openverse/flickr: Apricot trees with drip irrigation, Tet Valley, France",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.996,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 1,
-   "title": "File:Prunus armeniaca flowers in Kharkov.jpg",
+   "title": "File:Young trees by The Apricot Centre - geograph.org.uk - 6991502.jpg",
+   "tier": "white",
+   "meth": null,
    "clip": 0.991,
-   "cut": 0.0,
-   "q": 0.45,
-   "total": 0.41
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 2,
-   "title": "File:Prunus armeniaca in Hatay, Altınözü.jpg",
-   "clip": 0.983,
-   "cut": 0.606,
-   "q": 0.75,
-   "total": 0.755
-  },
-  {
-   "i": 3,
-   "title": "File:Prunus armeniaca in Donetsk.jpg",
-   "clip": 0.976,
-   "cut": 1.0,
-   "q": 0.97,
-   "total": 0.985
-  },
-  {
-   "i": 4,
-   "title": "File:Prunus armeniaca Nubra Valley.jpg",
-   "clip": 0.975,
-   "cut": 0.017,
+   "title": "Openverse/flickr: Apricot tree with cloudy sky in the background",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.982,
+   "cut": 0.31,
    "q": 0.4,
-   "total": 0.4
+   "seg": 0.04,
+   "total": 0.374
+  },
+  {
+   "title": "Openverse/flickr: April 8-apricot tree",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.981,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.247
+  },
+  {
+   "title": "File:Prunus Apricot Copped Hall walled Kitchen Garden, Epping, Essex, England 01.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.981,
+   "cut": 0.915,
+   "q": 1.0,
+   "seg": 0.46,
+   "total": 0.869
+  },
+  {
+   "title": "File:Prunus Apricot Copped Hall walled Kitchen Garden, Epping, Essex, England 02.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.978,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:A YOUNG APRICOT ORCHARD.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.934,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Planting guide (16375197245).jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.452,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/rawpixel: Apricot Trees, 7 years old",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.959,
+   "cut": 0.068,
+   "q": 0.4,
+   "seg": 0.02,
+   "total": 0.273
+  },
+  {
+   "title": "Openverse/flickr: Siberian Apricot tree at apple valley",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.775,
+   "cut": 0.032,
+   "q": 0.4,
+   "seg": 0.05,
+   "total": 0.236
+  },
+  {
+   "title": "Openverse/flickr: Apricot Tree",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.48,
+   "cut": 0.224,
+   "q": 0.8,
+   "seg": 0.61,
+   "total": 0.478
+  },
+  {
+   "sheet": [
+    "full | Openverse/flickr: Apricot tree with cloudy sky in the background",
+    "raw | Openverse/flickr: April 8-apricot tree",
+    "full | File:Prunus Apricot Copped Hall walled Kitchen Garden, Epping, Essex, England 01.jpg",
+    "full | Openverse/rawpixel: Apricot Trees, 7 years old",
+    "full | Openverse/flickr: Siberian Apricot tree at apple valley",
+    "full | Openverse/flickr: Apricot Tree"
+   ]
   }
  ],
  "apple": [
   {
-   "i": 0,
-   "title": "File:Tree with red apples in Barkedal 4.jpg",
+   "title": "File:Young Pinova apple tree Halle-Zoersel - Belgium (2024).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.998,
+   "cut": 0.496,
+   "q": 0.45,
+   "seg": 0.67,
+   "total": 0.656
+  },
+  {
+   "title": "File:Starr-170909-0075-Malus pumila-Junaluska young fruiting habit-Hawea Pl Olinda-Maui - Flickr - Starr Environmental.jpg",
+   "tier": "habit",
+   "meth": "full",
    "clip": 0.996,
+   "cut": 0.274,
+   "q": 0.03,
+   "seg": 0.11,
+   "total": 0.309
+  },
+  {
+   "title": "File:Starr-090426-6404-Malus pumila-fruiting habit-Kula-Maui (24322090604).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.995,
    "cut": 0.007,
    "q": 0.1,
-   "total": 0.327
+   "seg": 0.02,
+   "total": 0.196
   },
   {
-   "i": 1,
-   "title": "File:Apple-tree blossoms 2017 G3.jpg",
+   "title": "File:Starr-170923-0281-Malus pumila-Dorsett Golden flowering fruiting habit home orchard-Hawea Pl Olinda-Maui - Flickr - Starr Environmental.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.062,
+   "q": 0.09,
+   "seg": 0.04,
+   "total": 0.22
+  },
+  {
+   "title": "File:Fruit tree at Bull Run Mountain Farm (50417535853).png",
+   "tier": "png",
+   "meth": "full",
    "clip": 0.992,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.997
+   "cut": 0.132,
+   "q": 0.93,
+   "seg": 0.79,
+   "total": 0.662
   },
   {
-   "i": 2,
-   "title": "File:Malus domestica (Apple) flowers 2.jpg",
-   "clip": 0.982,
-   "cut": 0.993,
-   "q": 1.0,
-   "total": 0.992
+   "title": "File:Starr-130809-2921-Malus pumila-Cv Gordon habit-Kula-Maui (25141428612).jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.991,
+   "cut": 0.002,
+   "q": 0.57,
+   "seg": 0.32,
+   "total": 0.365
   },
   {
-   "i": 3,
-   "title": "File:Malus domestica (Apple) flowers 3.jpg",
-   "clip": 0.979,
-   "cut": 0.999,
-   "q": 0.75,
-   "total": 0.931
-  },
-  {
-   "i": 4,
-   "title": "File:Malus domestica Mitterbach 20221027 02.jpg",
-   "clip": 0.974,
-   "cut": 0.02,
+   "title": "File:Young apple trees - geograph.org.uk - 6944994.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.988,
+   "cut": 0.128,
    "q": 0.1,
-   "total": 0.326
+   "seg": 0.03,
+   "total": 0.284
+  },
+  {
+   "title": "File:Apple tree in bloom towards Großer Feldberg, Ehrenbach.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.955,
+   "cut": 0.047,
+   "q": 0.1,
+   "seg": 0.12,
+   "total": 0.271
+  },
+  {
+   "title": "Openverse/flickr: a haircut for the new orchard",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.986,
+   "cut": 0.001,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.188
+  },
+  {
+   "title": "Openverse/flickr: Southwell, Archbishop's Palace and Gardens",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.977,
+   "cut": 0.0,
+   "q": 0.1,
+   "seg": 0.01,
+   "total": 0.188
+  },
+  {
+   "title": "Openverse/flickr: Ranger's orchard",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.966,
+   "cut": 0.489,
+   "q": 0.75,
+   "seg": 0.27,
+   "total": 0.567
+  },
+  {
+   "sheet": [
+    "full | File:Young Pinova apple tree Halle-Zoersel - Belgium (2024).jpg",
+    "full | File:Starr-170909-0075-Malus pumila-Junaluska young fruiting habit-Hawea Pl Olinda-Maui - Flickr - Starr Environmental.jpg",
+    "crop | File:Starr-170909-0075-Malus pumila-Junaluska young fruiting habit-Hawea Pl Olinda-Maui - Flickr - Starr Environmental.jpg",
+    "full | File:Starr-090426-6404-Malus pumila-fruiting habit-Kula-Maui (24322090604).jpg",
+    "full | File:Starr-170923-0281-Malus pumila-Dorsett Golden flowering fruiting habit home orchard-Hawea Pl Olinda-Maui - Flickr - Starr Environmental.jpg",
+    "crop | File:Starr-170923-0281-Malus pumila-Dorsett Golden flowering fruiting habit home orchard-Hawea Pl Olinda-Maui - Flickr - Starr Environmental.jpg",
+    "full | File:Fruit tree at Bull Run Mountain Farm (50417535853).png",
+    "full | File:Starr-130809-2921-Malus pumila-Cv Gordon habit-Kula-Maui (25141428612).jpg",
+    "crop | File:Starr-130809-2921-Malus pumila-Cv Gordon habit-Kula-Maui (25141428612).jpg",
+    "full | File:Young apple trees - geograph.org.uk - 6944994.jpg",
+    "raw | File:Young apple trees - geograph.org.uk - 6944994.jpg",
+    "crop | File:Young apple trees - geograph.org.uk - 6944994.jpg",
+    "full | File:Apple tree in bloom towards Großer Feldberg, Ehrenbach.jpg",
+    "raw | Openverse/flickr: a haircut for the new orchard",
+    "full | Openverse/flickr: Southwell, Archbishop's Palace and Gardens",
+    "crop | Openverse/flickr: Ranger's orchard"
+   ]
   }
  ],
  "almond": [
   {
-   "i": 0,
-   "title": "File:Vincent van Gogh - Almond blossom - Google Art Project.jpg",
-   "clip": 0.987,
+   "title": "Openverse/flickr: Flowering Almond tree",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.998,
    "cut": 0.997,
-   "q": 0.66,
-   "total": 0.911
+   "q": 0.96,
+   "seg": 0.54,
+   "total": 0.878
   },
   {
-   "i": 1,
-   "title": "File:Prunus dulcis LC0009.jpg",
-   "clip": 0.987,
-   "cut": 0.999,
-   "q": 0.79,
-   "total": 0.943
-  },
-  {
-   "i": 2,
-   "title": "File:Prunus amygdalus - Gimmeldingen 04.jpg",
-   "clip": 0.972,
-   "cut": 0.075,
+   "title": "File:Landeanflug 24L - panoramio (4).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.0,
    "q": 0.4,
-   "total": 0.425
+   "seg": 0.0,
+   "total": 0.289
   },
   {
-   "i": 3,
-   "title": "File:Fleur d'amandier (Prunus amygdalus).jpg",
-   "clip": 0.966,
-   "cut": 0.015,
-   "q": 0.75,
-   "total": 0.484
+   "title": "File:AlmondTreeYoung.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.374,
+   "q": 0.4,
+   "seg": 0.04,
+   "total": 0.442
   },
   {
-   "i": 4,
-   "title": "File:Prunus amygdalus - Gimmeldingen 05.jpg",
-   "clip": 0.96,
-   "cut": 1.0,
+   "title": "Openverse/flickr: young Sea Almond tree growing out of rocky breakwater",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.992,
+   "cut": 0.71,
    "q": 1.0,
-   "total": 0.988
+   "seg": 0.68,
+   "total": 0.808
+  },
+  {
+   "title": "Openverse/flickr: Newly irrigated almond trees, Segura River basin, Spain",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.992,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Pods on Almond Tree Valley of the Temples Agrigento Sicily Italy",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.989,
+   "cut": 0.654,
+   "q": 0.09,
+   "seg": 0.02,
+   "total": 0.441
+  },
+  {
+   "title": "File:Vincent Willem van Gogh 013.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.935,
+   "cut": 0.211,
+   "q": 0.05,
+   "seg": 0.21,
+   "total": 0.342
+  },
+  {
+   "title": "File:Dictionnaire de la Bible - F. Vigouroux - Tome I 111 Amandier1.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.859,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/wordpress: A serene landscape featuring a row of almond trees in blossom lining a dirt path. The trees are scattered across a grass",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.984,
+   "cut": 0.997,
+   "q": 1.0,
+   "seg": 0.47,
+   "total": 0.864
+  },
+  {
+   "title": "Openverse/flickr: Closeup of Almond Tree Valley of the Temples Agrigento Sicily Italy",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.975,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/rawpixel: Grim almond tree",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.969,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "sheet": [
+    "full | Openverse/flickr: Flowering Almond tree",
+    "full | File:Landeanflug 24L - panoramio (4).jpg",
+    "full | File:AlmondTreeYoung.jpg",
+    "full | Openverse/flickr: young Sea Almond tree growing out of rocky breakwater",
+    "crop | Openverse/flickr: young Sea Almond tree growing out of rocky breakwater",
+    "full | Openverse/flickr: Pods on Almond Tree Valley of the Temples Agrigento Sicily Italy",
+    "full | File:Vincent Willem van Gogh 013.jpg",
+    "full | Openverse/wordpress: A serene landscape featuring a row of almond trees in blossom lining a dirt path. The trees are scattered across a grass",
+    "crop | Openverse/wordpress: A serene landscape featuring a row of almond trees in blossom lining a dirt path. The trees are scattered across a grass"
+   ]
   }
  ],
  "date_palm": [
   {
-   "i": 0,
-   "title": "File:Date palms backlit at sunset, Margarita Island.jpg",
-   "clip": 0.992,
-   "cut": 0.998,
-   "q": 1.0,
-   "total": 0.997
-  },
-  {
-   "i": 1,
-   "title": "File:Phoenix dactylifera0.jpg",
-   "clip": 0.984,
-   "cut": 0.996,
-   "q": 0.45,
-   "total": 0.856
-  },
-  {
-   "i": 2,
-   "title": "File:Phoenix dactylifera2.jpg",
+   "title": "File:Young Palm Tree Growing on Farmland.jpg",
+   "tier": "white",
+   "meth": "crop",
    "clip": 0.98,
-   "cut": 1.0,
+   "cut": 0.024,
+   "q": 0.7,
+   "seg": 0.62,
+   "total": 0.511
+  },
+  {
+   "title": "File:Dattier dans les dunes de sable.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.971,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Young Mango Tree in a Garden.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.942,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:A palm tree at Explorer Marina, Entebbe.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.938,
+   "cut": 0.064,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.42,
+   "total": 0.53
   },
   {
-   "i": 3,
-   "title": "File:Phoenix dactylifera - Date palm .jpg",
-   "clip": 0.968,
-   "cut": 0.996,
-   "q": 0.45,
-   "total": 0.851
+   "title": "File:Small palm tree outside.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.933,
+   "cut": 0.002,
+   "q": 0.1,
+   "seg": 0.02,
+   "total": 0.223
   },
   {
-   "i": 4,
-   "title": "File:Palm tree (Phoenix dactylifera) (ca 2009).jpg",
-   "clip": 0.96,
-   "cut": 1.0,
-   "q": 0.69,
-   "total": 0.911
+   "title": "File:Palm tree 11.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.907,
+   "cut": 0.652,
+   "q": 0.88,
+   "seg": 0.51,
+   "total": 0.745
+  },
+  {
+   "title": "File:2010-06-18 14-10-04 Israel Masada JH (52770389058).jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.878,
+   "cut": 0.616,
+   "q": 0.86,
+   "seg": 0.72,
+   "total": 0.776
+  },
+  {
+   "title": "File:খেজুর গাছ, কৃষি বিশ্ববিদ্যালয় কলেজ, ময়মনসিংহ.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.854,
+   "cut": 0.874,
+   "q": 1.0,
+   "seg": 0.84,
+   "total": 0.947
+  },
+  {
+   "title": "Openverse/flickr: date palm plantation - north of the dead sea",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.835,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "sheet": [
+    "full | File:Young Palm Tree Growing on Farmland.jpg",
+    "crop | File:Young Palm Tree Growing on Farmland.jpg",
+    "full | File:A palm tree at Explorer Marina, Entebbe.jpg",
+    "crop | File:A palm tree at Explorer Marina, Entebbe.jpg",
+    "crop | File:Small palm tree outside.jpg",
+    "full | File:Palm tree 11.jpg",
+    "raw | File:2010-06-18 14-10-04 Israel Masada JH (52770389058).jpg",
+    "crop | File:2010-06-18 14-10-04 Israel Masada JH (52770389058).jpg",
+    "full | File:খেজুর গাছ, কৃষি বিশ্ববিদ্যালয় কলেজ, ময়মনসিংহ.png"
+   ]
   }
  ],
  "canary_palm": [
   {
-   "i": 0,
-   "title": "File:Phoenix canariensis kz05 (cropped).jpg",
-   "clip": 0.996,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.999
+   "title": "File:La Palmera del Parque.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.958,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 1,
-   "title": "File:Phoenix canariensis 003.jpg",
-   "clip": 0.992,
-   "cut": 1.0,
+   "title": "File:Phoenix canariensis - Canary Island Date Palms at South Coast Wholesale Nursery.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.956,
+   "cut": 0.024,
    "q": 0.75,
-   "total": 0.935
+   "seg": 0.18,
+   "total": 0.407
   },
   {
-   "i": 2,
-   "title": "File:Haria - Phoenix canariensis 01.jpg",
-   "clip": 0.984,
-   "cut": 0.999,
-   "q": 0.45,
-   "total": 0.857
-  },
-  {
-   "i": 3,
-   "title": "File:Phoenix canariensis qtl1.jpg",
-   "clip": 0.977,
-   "cut": 0.029,
-   "q": 0.1,
-   "total": 0.331
-  },
-  {
-   "i": 4,
-   "title": "File:Phoenix canariensis AK.jpg",
-   "clip": 0.972,
-   "cut": 1.0,
+   "title": "File:Phoenix canariensis 003.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.914,
+   "cut": 0.949,
    "q": 1.0,
-   "total": 0.992
+   "seg": 0.43,
+   "total": 0.823
+  },
+  {
+   "title": "File:Phoenix canariensis kz04.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.879,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.06,
+   "total": 0.244
+  },
+  {
+   "title": "File:Phoenix canariensis kz05 (cropped).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.876,
+   "cut": 0.941,
+   "q": 1.0,
+   "seg": 0.88,
+   "total": 0.926
+  },
+  {
+   "title": "File:Haria - Phoenix canariensis 01.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.849,
+   "cut": 0.969,
+   "q": 1.0,
+   "seg": 0.73,
+   "total": 0.894
+  },
+  {
+   "title": "File:Bird protection B.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.663,
+   "cut": 0.708,
+   "q": 0.96,
+   "seg": 0.57,
+   "total": 0.758
+  },
+  {
+   "title": "Openverse/flickr: 224 Phoenix Canariensis, AKA Canary Island Date Palm",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.377,
+   "cut": 0.817,
+   "q": 0.65,
+   "seg": 0.84,
+   "total": 0.714
+  },
+  {
+   "sheet": [
+    "crop | File:Phoenix canariensis - Canary Island Date Palms at South Coast Wholesale Nursery.jpg",
+    "full | File:Phoenix canariensis 003.jpg",
+    "crop | File:Phoenix canariensis 003.jpg",
+    "crop | File:Phoenix canariensis kz04.jpg",
+    "full | File:Phoenix canariensis kz05 (cropped).jpg",
+    "full | File:Haria - Phoenix canariensis 01.jpg",
+    "crop | File:Haria - Phoenix canariensis 01.jpg",
+    "crop | File:Bird protection B.jpg",
+    "full | Openverse/flickr: 224 Phoenix Canariensis, AKA Canary Island Date Palm",
+    "crop | Openverse/flickr: 224 Phoenix Canariensis, AKA Canary Island Date Palm"
+   ]
   }
  ],
  "washingtonia": [
   {
-   "i": 0,
-   "title": "File:Washingtonia robusta - Lanzarote.JPG",
-   "clip": 0.996,
-   "cut": 0.977,
-   "q": 0.75,
-   "total": 0.926
-  },
-  {
-   "i": 1,
    "title": "File:2022-02-20 Washingtonia robusta, Las Flores, Todos Santos, Baja California Sur, Mexico.jpg",
-   "clip": 0.989,
-   "cut": 0.0,
-   "q": 0.1,
-   "total": 0.322
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.974,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 2,
-   "title": "File:Washingtonia robusta (Tenerife).jpg",
-   "clip": 0.988,
-   "cut": 0.218,
-   "q": 1.0,
-   "total": 0.644
-  },
-  {
-   "i": 3,
    "title": "File:2023-03-29 Washingtonia robusta, Cataviña, Ensenada, Baja California, Mexico.jpg",
-   "clip": 0.976,
-   "cut": 1.0,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.973,
+   "cut": 0.984,
    "q": 0.75,
-   "total": 0.93
+   "seg": 0.89,
+   "total": 0.912
   },
   {
-   "i": 4,
-   "title": "File:Washington Robusta Palm NISM Patalganga Jan23 D72 25125.jpg",
-   "clip": 0.968,
-   "cut": 1.0,
+   "title": "File:Washingtonia robusta (Tenerife).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.956,
+   "cut": 0.934,
    "q": 1.0,
-   "total": 0.99
+   "seg": 0.79,
+   "total": 0.915
+  },
+  {
+   "title": "File:Washingtonia robusta - panoramio.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.951,
+   "cut": 0.893,
+   "q": 0.4,
+   "seg": 0.66,
+   "total": 0.746
+  },
+  {
+   "title": "File:Washingtonia robusta - Lanzarote.JPG",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.915,
+   "cut": 0.98,
+   "q": 0.75,
+   "seg": 0.58,
+   "total": 0.824
+  },
+  {
+   "title": "File:Starr-010914-0064-Washingtonia robusta-tall tree-Lahaina-Maui (24433882032).jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.901,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:WashingtoniaRobustaGeorgia.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.887,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Starr-130617-2467-Washingtonia robusta-sapling with Forest mapping-Kealia Pond NWR-Maui (24844310419).jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.449,
+   "cut": 0.447,
+   "q": 0.1,
+   "seg": 0.18,
+   "total": 0.351
+  },
+  {
+   "sheet": [
+    "full | File:2023-03-29 Washingtonia robusta, Cataviña, Ensenada, Baja California, Mexico.jpg",
+    "full | File:Washingtonia robusta (Tenerife).jpg",
+    "full | File:Washingtonia robusta - panoramio.jpg",
+    "full | File:Washingtonia robusta - Lanzarote.JPG",
+    "crop | File:Washingtonia robusta - Lanzarote.JPG",
+    "raw | File:Starr-130617-2467-Washingtonia robusta-sapling with Forest mapping-Kealia Pond NWR-Maui (24844310419).jpg",
+    "crop | File:Starr-130617-2467-Washingtonia robusta-sapling with Forest mapping-Kealia Pond NWR-Maui (24844310419).jpg"
+   ]
   }
  ],
  "dwarf_palm": [
   {
-   "i": 0,
-   "title": "File:Chamaerops humilis (Zingaro)015.jpg",
-   "clip": 0.976,
-   "cut": 0.99,
-   "q": 1.0,
-   "total": 0.988
+   "title": "File:Chamaerops humilis kz12.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.971,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 1,
-   "title": "File:Chamaerops humilis kz06.jpg",
-   "clip": 0.965,
-   "cut": 0.012,
-   "q": 0.78,
-   "total": 0.489
-  },
-  {
-   "i": 2,
-   "title": "File:Starr 071024-8827 Chamaerops humilis.jpg",
-   "clip": 0.96,
-   "cut": 0.005,
-   "q": 0.4,
-   "total": 0.39
-  },
-  {
-   "i": 3,
-   "title": "File:European fan palm Chamaerops humilis Opatija croatia 1162.jpg",
-   "clip": 0.96,
+   "title": "File:Starr-110307-2725-Chamaerops humilis-habit-Kula Botanical Garden-Maui (25078687435).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.969,
    "cut": 0.0,
    "q": 0.1,
-   "total": 0.313
+   "seg": 0.01,
+   "total": 0.188
   },
   {
-   "i": 4,
-   "title": "File:European fan palm detail.jpg",
-   "clip": 0.958,
-   "cut": 0.002,
+   "title": "File:Chamaerops humilis Karłatka niska 2024-01-21 Malaga 04.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.947,
+   "cut": 0.0,
    "q": 0.4,
-   "total": 0.389
+   "seg": 0.1,
+   "total": 0.267
+  },
+  {
+   "title": "File:Chamaerops humilis Habitus 15July2009 ParqueNaturalLagunasdelaMata.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.928,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Starr 080117-1599 Chamaerops humilis.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.914,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Starr-080117-1599-Chamaerops humilis-habit-Walmart Kahului-Maui (24532758699).jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.912,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "sheet": [
+    "full | File:Starr-110307-2725-Chamaerops humilis-habit-Kula Botanical Garden-Maui (25078687435).jpg",
+    "full | File:Chamaerops humilis Karłatka niska 2024-01-21 Malaga 04.jpg"
+   ]
   }
  ],
  "cypress": [
   {
-   "i": 0,
-   "title": "File:Cypress Halefka.JPG",
-   "clip": 0.983,
-   "cut": 0.0,
-   "q": 0.4,
-   "total": 0.395
+   "title": "Openverse/flickr: Tree",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.996,
+   "cut": 0.562,
+   "q": 0.75,
+   "seg": 0.38,
+   "total": 0.627
   },
   {
-   "i": 1,
-   "title": "File:Ridge of Cypress Trees.jpg",
-   "clip": 0.976,
-   "cut": 0.912,
-   "q": 0.39,
-   "total": 0.8
+   "title": "File:Cypresses at L’Ariccia - Sir Charles Lock Eastlake - 67 1955.png",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.975,
+   "cut": 0.043,
+   "q": 0.1,
+   "seg": 0.15,
+   "total": 0.279
   },
   {
-   "i": 2,
-   "title": "File:Cypress (Cupressus sempervirens, L) at Vicarello, Lake Bracciano, Italy.jpg",
-   "clip": 0.968,
-   "cut": 0.985,
-   "q": 1.0,
-   "total": 0.984
-  },
-  {
-   "i": 3,
-   "title": "File:Cypress Lined Road.jpg",
-   "clip": 0.964,
-   "cut": 0.0,
-   "q": 0.4,
-   "total": 0.389
-  },
-  {
-   "i": 4,
-   "title": "File:Cupressus sempervirens in Pardes Hanna-Karkur, Israel.jpg",
-   "clip": 0.964,
+   "title": "File:Albenga - cimitero di Salea - 2026-09-14 002.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.963,
    "cut": 0,
    "q": 0,
+   "seg": 0,
    "total": 0
+  },
+  {
+   "title": "File:I cipressi della Val D'Orcia.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.963,
+   "cut": 0.971,
+   "q": 0.4,
+   "seg": 0.86,
+   "total": 0.827
+  },
+  {
+   "title": "File:Cypress Lined Road.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.957,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.243
+  },
+  {
+   "title": "File:Montelleri.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.955,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Real Jardín Botánico Juan Carlos I (RPS 07-06-2014) arboreto de coníferas.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.935,
+   "cut": 0.828,
+   "q": 0.4,
+   "seg": 0.19,
+   "total": 0.661
+  },
+  {
+   "title": "File:Cementerio Municipal de Alcalá de Henares (RPS 14-08-2022) entrada principal.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.916,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/rawpixel: Countryside. Free public domain CC0",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.929,
+   "cut": 0.012,
+   "q": 0.4,
+   "seg": 0.09,
+   "total": 0.264
+  },
+  {
+   "title": "Openverse/flickr: Giusti Gardens",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.801,
+   "cut": 0.042,
+   "q": 1.0,
+   "seg": 0.8,
+   "total": 0.552
+  },
+  {
+   "sheet": [
+    "full | Openverse/flickr: Tree",
+    "crop | Openverse/flickr: Tree",
+    "full | File:Cypresses at L’Ariccia - Sir Charles Lock Eastlake - 67 1955.png",
+    "full | File:I cipressi della Val D'Orcia.jpg",
+    "full | File:Cypress Lined Road.jpg",
+    "full | File:Real Jardín Botánico Juan Carlos I (RPS 07-06-2014) arboreto de coníferas.png",
+    "full | Openverse/rawpixel: Countryside. Free public domain CC0",
+    "crop | Openverse/rawpixel: Countryside. Free public domain CC0",
+    "full | Openverse/flickr: Giusti Gardens"
+   ]
   }
  ],
  "thuja": [
   {
-   "i": 0,
-   "title": "File:Young thuja occidentalis in Yefremov.jpg",
-   "clip": 0.98,
-   "cut": 0.698,
-   "q": 0.4,
-   "total": 0.708
+   "title": "Openverse/flickr: Thuja occidentalis 'DeGroot Emerald Spire' 22W48 Arb S3-",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.984,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 1,
-   "title": "File:Thuja occidentalis Brabant20230627 20763.jpg",
-   "clip": 0.975,
-   "cut": 1.0,
-   "q": 0.99,
-   "total": 0.989
+   "title": "Openverse/flickr: Chamaecyparis pisifera 'Sungold' 3/2022 Sawara k2-",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.959,
+   "cut": 0.0,
+   "q": 0.1,
+   "seg": 0.01,
+   "total": 0.187
   },
   {
-   "i": 2,
-   "title": "File:Thuja occidentalis in Komsomolsky Square - Efremov, Russia1.jpg",
-   "clip": 0.972,
+   "title": "Openverse/flickr: Thuja occidentalis 'Woodwardii' 2/2022 Arb G4-",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.958,
    "cut": 0.002,
    "q": 0.1,
-   "total": 0.317
+   "seg": 0.02,
+   "total": 0.187
   },
   {
-   "i": 3,
-   "title": "File:Platycladus orientalis Simatai.jpg",
-   "clip": 0.972,
-   "cut": 0.005,
-   "q": 0.1,
-   "total": 0.319
+   "title": "Openverse/flickr: Thuja occidentalis 'Woodwardii' 11/2021 Arb-",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.951,
+   "cut": 0.065,
+   "q": 0.45,
+   "seg": 0.34,
+   "total": 0.362
   },
   {
-   "i": 4,
    "title": "File:Thuja occidentalis in Komsomolsky Square - Efremov, Russia2.jpg",
-   "clip": 0.968,
-   "cut": 0.002,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.944,
+   "cut": 0.003,
    "q": 0.4,
-   "total": 0.391
+   "seg": 0.01,
+   "total": 0.244
+  },
+  {
+   "title": "File:Platycladus orientalis 'Golden Ball' kz01.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.939,
+   "cut": 0.973,
+   "q": 0.99,
+   "seg": 0.78,
+   "total": 0.925
+  },
+  {
+   "title": "Openverse/flickr: Thuja occidentalis 'Hetz Midget' 3/2022 Arb G1-",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.765,
+   "cut": 0.862,
+   "q": 1.0,
+   "seg": 0.86,
+   "total": 0.872
+  },
+  {
+   "sheet": [
+    "full | Openverse/flickr: Chamaecyparis pisifera 'Sungold' 3/2022 Sawara k2-",
+    "crop | Openverse/flickr: Thuja occidentalis 'Woodwardii' 2/2022 Arb G4-",
+    "raw | Openverse/flickr: Thuja occidentalis 'Woodwardii' 11/2021 Arb-",
+    "crop | Openverse/flickr: Thuja occidentalis 'Woodwardii' 11/2021 Arb-",
+    "full | File:Thuja occidentalis in Komsomolsky Square - Efremov, Russia2.jpg",
+    "full | File:Platycladus orientalis 'Golden Ball' kz01.jpg",
+    "full | Openverse/flickr: Thuja occidentalis 'Hetz Midget' 3/2022 Arb G1-"
+   ]
   }
  ],
  "jacaranda": [
   {
-   "i": 0,
    "title": "File:Jacaranda (Jacaranda mimosifolia) - Lisbon - Portugal.jpg",
-   "clip": 0.996,
-   "cut": 1.0,
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.984,
+   "cut": 0.9,
    "q": 0.75,
-   "total": 0.936
+   "seg": 0.26,
+   "total": 0.725
   },
   {
-   "i": 1,
+   "title": "Openverse/flickr: Jacaranda trees in backlight",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.961,
+   "cut": 0.135,
+   "q": 0.07,
+   "seg": 0.09,
+   "total": 0.252
+  },
+  {
    "title": "File:Jacaranda (Jacaranda mimosifolia) at Penafiel Palace - Lisbon - Portugal.jpg",
-   "clip": 0.988,
-   "cut": 0.006,
-   "q": 0.1,
-   "total": 0.324
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.946,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.241
   },
   {
-   "i": 2,
    "title": "File:Jacaranda tree .jpg",
-   "clip": 0.984,
-   "cut": 0.005,
-   "q": 0.1,
-   "total": 0.323
-  },
-  {
-   "i": 3,
-   "title": "File:Jacaranda tree (Jacaranda mimosifolia) in bloom, Miguel Bombarda Avenue, Lisbon, Portugal julesvernex2.jpg",
-   "clip": 0.984,
-   "cut": 0.005,
-   "q": 0.1,
-   "total": 0.322
-  },
-  {
-   "i": 4,
-   "title": "File:Jacaranda tree 3.jpg",
-   "clip": 0.98,
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.916,
    "cut": 0,
    "q": 0,
+   "seg": 0,
    "total": 0
+  },
+  {
+   "title": "File:Jacaranda tree 2.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.914,
+   "cut": 0.006,
+   "q": 0.1,
+   "seg": 0.01,
+   "total": 0.179
+  },
+  {
+   "title": "File:Blue jacaranda tree.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.892,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:The Jacaranda Lounge at VRTO by Whystler and Keram Malicki-Sanchez in Mozilla Hubs.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.644,
+   "cut": 0.0,
+   "q": 0.75,
+   "seg": 0.35,
+   "total": 0.407
+  },
+  {
+   "title": "File:Grafton White Jacaranda-04 (22692743725).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.423,
+   "cut": 0.124,
+   "q": 0.56,
+   "seg": 0.26,
+   "total": 0.336
+  },
+  {
+   "title": "Openverse/flickr: Jacaranda trees in bloom",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.826,
+   "cut": 0.724,
+   "q": 1.0,
+   "seg": 0.41,
+   "total": 0.717
+  },
+  {
+   "title": "Openverse/flickr: This Evenings Sunset 6/29/22",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.825,
+   "cut": 0.259,
+   "q": 1.0,
+   "seg": 0.31,
+   "total": 0.517
+  },
+  {
+   "title": "Openverse/flickr: My Jacaranda Tree SOOC (Also in Alexandria, Egypt + Weizmann Institute, Israel)",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.49,
+   "cut": 0.719,
+   "q": 0.95,
+   "seg": 0.31,
+   "total": 0.624
+  },
+  {
+   "sheet": [
+    "full | File:Jacaranda (Jacaranda mimosifolia) - Lisbon - Portugal.jpg",
+    "crop | File:Jacaranda (Jacaranda mimosifolia) - Lisbon - Portugal.jpg",
+    "full | Openverse/flickr: Jacaranda trees in backlight",
+    "full | File:Jacaranda (Jacaranda mimosifolia) at Penafiel Palace - Lisbon - Portugal.jpg",
+    "crop | File:Jacaranda (Jacaranda mimosifolia) at Penafiel Palace - Lisbon - Portugal.jpg",
+    "crop | File:Jacaranda tree 2.jpg",
+    "full | File:The Jacaranda Lounge at VRTO by Whystler and Keram Malicki-Sanchez in Mozilla Hubs.png",
+    "raw | File:The Jacaranda Lounge at VRTO by Whystler and Keram Malicki-Sanchez in Mozilla Hubs.png",
+    "full | File:Grafton White Jacaranda-04 (22692743725).jpg",
+    "full | Openverse/flickr: Jacaranda trees in bloom",
+    "crop | Openverse/flickr: Jacaranda trees in bloom",
+    "full | Openverse/flickr: This Evenings Sunset 6/29/22",
+    "crop | Openverse/flickr: This Evenings Sunset 6/29/22",
+    "full | Openverse/flickr: My Jacaranda Tree SOOC (Also in Alexandria, Egypt + Weizmann Institute, Israel)"
+   ]
   }
  ],
  "ficus": [
   {
-   "i": 0,
    "title": "File:Ficus microcarpa - La Gomera 02.jpg",
-   "clip": 0.996,
-   "cut": 0.251,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.995,
+   "cut": 0.014,
    "q": 0.4,
-   "total": 0.512
+   "seg": 0.08,
+   "total": 0.275
   },
   {
-   "i": 1,
-   "title": "File:Trunk of a Ficus microcarpa tree at Kambalakonda WIldlife Sanctuary.jpg",
-   "clip": 0.992,
-   "cut": 0.009,
-   "q": 0.03,
-   "total": 0.308
-  },
-  {
-   "i": 2,
    "title": "File:Ficus microcarpa hemiepiphyte Burke St Boulia Central Western Queensland P1080391.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.986,
+   "cut": 0.054,
+   "q": 1.0,
+   "seg": 0.33,
+   "total": 0.472
+  },
+  {
+   "title": "File:Ficus microcarpa roots Roma St Brisbane P1020011.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.982,
+   "cut": 0.001,
+   "q": 0.48,
+   "seg": 0.3,
+   "total": 0.377
+  },
+  {
+   "title": "File:Ficus microcarpa roots Roma St Brisbane P1020012.jpg",
+   "tier": "white",
+   "meth": "full",
    "clip": 0.98,
-   "cut": 0.037,
-   "q": 0.1,
-   "total": 0.336
+   "cut": 0.05,
+   "q": 0.56,
+   "seg": 0.67,
+   "total": 0.506
   },
   {
-   "i": 3,
-   "title": "File:Ficus microcarpa hemiepiphyte Burke St Boulia Central Western Queensland P1080392.jpg",
+   "title": "Openverse/flickr: Der älteste Baum der Stadt",
+   "tier": "ov",
+   "meth": "full",
    "clip": 0.976,
-   "cut": 0.003,
-   "q": 0.1,
-   "total": 0.319
+   "cut": 0.034,
+   "q": 0.67,
+   "seg": 0.19,
+   "total": 0.361
   },
   {
-   "i": 4,
-   "title": "File:Indonesian Fig (Ficus retusa).jpg",
-   "clip": 0.975,
-   "cut": 0.997,
-   "q": 0.96,
-   "total": 0.981
+   "title": "File:Young Peepul Delhi Park.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.973,
+   "cut": 0.016,
+   "q": 0.4,
+   "seg": 0.01,
+   "total": 0.293
+  },
+  {
+   "title": "File:Ficus microcarpa Roma St Brisbane P1060337.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.96,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Young Sacred Fig Delhi Park.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.952,
+   "cut": 0.025,
+   "q": 0.1,
+   "seg": 0.16,
+   "total": 0.272
+  },
+  {
+   "title": "Openverse/flickr: 210906 091 Balboa Park - Botanical Building, Ficus lyrata Fiddle-leaf Fig, Schefflera sp Umbrella Tree",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.964,
+   "cut": 0.0,
+   "q": 0.1,
+   "seg": 0.01,
+   "total": 0.187
+  },
+  {
+   "title": "Openverse/flickr: Ficus elastica_P3100022",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.951,
+   "cut": 0.866,
+   "q": 1.0,
+   "seg": 0.92,
+   "total": 0.921
+  },
+  {
+   "title": "Openverse/flickr: starr-220524-2195-Ficus_microcarpa-view_old_WW11_pillbox_with_Kim-Ulua_Beach_Wailea-Maui",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.773,
+   "cut": 0.003,
+   "q": 0.35,
+   "seg": 0.0,
+   "total": 0.204
+  },
+  {
+   "sheet": [
+    "full | File:Ficus microcarpa - La Gomera 02.jpg",
+    "crop | File:Ficus microcarpa - La Gomera 02.jpg",
+    "full | File:Ficus microcarpa hemiepiphyte Burke St Boulia Central Western Queensland P1080391.jpg",
+    "raw | File:Ficus microcarpa hemiepiphyte Burke St Boulia Central Western Queensland P1080391.jpg",
+    "crop | File:Ficus microcarpa hemiepiphyte Burke St Boulia Central Western Queensland P1080391.jpg",
+    "full | File:Ficus microcarpa roots Roma St Brisbane P1020011.jpg",
+    "crop | File:Ficus microcarpa roots Roma St Brisbane P1020011.jpg",
+    "full | File:Ficus microcarpa roots Roma St Brisbane P1020012.jpg",
+    "full | Openverse/flickr: Der älteste Baum der Stadt",
+    "crop | File:Young Peepul Delhi Park.jpg",
+    "full | File:Young Sacred Fig Delhi Park.jpg",
+    "raw | Openverse/flickr: 210906 091 Balboa Park - Botanical Building, Ficus lyrata Fiddle-leaf Fig, Schefflera sp Umbrella Tree",
+    "crop | Openverse/flickr: 210906 091 Balboa Park - Botanical Building, Ficus lyrata Fiddle-leaf Fig, Schefflera sp Umbrella Tree",
+    "full | Openverse/flickr: Ficus elastica_P3100022",
+    "full | Openverse/flickr: starr-220524-2195-Ficus_microcarpa-view_old_WW11_pillbox_with_Kim-Ulua_Beach_Wailea-Maui",
+    "raw | Openverse/flickr: starr-220524-2195-Ficus_microcarpa-view_old_WW11_pillbox_with_Kim-Ulua_Beach_Wailea-Maui"
+   ]
   }
  ],
  "magnolia": [
@@ -1073,44 +1946,86 @@
  ],
  "melia": [
   {
-   "i": 0,
    "title": "File:Pond of Kuruwapari Chaudharitol- Inaruwa, Kosi Municipality-WLV-2252.jpg",
-   "clip": 0.995,
-   "cut": 0.0,
-   "q": 0.4,
-   "total": 0.399
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.998,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 1,
-   "title": "File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg",
-   "clip": 0.991,
-   "cut": 0.818,
-   "q": 1.0,
-   "total": 0.916
-  },
-  {
-   "i": 2,
    "title": "File:Melia azedarach during winter season, Burj Bhalaike.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.993,
+   "cut": 0.995,
+   "q": 1.0,
+   "seg": 0.4,
+   "total": 0.847
+  },
+  {
+   "title": "File:Melia azedarach 01322.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.99,
+   "cut": 0.958,
+   "q": 0.45,
+   "seg": 0.27,
+   "total": 0.691
+  },
+  {
+   "title": "File:Starr-090520-8212-Melia azedarach-flowering habit-Keokea-Maui (24838062652).jpg",
+   "tier": "habit",
+   "meth": "crop",
    "clip": 0.988,
-   "cut": 1.0,
-   "q": 0.75,
-   "total": 0.934
+   "cut": 0.573,
+   "q": 1.0,
+   "seg": 0.56,
+   "total": 0.726
   },
   {
-   "i": 3,
-   "title": "File:Starr-090428-6449-Melia azedarach-habit-Kula-Maui (24926469706).jpg",
-   "clip": 0.978,
-   "cut": 0.949,
-   "q": 0.06,
-   "total": 0.736
+   "title": "File:Melia azedarach with fruits-Jerusalem.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.988,
+   "cut": 0.0,
+   "q": 0.09,
+   "seg": 0.04,
+   "total": 0.194
   },
   {
-   "i": 4,
-   "title": "File:Pigeons perched on a chinaberry tree (Melia azedarach), Jardim da Praça João do Rio, Lisbon, Portugal julesvernex2.jpg",
-   "clip": 0.977,
-   "cut": 0.019,
-   "q": 0.1,
-   "total": 0.327
+   "title": "File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.986,
+   "cut": 0.908,
+   "q": 1.0,
+   "seg": 0.61,
+   "total": 0.866
+  },
+  {
+   "title": "Openverse/flickr: starr-240323-0449-Melia_azedarach-erosion_and_not_so_healthy_tree-Waiopae-Maui",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.47,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "sheet": [
+    "full | File:Melia azedarach during winter season, Burj Bhalaike.jpg",
+    "crop | File:Melia azedarach during winter season, Burj Bhalaike.jpg",
+    "full | File:Melia azedarach 01322.jpg",
+    "crop | File:Melia azedarach 01322.jpg",
+    "crop | File:Starr-090520-8212-Melia azedarach-flowering habit-Keokea-Maui (24838062652).jpg",
+    "full | File:Melia azedarach with fruits-Jerusalem.jpg",
+    "full | File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg",
+    "crop | File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg"
+   ]
   }
  ],
  "rose": [
@@ -1118,152 +2033,216 @@
    "title": "File:Rosebush Australian Backyard.jpg",
    "tier": "habit",
    "meth": "crop",
-   "clip": 0.995,
-   "cut": 0.801,
+   "clip": 0.996,
+   "cut": 0.666,
    "q": 0.1,
-   "seg": 0.13,
-   "total": 0.527
+   "seg": 0.11,
+   "total": 0.471
   },
   {
    "title": "File:Rosa pendulina L. - 52514667790.png",
    "tier": "png",
-   "meth": "crop",
-   "clip": 0.994,
-   "cut": 0.004,
-   "q": 0.4,
-   "seg": 0.0,
-   "total": 0.311
-  },
-  {
-   "title": "File:Rosebush - panoramio (3714).jpg",
-   "tier": "habit",
-   "meth": "crop",
-   "clip": 0.99,
-   "cut": 0.0,
-   "q": 0.1,
-   "seg": 0.02,
-   "total": 0.194
+   "meth": null,
+   "clip": 0.996,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
    "title": "File:Rosa Piccadilly Shrub.jpg",
    "tier": "habit",
+   "meth": "raw",
+   "clip": 0.995,
+   "cut": 0.46,
+   "q": 0.45,
+   "seg": 0.02,
+   "total": 0.44
+  },
+  {
+   "title": "File:Rosebush - panoramio (3714).jpg",
+   "tier": "habit",
+   "meth": "raw",
+   "clip": 0.99,
+   "cut": 0.0,
+   "q": 0.07,
+   "seg": 0.0,
+   "total": 0.182
+  },
+  {
+   "title": "File:Rosebush - panoramio (3716).jpg",
+   "tier": "habit",
    "meth": "crop",
-   "clip": 0.988,
-   "cut": 0.002,
+   "clip": 0.989,
+   "cut": 0.0,
    "q": 0.4,
-   "seg": 0.04,
-   "total": 0.26
+   "seg": 0.02,
+   "total": 0.253
   },
   {
    "title": "File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg",
    "tier": "habit",
    "meth": "crop",
-   "clip": 0.986,
-   "cut": 0.998,
+   "clip": 0.988,
+   "cut": 0.995,
    "q": 1.0,
-   "seg": 0.63,
-   "total": 0.904
+   "seg": 0.62,
+   "total": 0.901
   },
   {
    "title": "File:New guide to rose culture (16369583233).jpg",
    "tier": "white",
-   "meth": "crop",
+   "meth": "full",
    "clip": 0.985,
-   "cut": 0.027,
+   "cut": 0.117,
    "q": 0.75,
-   "seg": 0.28,
-   "total": 0.437
+   "seg": 0.15,
+   "total": 0.438
   },
   {
    "title": "File:Rosa pendulina L. - 52514732933.png",
    "tier": "png",
+   "meth": "full",
+   "clip": 0.978,
+   "cut": 0.239,
+   "q": 0.1,
+   "seg": 0.1,
+   "total": 0.363
+  },
+  {
+   "title": "Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 4/2022 Rose of Sharon u2-",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.986,
+   "cut": 0.001,
+   "q": 0.1,
+   "seg": 0.06,
+   "total": 0.204
+  },
+  {
+   "title": "Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 6/2022 Rose T3-",
+   "tier": "ov",
    "meth": "crop",
-   "clip": 0.974,
-   "cut": 0.009,
+   "clip": 0.954,
+   "cut": 0.12,
    "q": 0.4,
-   "seg": 0.04,
-   "total": 0.32
+   "seg": 0.02,
+   "total": 0.293
   },
   {
-   "title": "File:Rosa pendulina L. - 52514666830.png",
-   "tier": "png",
+   "title": "Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 9/2021 Rose-",
+   "tier": "ov",
    "meth": "full",
-   "clip": 0.964,
-   "cut": 0.548,
+   "clip": 0.94,
+   "cut": 0.972,
    "q": 0.75,
-   "seg": 0.74,
-   "total": 0.767
-  },
-  {
-   "title": "File:Rosa pendulina L.png",
-   "tier": "png",
-   "meth": "full",
-   "clip": 0.868,
-   "cut": 0.038,
-   "q": 0.4,
-   "seg": 0.93,
-   "total": 0.534
+   "seg": 0.59,
+   "total": 0.826
   },
   {
    "sheet": [
-    "full | File:Rosebush Australian Backyard.jpg",
     "crop | File:Rosebush Australian Backyard.jpg",
-    "full | File:Rosa pendulina L. - 52514667790.png",
-    "crop | File:Rosa pendulina L. - 52514667790.png",
-    "crop | File:Rosebush - panoramio (3714).jpg",
-    "full | File:Rosa Piccadilly Shrub.jpg",
+    "raw | File:Rosa Piccadilly Shrub.jpg",
     "crop | File:Rosa Piccadilly Shrub.jpg",
-    "full | File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg",
+    "raw | File:Rosebush - panoramio (3714).jpg",
+    "crop | File:Rosebush - panoramio (3716).jpg",
+    "raw | File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg",
     "crop | File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg",
     "full | File:New guide to rose culture (16369583233).jpg",
     "crop | File:New guide to rose culture (16369583233).jpg",
     "full | File:Rosa pendulina L. - 52514732933.png",
     "crop | File:Rosa pendulina L. - 52514732933.png",
-    "full | File:Rosa pendulina L. - 52514666830.png",
-    "full | File:Rosa pendulina L.png"
+    "full | Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 4/2022 Rose of Sharon u2-",
+    "full | Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 6/2022 Rose T3-",
+    "raw | Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 6/2022 Rose T3-",
+    "crop | Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 6/2022 Rose T3-",
+    "full | Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 9/2021 Rose-",
+    "crop | Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 9/2021 Rose-"
    ]
   }
  ],
  "bougainvillea": [
   {
-   "i": 0,
-   "title": "File:Bougainvillea spectabilis 01.JPG",
-   "clip": 0.984,
-   "cut": 0.9,
+   "title": "File:Bougainvillea in Hula Valley.JPG",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.974,
+   "cut": 0.088,
    "q": 0.75,
-   "total": 0.888
+   "seg": 0.54,
+   "total": 0.485
   },
   {
-   "i": 1,
-   "title": "File:Bougainvillea spectabilis in Kyiv.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
+   "title": "File:Bugambilia IIE.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.971,
+   "cut": 0.17,
+   "q": 0.45,
+   "seg": 0.28,
+   "total": 0.391
+  },
+  {
+   "title": "File:Bougainvillea plant (79777).jpg",
+   "tier": "habit",
+   "meth": "raw",
+   "clip": 0.936,
+   "cut": 0.0,
+   "q": 0.13,
+   "seg": 0.0,
+   "total": 0.186
+  },
+  {
+   "title": "File:Bougainvillea flowers (shot by Stanley Bloom).jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.916,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Bougainvillea plants (26756).jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.854,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Bougainvillea 19.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.835,
+   "cut": 0.935,
+   "q": 0.58,
+   "seg": 0.56,
+   "total": 0.753
+  },
+  {
+   "title": "Openverse/flickr: Bougainvillea in plant pot",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.353,
+   "cut": 0.493,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.84,
+   "total": 0.658
   },
   {
-   "i": 2,
-   "title": "File:Common Emigrant (Catopsilia pomona) on a Bougainvillea species in Kolkata W IMG 3650.jpg",
-   "clip": 0.979,
-   "cut": 0.001,
-   "q": 0.75,
-   "total": 0.482
-  },
-  {
-   "i": 3,
-   "title": "File:Starr 030418-0058 Bougainvillea spectabilis.jpg",
-   "clip": 0.976,
-   "cut": 0.001,
-   "q": 0.4,
-   "total": 0.393
-  },
-  {
-   "i": 4,
-   "title": "File:Wild green shrub with beautiful orange flowers.jpg",
-   "clip": 0.976,
-   "cut": 0.306,
-   "q": 0.1,
-   "total": 0.455
+   "sheet": [
+    "full | File:Bougainvillea in Hula Valley.JPG",
+    "crop | File:Bougainvillea in Hula Valley.JPG",
+    "full | File:Bugambilia IIE.jpg",
+    "crop | File:Bugambilia IIE.jpg",
+    "raw | File:Bougainvillea plant (79777).jpg",
+    "full | File:Bougainvillea 19.jpg",
+    "crop | File:Bougainvillea 19.jpg",
+    "full | Openverse/flickr: Bougainvillea in plant pot"
+   ]
   }
  ],
  "oleander": [
@@ -1321,11 +2300,11 @@
    "title": "File:Nerium oleander (laurier-rose) in pot D220610.jpg",
    "tier": "white",
    "meth": "crop",
-   "clip": 0.979,
+   "clip": 0.983,
    "cut": 0.899,
    "q": 1.0,
    "seg": 0.22,
-   "total": 0.802
+   "total": 0.803
   },
   {
    "title": "File:Flickr - schmuela - IMG 7195.jpg",
@@ -1452,11 +2431,11 @@
    "title": "File:Bunga Sepatu Liar.png",
    "tier": "png",
    "meth": "full",
-   "clip": 0.947,
+   "clip": 0.932,
    "cut": 0.504,
    "q": 0.4,
    "seg": 0.63,
-   "total": 0.651
+   "total": 0.649
   },
   {
    "title": "File:Hibiscus rosa-sinensis 'Orange'.png",
@@ -1524,10 +2503,40 @@
  ],
  "lavender": [
   {
-   "title": "File:Lavendelfeld.png",
-   "tier": "png",
+   "title": "Openverse/flickr: Magnificent Lavender Bush",
+   "tier": "ov",
    "meth": null,
-   "clip": 0.99,
+   "clip": 0.995,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Strandflieder (horstartig, Wangerooge).png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.255,
+   "q": 0.75,
+   "seg": 0.33,
+   "total": 0.558
+  },
+  {
+   "title": "File:Starr 070621-7408 Lavandula angustifolia.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.985,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli Rd Kula-Maui (24261358864).jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.983,
    "cut": 0,
    "q": 0,
    "seg": 0,
@@ -1537,580 +2546,1239 @@
    "title": "File:Starr 070621-7410 Lavandula angustifolia.jpg",
    "tier": "habit",
    "meth": "full",
-   "clip": 0.982,
-   "cut": 0.168,
+   "clip": 0.981,
+   "cut": 0.665,
    "q": 0.1,
    "seg": 0.05,
-   "total": 0.262
-  },
-  {
-   "title": "File:Strandflieder (horstartig, Wangerooge).png",
-   "tier": "png",
-   "meth": "full",
-   "clip": 0.981,
-   "cut": 0.802,
-   "q": 0.75,
-   "seg": 0.34,
-   "total": 0.766
-  },
-  {
-   "title": "File:Starr 070621-7408 Lavandula angustifolia.jpg",
-   "tier": "habit",
-   "meth": "full",
-   "clip": 0.98,
-   "cut": 0.006,
-   "q": 0.1,
-   "seg": 0.0,
-   "total": 0.189
-  },
-  {
-   "title": "File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli Rd Kula-Maui (24261358864).jpg",
-   "tier": "habit",
-   "meth": "full",
-   "clip": 0.976,
-   "cut": 0.006,
-   "q": 0.1,
-   "seg": 0.0,
-   "total": 0.188
+   "total": 0.452
   },
   {
    "title": "File:Starr-070621-7410-Lavandula angustifolia-flowering habit-Waipoli Rd Kula-Maui (24521909349).jpg",
    "tier": "habit",
    "meth": "full",
-   "clip": 0.968,
-   "cut": 0.168,
+   "clip": 0.967,
+   "cut": 0.665,
    "q": 0.1,
    "seg": 0.05,
-   "total": 0.259
+   "total": 0.45
   },
   {
-   "title": "File:Lavandula angustifolia (English lavender) (SaatPilot).jpg",
-   "tier": "white",
-   "meth": "full",
-   "clip": 0.403,
-   "cut": 0.771,
-   "q": 1.0,
-   "seg": 0.47,
-   "total": 0.718
+   "title": "File:Lavendelfeld.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.863,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Chrysolina americana (10.3897-BDJ.9.e61349) Figure 2.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.483,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
    "sheet": [
-    "full | File:Starr 070621-7410 Lavandula angustifolia.jpg",
-    "crop | File:Starr 070621-7410 Lavandula angustifolia.jpg",
     "full | File:Strandflieder (horstartig, Wangerooge).png",
-    "crop | File:Strandflieder (horstartig, Wangerooge).png",
-    "full | File:Starr 070621-7408 Lavandula angustifolia.jpg",
-    "crop | File:Starr 070621-7408 Lavandula angustifolia.jpg",
-    "full | File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli Rd Kula-Maui (24261358864).jpg",
-    "crop | File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli Rd Kula-Maui (24261358864).jpg",
-    "full | File:Starr-070621-7410-Lavandula angustifolia-flowering habit-Waipoli Rd Kula-Maui (24521909349).jpg",
-    "crop | File:Starr-070621-7410-Lavandula angustifolia-flowering habit-Waipoli Rd Kula-Maui (24521909349).jpg",
-    "full | File:Lavandula angustifolia (English lavender) (SaatPilot).jpg"
+    "full | File:Starr 070621-7410 Lavandula angustifolia.jpg",
+    "full | File:Starr-070621-7410-Lavandula angustifolia-flowering habit-Waipoli Rd Kula-Maui (24521909349).jpg"
    ]
   }
  ],
  "rosemary": [
   {
-   "i": 0,
-   "title": "File:Rosmarinus officinalis133095382.jpg",
-   "clip": 0.992,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.998
-  },
-  {
-   "i": 1,
-   "title": "File:Rosmarinus officinalis (1).jpg",
+   "title": "Openverse/flickr: Rosemary plant in pot",
+   "tier": "ov",
+   "meth": "full",
    "clip": 0.988,
-   "cut": 0.08,
-   "q": 0.1,
-   "total": 0.357
+   "cut": 0.99,
+   "q": 0.95,
+   "seg": 0.33,
+   "total": 0.816
   },
   {
-   "i": 2,
-   "title": "File:Rosmarinus officinalis in Vieussan.jpg",
-   "clip": 0.984,
-   "cut": 0.994,
-   "q": 0.68,
-   "total": 0.913
+   "title": "File:Rosemary Officinalis shrub border Easton Lodge Gardens walled garden Little Easton Essex England 01.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.983,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 3,
-   "title": "File:Rosmarinus officinalis kz05.jpg",
-   "clip": 0.977,
-   "cut": 0.001,
+   "title": "File:Lagurus ovatus 3zz.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.981,
+   "cut": 0.988,
    "q": 1.0,
-   "total": 0.544
+   "seg": 0.61,
+   "total": 0.894
   },
   {
-   "i": 4,
-   "title": "File:Salvia rosmarinus flowering Coves del Drac Mallorca.jpg",
-   "clip": 0.972,
-   "cut": 0.057,
-   "q": 0.1,
-   "total": 0.342
+   "title": "Openverse/rawpixel: Rosemary plants Sang Lee Farms",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.973,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.01,
+   "total": 0.249
+  },
+  {
+   "title": "File:Rosemary Bush (7114511333).jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.973,
+   "cut": 0.029,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.256
+  },
+  {
+   "title": "File:Rosemary cuttings in pots at Selvans Social Farm, Daxi, Taoyuan.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.973,
+   "cut": 0.254,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.382
+  },
+  {
+   "title": "File:Romarin Vilmorin-Andrieux 1883.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.642,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Romarin Vilmorin-Andrieux 1904.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.481,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/inaturalist: st. helena rosemary",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.965,
+   "cut": 0.064,
+   "q": 0.0,
+   "seg": 0.09,
+   "total": 0.21
+  },
+  {
+   "title": "Openverse/rawpixel: Basil and Rosemary",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.931,
+   "cut": 0.326,
+   "q": 0.95,
+   "seg": 0.32,
+   "total": 0.552
+  },
+  {
+   "sheet": [
+    "full | Openverse/flickr: Rosemary plant in pot",
+    "full | File:Lagurus ovatus 3zz.jpg",
+    "crop | File:Lagurus ovatus 3zz.jpg",
+    "full | Openverse/rawpixel: Rosemary plants Sang Lee Farms",
+    "crop | Openverse/rawpixel: Rosemary plants Sang Lee Farms",
+    "crop | File:Rosemary Bush (7114511333).jpg",
+    "full | File:Rosemary cuttings in pots at Selvans Social Farm, Daxi, Taoyuan.jpg",
+    "full | Openverse/inaturalist: st. helena rosemary",
+    "raw | Openverse/rawpixel: Basil and Rosemary",
+    "crop | Openverse/rawpixel: Basil and Rosemary"
+   ]
   }
  ],
  "boxwood": [
   {
-   "i": 0,
-   "title": "File:Buxus sempervirens topiary at RHS Garden Hyde Hall, Essex, England.jpg",
-   "clip": 0.984,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.995
-  },
-  {
-   "i": 1,
    "title": "File:Buxus sempervirens bush.jpg",
-   "clip": 0.972,
-   "cut": 0.999,
-   "q": 0.99,
-   "total": 0.99
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.995,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 2,
-   "title": "File:Buis taillé FR 2013.jpg",
-   "clip": 0.972,
-   "cut": 1.0,
-   "q": 0.99,
-   "total": 0.989
+   "title": "Openverse/flickr: Buxus 'Winter Gem' 2/2022 Little Leaf Boxwood S1-",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.993,
+   "cut": 0.128,
+   "q": 0.75,
+   "seg": 0.7,
+   "total": 0.543
   },
   {
-   "i": 3,
-   "title": "File:Starr 070906-8951 Buxus sempervirens.jpg",
-   "clip": 0.96,
-   "cut": 0.0,
-   "q": 0.1,
-   "total": 0.313
+   "title": "Openverse/flickr: Buxus 'Green Mountain' 11/2021 Boxwood-",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.991,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 4,
-   "title": "File:Buxus sempervirens-Sunny brook-1-yercaud-salem-India.JPG",
-   "clip": 0.955,
-   "cut": 0.636,
+   "title": "File:Buxus sempervirens topiary at RHS Garden Hyde Hall, Essex, England.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.991,
+   "cut": 0.987,
    "q": 1.0,
-   "total": 0.823
+   "seg": 0.92,
+   "total": 0.974
+  },
+  {
+   "title": "File:Buxus x 'Green Mountain' (23292335340).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.988,
+   "cut": 0.879,
+   "q": 0.45,
+   "seg": 0.27,
+   "total": 0.658
+  },
+  {
+   "title": "Openverse/flickr: Buxus 'Green Mountain' WW36 Boxwood E4",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.981,
+   "cut": 0.203,
+   "q": 0.1,
+   "seg": 0.04,
+   "total": 0.274
+  },
+  {
+   "title": "File:Buxus.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.977,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Jardin d'Embarthe 02.JPG",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.975,
+   "cut": 0.808,
+   "q": 1.0,
+   "seg": 0.67,
+   "total": 0.88
+  },
+  {
+   "title": "Openverse/flickr: Buxus 'Green Beauty' 3/2022 Boxwood F4-",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.979,
+   "cut": 0.204,
+   "q": 0.45,
+   "seg": 0.15,
+   "total": 0.372
+  },
+  {
+   "title": "Openverse/flickr: SB_VSCC boxwood restoration at Mulberry Hill",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.724,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Crispy boxwood foliage after a freeze",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.648,
+   "cut": 0.672,
+   "q": 1.0,
+   "seg": 0.39,
+   "total": 0.664
+  },
+  {
+   "sheet": [
+    "full | Openverse/flickr: Buxus 'Winter Gem' 2/2022 Little Leaf Boxwood S1-",
+    "full | File:Buxus sempervirens topiary at RHS Garden Hyde Hall, Essex, England.jpg",
+    "full | File:Buxus x 'Green Mountain' (23292335340).jpg",
+    "crop | File:Buxus x 'Green Mountain' (23292335340).jpg",
+    "full | Openverse/flickr: Buxus 'Green Mountain' WW36 Boxwood E4",
+    "raw | Openverse/flickr: Buxus 'Green Mountain' WW36 Boxwood E4",
+    "crop | Openverse/flickr: Buxus 'Green Mountain' WW36 Boxwood E4",
+    "full | File:Jardin d'Embarthe 02.JPG",
+    "crop | Openverse/flickr: Buxus 'Green Beauty' 3/2022 Boxwood F4-",
+    "full | Openverse/flickr: Crispy boxwood foliage after a freeze"
+   ]
   }
  ],
  "photinia": [
   {
-   "i": 0,
-   "title": "File:Photinia × fraseri 'Red Robin' kz03.jpg",
-   "clip": 0.996,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.999
+   "title": "File:Photinia fraseri A.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.955,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 1,
-   "title": "File:Photinia fraseri 'Red Robin'.jpg",
-   "clip": 0.992,
-   "cut": 0.078,
-   "q": 0.1,
-   "total": 0.358
+   "title": "File:Kelvedon Hall wall arch with Photinia x fraseri Kelvedon Hatch Essex England.jpg",
+   "tier": "habit",
+   "meth": "raw",
+   "clip": 0.918,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.236
   },
   {
-   "i": 2,
-   "title": "File:Photinia shrub.jpg",
-   "clip": 0.984,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.995
-  },
-  {
-   "i": 3,
    "title": "File:Photinia × fraseri - 28 March 2026.jpg",
-   "clip": 0.98,
-   "cut": 0.999,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.905,
+   "cut": 0.842,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.6,
+   "total": 0.823
   },
   {
-   "i": 4,
-   "title": "File:Photinia fraseri 'Red Robin' - geograph.org.uk - 7685185.jpg",
-   "clip": 0.98,
-   "cut": 0.906,
-   "q": 0.41,
-   "total": 0.805
+   "title": "File:Photinia fraseri 'Red Robin'.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.898,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Abbess Roding Essex England - Photinia × fraseri.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.811,
+   "cut": 0.0,
+   "q": 0.1,
+   "seg": 0.03,
+   "total": 0.166
+  },
+  {
+   "title": "File:Red Tip Photinia Photinia × fraseri Waterperry Gardens Oxfordshire England 01.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.8,
+   "cut": 0.871,
+   "q": 0.1,
+   "seg": 0.12,
+   "total": 0.517
+  },
+  {
+   "sheet": [
+    "raw | File:Kelvedon Hall wall arch with Photinia x fraseri Kelvedon Hatch Essex England.jpg",
+    "full | File:Photinia × fraseri - 28 March 2026.jpg",
+    "crop | File:Abbess Roding Essex England - Photinia × fraseri.jpg",
+    "full | File:Red Tip Photinia Photinia × fraseri Waterperry Gardens Oxfordshire England 01.jpg",
+    "crop | File:Red Tip Photinia Photinia × fraseri Waterperry Gardens Oxfordshire England 01.jpg"
+   ]
   }
  ],
  "pittosporum": [
   {
-   "i": 0,
-   "title": "File:Pittosporum tobira EMatte.jpg",
-   "clip": 0.996,
-   "cut": 1.0,
-   "q": 0.73,
-   "total": 0.932
-  },
-  {
-   "i": 1,
-   "title": "File:Pittosporum tobira - Flickr - peganum.jpg",
-   "clip": 0.992,
+   "title": "File:Starr-090421-6276-Pittosporum tobira-habit-Pukalani-Maui (24584770699).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.994,
    "cut": 0.0,
    "q": 0.4,
-   "total": 0.398
+   "seg": 0.0,
+   "total": 0.249
   },
   {
-   "i": 2,
-   "title": "File:Піттоспорум Тобіра IMG20230909151918.jpg",
-   "clip": 0.986,
-   "cut": 0.994,
-   "q": 0.87,
-   "total": 0.961
-  },
-  {
-   "i": 3,
-   "title": "File:Japanese Cheesewood -- Pittosporum tobira.jpg",
-   "clip": 0.984,
-   "cut": 1.0,
+   "title": "File:Pittosporum tobira kz03.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.974,
+   "cut": 0.837,
    "q": 1.0,
-   "total": 0.995
+   "seg": 0.52,
+   "total": 0.814
   },
   {
-   "i": 4,
-   "title": "File:Піттоспорум Тобіра IMG20230909151856.jpg",
-   "clip": 0.98,
+   "title": "File:Starr 041028-0228 Pittosporum tobira.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.964,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Starr-041028-0228-Pittosporum tobira-habit-Hawea Pt-Maui (24600624592).jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.962,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Starr-110609-6056-Pittosporum tobira-habit with Explorer and Kim-Shibuya Farm Kula-Maui (25070303726).jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.958,
    "cut": 0.0,
    "q": 0.1,
-   "total": 0.319
+   "seg": 0.01,
+   "total": 0.185
+  },
+  {
+   "title": "File:Starr-110215-0980-Pittosporum tobira-habit-KiHana Nursery Kihei-Maui (24448240373).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.933,
+   "cut": 0.0,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.18
+  },
+  {
+   "title": "File:Pittosporum undulatum tree in Singleton Court, ca.1920 (CHS-5400).jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.83,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "sheet": [
+    "full | File:Starr-090421-6276-Pittosporum tobira-habit-Pukalani-Maui (24584770699).jpg",
+    "full | File:Pittosporum tobira kz03.jpg",
+    "crop | File:Pittosporum tobira kz03.jpg",
+    "crop | File:Starr-110609-6056-Pittosporum tobira-habit with Explorer and Kim-Shibuya Farm Kula-Maui (25070303726).jpg",
+    "full | File:Starr-110215-0980-Pittosporum tobira-habit-KiHana Nursery Kihei-Maui (24448240373).jpg"
+   ]
   }
  ],
  "myrtle": [
   {
-   "i": 0,
-   "title": "File:Common Myrtle, Myrtus communis, Highdown Gardens, Worthing 1.jpg",
+   "title": "Openverse/flickr: Darwinia chapmaniana",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.998,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Myrtus communis in Schönbrunn - The Maria Theresa Bridal Myrtle.jpg",
+   "tier": "white",
+   "meth": "full",
    "clip": 0.996,
-   "cut": 0.114,
-   "q": 0.1,
-   "total": 0.375
+   "cut": 0.006,
+   "q": 0.75,
+   "seg": 0.13,
+   "total": 0.393
   },
   {
-   "i": 1,
-   "title": "File:(MHNT) Myrtus communis subsp. tarentina.jpg",
-   "clip": 0.984,
-   "cut": 0.252,
-   "q": 0.1,
-   "total": 0.433
+   "title": "File:Myrtus communis L. subsp. communis - 52505076353.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.992,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 2,
-   "title": "File:Myrtus communis L. subsp. communis - 52504031287.png",
-   "clip": 0.98,
-   "cut": 0.618,
-   "q": 0.1,
-   "total": 0.597
-  },
-  {
-   "i": 3,
-   "title": "File:Myrtus communis L. subsp. communis - 52505075998.png",
-   "clip": 0.976,
-   "cut": 0.999,
-   "q": 1.0,
-   "total": 0.992
-  },
-  {
-   "i": 4,
    "title": "File:Starr 031108-0155 Morella cerifera.jpg",
-   "clip": 0.972,
-   "cut": 0.002,
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.991,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:CBG Circle Gdn - Myrtus communis in sunken pots, Sedum ruprestre 'Angelina' 150627 (20326367332).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.98,
+   "cut": 0.802,
+   "q": 0.64,
+   "seg": 0.74,
+   "total": 0.826
+  },
+  {
+   "title": "File:Morella cerifera 7zz.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.977,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Myrtus communis L. subsp. communis - 52504999680.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.961,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Myrtus communis L. subsp. communis - 52505076248.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.778,
+   "cut": 0.083,
    "q": 0.1,
-   "total": 0.317
+   "seg": 0.02,
+   "total": 0.25
+  },
+  {
+   "title": "Openverse/flickr: Sherman Library Gardens",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.451,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "sheet": [
+    "full | File:Myrtus communis in Schönbrunn - The Maria Theresa Bridal Myrtle.jpg",
+    "crop | File:Myrtus communis in Schönbrunn - The Maria Theresa Bridal Myrtle.jpg",
+    "full | File:CBG Circle Gdn - Myrtus communis in sunken pots, Sedum ruprestre 'Angelina' 150627 (20326367332).jpg",
+    "full | File:Myrtus communis L. subsp. communis - 52505076248.png",
+    "crop | File:Myrtus communis L. subsp. communis - 52505076248.png"
+   ]
   }
  ],
  "lantana": [
   {
-   "i": 0,
+   "title": "File:Lantana camara tree.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.982,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Lantana camara 18zz.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.981,
+   "cut": 0.991,
+   "q": 0.94,
+   "seg": 0.75,
+   "total": 0.918
+  },
+  {
+   "title": "Openverse/flickr: Viburnum lantana 'Mohican' 5/2022 Viburnum D1-",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.972,
+   "cut": 0.567,
+   "q": 0.75,
+   "seg": 0.3,
+   "total": 0.606
+  },
+  {
    "title": "File:Lantana camara shrub.jpg",
-   "clip": 0.996,
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.968,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Viburnum lantana 'Mohican' 23W19 Viburnum D1-",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.961,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Lantana camara plant DC1.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.945,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Viburnum lantana 'Mohican' 3/2022 Viburnum F4-",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.553,
    "cut": 0.0,
    "q": 0.1,
-   "total": 0.324
+   "seg": 0.0,
+   "total": 0.114
   },
   {
-   "i": 1,
-   "title": "File:Lantana camara floret.jpg",
-   "clip": 0.992,
-   "cut": 0.998,
-   "q": 1.0,
-   "total": 0.997
-  },
-  {
-   "i": 2,
-   "title": "File:Грмушка Lantana (Lantana camara).jpg",
-   "clip": 0.988,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.996
-  },
-  {
-   "i": 3,
-   "title": "File:LantanaFlowerLeaves.jpg",
-   "clip": 0.984,
-   "cut": 0.999,
-   "q": 0.75,
-   "total": 0.932
-  },
-  {
-   "i": 4,
-   "title": "File:Twin lantana camara edit.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.994
+   "sheet": [
+    "full | File:Lantana camara 18zz.jpg",
+    "raw | File:Lantana camara 18zz.jpg",
+    "crop | File:Lantana camara 18zz.jpg",
+    "full | Openverse/flickr: Viburnum lantana 'Mohican' 5/2022 Viburnum D1-",
+    "raw | Openverse/flickr: Viburnum lantana 'Mohican' 3/2022 Viburnum F4-"
+   ]
   }
  ],
  "jasmine": [
   {
-   "i": 0,
-   "title": "File:Jasminum officinale (2464481307).jpg",
-   "clip": 0.996,
-   "cut": 0.131,
-   "q": 0.4,
-   "total": 0.458
-  },
-  {
-   "i": 1,
-   "title": "File:Jasminum officinale-IMG 3470.jpg",
-   "clip": 0.988,
-   "cut": 0.989,
-   "q": 0.68,
-   "total": 0.912
-  },
-  {
-   "i": 2,
-   "title": "File:Jasminum officinale (517634955).jpg",
-   "clip": 0.986,
-   "cut": 0.814,
+   "title": "Openverse/flickr: Abelia mosanensis 'SWEET EMOTIONS' 3/2022 Abelia U2-",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.99,
+   "cut": 0.0,
    "q": 0.1,
-   "total": 0.687
+   "seg": 0.07,
+   "total": 0.205
   },
   {
-   "i": 3,
-   "title": "File:JasminumSambac.jpg",
+   "title": "Openverse/flickr: Abelia mosanensis 3/2022 Korean Abelia j2-",
+   "tier": "ov",
+   "meth": "raw",
    "clip": 0.984,
-   "cut": 1.0,
-   "q": 0.75,
-   "total": 0.933
+   "cut": 0.447,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.357
   },
   {
-   "i": 4,
-   "title": "File:Jasminum sambac kz01.jpg",
-   "clip": 0.979,
-   "cut": 0.562,
+   "title": "Openverse/flickr: Dadmari (Konkani: दादमारी)",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.984,
+   "cut": 0.001,
+   "q": 0.4,
+   "seg": 0.03,
+   "total": 0.254
+  },
+  {
+   "title": "File:Jasminum officinale Fiona Sunrise Golden Poet's Jasmine in Nuthurst West Sussex England lighter.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.975,
+   "cut": 0.002,
+   "q": 0.45,
+   "seg": 0.1,
+   "total": 0.282
+  },
+  {
+   "title": "File:Jasminum officinale Fiona Sunrise Golden Poet's Jasmine in Nuthurst West Sussex England darker.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.965,
+   "cut": 0.001,
    "q": 0.75,
-   "total": 0.734
+   "seg": 0.16,
+   "total": 0.355
+  },
+  {
+   "title": "File:Jasminum sambac in China.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.942,
+   "cut": 0.018,
+   "q": 0.1,
+   "seg": 0.12,
+   "total": 0.216
+  },
+  {
+   "title": "File:Sambak lesmin Alpin 1735.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.568,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Jasmine",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.782,
+   "cut": 0.062,
+   "q": 0.1,
+   "seg": 0.02,
+   "total": 0.181
+  },
+  {
+   "title": "Openverse/rawpixel: untitled",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.734,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/inaturalist: barbados gooseberry, bugambilia blanca, camelia blanca, gooseberry shrub, grosellero, hortensia de bejuco, jasmin de uva",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.674,
+   "cut": 0.72,
+   "q": 1.0,
+   "seg": 0.0,
+   "total": 0.588
+  },
+  {
+   "sheet": [
+    "full | Openverse/flickr: Abelia mosanensis 'SWEET EMOTIONS' 3/2022 Abelia U2-",
+    "raw | Openverse/flickr: Abelia mosanensis 3/2022 Korean Abelia j2-",
+    "crop | Openverse/flickr: Dadmari (Konkani: दादमारी)",
+    "crop | File:Jasminum officinale Fiona Sunrise Golden Poet's Jasmine in Nuthurst West Sussex England lighter.jpg",
+    "crop | File:Jasminum officinale Fiona Sunrise Golden Poet's Jasmine in Nuthurst West Sussex England darker.jpg",
+    "full | File:Jasminum sambac in China.jpg",
+    "full | Openverse/flickr: Jasmine",
+    "full | Openverse/inaturalist: barbados gooseberry, bugambilia blanca, camelia blanca, gooseberry shrub, grosellero, hortensia de bejuco, jasmin de uva"
+   ]
   }
  ],
  "wisteria": [
   {
-   "i": 0,
-   "title": "File:Wisteria sinensis, Gibraltar.JPG",
-   "clip": 0.996,
-   "cut": 0.001,
+   "title": "File:Wisteria at Ferikoy Cemetery Istanbul 2024.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.984,
+   "cut": 0.014,
    "q": 0.1,
-   "total": 0.324
+   "seg": 0.04,
+   "total": 0.202
   },
   {
-   "i": 1,
-   "title": "File:Wisteria sinensis 01.jpg",
-   "clip": 0.988,
-   "cut": 0.993,
-   "q": 1.0,
-   "total": 0.993
+   "title": "File:Bolusanthus speciosus 20D 3881.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.969,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 2,
-   "title": "File:Wisteria sinensis in Estaing 01.jpg",
-   "clip": 0.983,
-   "cut": 1.0,
-   "q": 0.83,
-   "total": 0.953
+   "title": "File:Wisteria US.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.966,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 3,
-   "title": "File:Bolusanthus speciosus 1DS-II 1-0164.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
-   "q": 0.81,
-   "total": 0.946
+   "title": "File:Bolusanthus speciosus 20D 3873.jpg",
+   "tier": "habit",
+   "meth": "raw",
+   "clip": 0.964,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.244
   },
   {
-   "i": 4,
-   "title": "File:Wisteria sinensis ‘Alba’ (white Chinese wisteria), hanging white flower racemes (SaatPilot).jpg",
-   "clip": 0.979,
-   "cut": 0.35,
-   "q": 0.94,
-   "total": 0.686
+   "title": "File:Bolusanthus speciosus 20D 3879.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.963,
+   "cut": 0.968,
+   "q": 0.98,
+   "seg": 0.4,
+   "total": 0.827
+  },
+  {
+   "title": "File:Wisteria Massachusetts.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.928,
+   "cut": 0.031,
+   "q": 0.1,
+   "seg": 0.02,
+   "total": 0.195
+  },
+  {
+   "title": "File:Wisteria sinensis (Sims 1819) (Fabales Fabaceæ Faboideæ Millettieæ) (22093728583).png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.528,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "sheet": [
+    "raw | File:Wisteria at Ferikoy Cemetery Istanbul 2024.jpg",
+    "crop | File:Wisteria at Ferikoy Cemetery Istanbul 2024.jpg",
+    "raw | File:Bolusanthus speciosus 20D 3873.jpg",
+    "full | File:Bolusanthus speciosus 20D 3879.jpg",
+    "full | File:Wisteria Massachusetts.jpg"
+   ]
   }
  ],
  "ivy": [
   {
-   "i": 0,
-   "title": "File:Hedera helix Dover.jpg",
-   "clip": 0.988,
-   "cut": 0.999,
-   "q": 0.71,
-   "total": 0.923
+   "title": "File:Pousse de lierre (Hedera helix).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.882,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.564
   },
   {
-   "i": 1,
+   "title": "File:Hedera helix БИН РАН (участок 120) 2026-11-09.png",
+   "tier": "png",
+   "meth": "crop",
+   "clip": 0.991,
+   "cut": 0.992,
+   "q": 1.0,
+   "seg": 0.57,
+   "total": 0.949
+  },
+  {
    "title": "File:Plectranthus verticillatus in a ceramic pot.jpg",
-   "clip": 0.984,
-   "cut": 1.0,
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.98,
+   "cut": 0.985,
    "q": 1.0,
-   "total": 0.995
+   "seg": 0.85,
+   "total": 0.994
   },
   {
-   "i": 2,
-   "title": "File:Hedera helix Siemianowice.jpg",
-   "clip": 0.984,
-   "cut": 0.631,
+   "title": "File:English Ivy plant care infographic - 55199106559.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.976,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:English Ivies.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.959,
+   "cut": 0.989,
+   "q": 0.84,
+   "seg": 0.81,
+   "total": 0.949
+  },
+  {
+   "title": "Openverse/rawpixel: large potted plant colorful interior",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.957,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Hedera helix (10.3897-BDJ.9.e72521) Figure 7.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.869,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Ivy varigated (Ceropegia) 2.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.749,
+   "cut": 0.074,
    "q": 0.4,
-   "total": 0.679
+   "seg": 0.03,
+   "total": 0.282
   },
   {
-   "i": 3,
-   "title": "File:Common ivy in Tuntorp 3.jpg",
-   "clip": 0.975,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.992
+   "title": "Openverse/flickr: Twinbrook Ivy",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.923,
+   "cut": 0.07,
+   "q": 0.08,
+   "seg": 0.02,
+   "total": 0.204
   },
   {
-   "i": 4,
-   "title": "File:Bredevoort (NL), Parkbank -- 2016 -- 1398.jpg",
-   "clip": 0.972,
-   "cut": 0.998,
+   "title": "Openverse/rawpixel: untitled",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.802,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/rawpixel: Potted Plants Planter",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.68,
+   "cut": 0.857,
    "q": 1.0,
-   "total": 0.99
+   "seg": 0.83,
+   "total": 0.848
+  },
+  {
+   "sheet": [
+    "full | File:Pousse de lierre (Hedera helix).jpg",
+    "crop | File:Hedera helix БИН РАН (участок 120) 2026-11-09.png",
+    "full | File:Plectranthus verticillatus in a ceramic pot.jpg",
+    "full | File:English Ivies.jpg",
+    "full | File:Ivy varigated (Ceropegia) 2.jpg",
+    "full | Openverse/flickr: Twinbrook Ivy",
+    "full | Openverse/rawpixel: Potted Plants Planter"
+   ]
   }
  ],
  "strelitzia": [
   {
-   "i": 0,
-   "title": "File:Strelitzia larger.jpg",
-   "clip": 0.991,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.997
-  },
-  {
-   "i": 1,
-   "title": "File:Strelitzia reginae-20091014-RM-115622.jpg",
+   "title": "File:Bird of paradise plant care infographic - 55197965997.png",
+   "tier": "png",
+   "meth": null,
    "clip": 0.988,
-   "cut": 1.0,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Madeira. Bird of paradise plant. (51859569461).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.91,
+   "cut": 0.974,
+   "q": 0.96,
+   "seg": 0.62,
+   "total": 0.874
+  },
+  {
+   "title": "File:Bird of Paradise plant, ca.1920 (CHS-5397).jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.868,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Caesalpinia pulcherrima. Mexican Bird of Paradise",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.807,
+   "cut": 0.887,
    "q": 1.0,
-   "total": 0.996
+   "seg": 0.42,
+   "total": 0.778
   },
   {
-   "i": 2,
-   "title": "File:Bird of Paradise flower.JPG",
-   "clip": 0.984,
-   "cut": 1.0,
-   "q": 0.7,
-   "total": 0.92
+   "title": "File:Bird of Paradise Plant.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.769,
+   "cut": 0.87,
+   "q": 0.4,
+   "seg": 0.73,
+   "total": 0.725
   },
   {
-   "i": 3,
-   "title": "File:Strelitzia reginae-184210.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
-   "q": 0.63,
-   "total": 0.902
+   "title": "File:Caesalpinia gilliesii Mexican bird of paradise plant (48593892112).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.642,
+   "cut": 0.626,
+   "q": 0.44,
+   "seg": 0.18,
+   "total": 0.479
   },
   {
-   "i": 4,
-   "title": "File:Strelitzia reginae-111412.jpg",
-   "clip": 0.976,
-   "cut": 1.0,
-   "q": 0.93,
-   "total": 0.975
+   "sheet": [
+    "full | File:Madeira. Bird of paradise plant. (51859569461).jpg",
+    "full | Openverse/flickr: Caesalpinia pulcherrima. Mexican Bird of Paradise",
+    "crop | Openverse/flickr: Caesalpinia pulcherrima. Mexican Bird of Paradise",
+    "full | File:Bird of Paradise Plant.jpg",
+    "full | File:Caesalpinia gilliesii Mexican bird of paradise plant (48593892112).jpg"
+   ]
   }
  ],
  "agapanthus": [
   {
-   "i": 0,
-   "title": "File:Agapanthus -- 2021 -- 3928.jpg",
-   "clip": 0.988,
-   "cut": 0.0,
-   "q": 0.4,
-   "total": 0.397
+   "title": "File:Agapanthus africanus (4).JPG",
+   "tier": "habit",
+   "meth": "raw",
+   "clip": 0.935,
+   "cut": 0.918,
+   "q": 0.8,
+   "seg": 0.22,
+   "total": 0.723
   },
   {
-   "i": 1,
-   "title": "File:Agapanthus africanus 01.JPG",
-   "clip": 0.98,
-   "cut": 1.0,
+   "title": "File:Agapanthus africanus (3).JPG",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.831,
+   "cut": 0.69,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.6,
+   "total": 0.753
   },
   {
-   "i": 2,
-   "title": "File:2025 Agapanthus africanus Alameda de Santiago de Compostela.jpg",
-   "clip": 0.976,
-   "cut": 1.0,
+   "title": "File:Starr-160906-5177-Agapanthus praecox subsp orientalis-flower dark blue purple variety-Hawea Pl Olinda-Maui (29587184491).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.812,
+   "cut": 0.769,
    "q": 1.0,
-   "total": 0.993
+   "seg": 0.71,
+   "total": 0.808
   },
   {
-   "i": 3,
-   "title": "File:2026 Agapanthus africanus. Santiago de Compostela. Galiza.jpg",
-   "clip": 0.96,
-   "cut": 1.0,
+   "title": "File:Agapanthus in the Walled Garden of Goodnestone Park Kent England.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.801,
+   "cut": 0.786,
    "q": 1.0,
-   "total": 0.988
+   "seg": 0.1,
+   "total": 0.661
   },
   {
-   "i": 4,
-   "title": "File:Agapanthus africanus in Jardin botanique de la Charme 01.jpg",
-   "clip": 0.96,
-   "cut": 0.459,
-   "q": 0.75,
-   "total": 0.682
+   "title": "File:Blue agapanthus.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.773,
+   "cut": 0.65,
+   "q": 1.0,
+   "seg": 0.84,
+   "total": 0.787
+  },
+  {
+   "title": "File:Agapanthus africanus kz01.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.72,
+   "cut": 0.857,
+   "q": 1.0,
+   "seg": 0.72,
+   "total": 0.827
+  },
+  {
+   "title": "File:Dreer's wholesale price list autumn edition September to December 1900 (16418950016).jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.576,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/rawpixel: untitled",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.364,
+   "cut": 0.631,
+   "q": 1.0,
+   "seg": 0.88,
+   "total": 0.722
+  },
+  {
+   "sheet": [
+    "full | File:Agapanthus africanus (4).JPG",
+    "raw | File:Agapanthus africanus (4).JPG",
+    "crop | File:Agapanthus africanus (4).JPG",
+    "full | File:Agapanthus africanus (3).JPG",
+    "crop | File:Agapanthus africanus (3).JPG",
+    "full | File:Starr-160906-5177-Agapanthus praecox subsp orientalis-flower dark blue purple variety-Hawea Pl Olinda-Maui (29587184491).jpg",
+    "full | File:Agapanthus in the Walled Garden of Goodnestone Park Kent England.jpg",
+    "full | File:Blue agapanthus.jpg",
+    "full | File:Agapanthus africanus kz01.jpg",
+    "full | Openverse/rawpixel: untitled"
+   ]
   }
  ],
  "geranium": [
   {
-   "i": 0,
-   "title": "File:Rose Geranium.jpg",
-   "clip": 0.991,
-   "cut": 0.741,
-   "q": 0.75,
-   "total": 0.818
-  },
-  {
-   "i": 1,
-   "title": "File:Pelargonium 'Angel Eyes Randy', Jardín Botánico de Múnich, Alemania, 2013-05-04, DD 01.jpg",
-   "clip": 0.988,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.996
-  },
-  {
-   "i": 2,
-   "title": "File:(MHNT) Pelargonium graveolens flower and leaves.jpg",
-   "clip": 0.984,
+   "title": "File:Geranium Flower pot 154925.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.997,
    "cut": 0.998,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.53,
+   "total": 0.882
   },
   {
-   "i": 3,
-   "title": "File:Geranium Flower pot 154925.jpg",
-   "clip": 0.983,
-   "cut": 0.999,
+   "title": "File:Maceta.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.991,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.79,
+   "total": 0.983
   },
   {
-   "i": 4,
+   "title": "File:Pot with geranium.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.993,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Gardening enthusiast planting flowers in pots at a local garden center during springtime",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.99,
+   "cut": 0.712,
+   "q": 0.4,
+   "seg": 0.1,
+   "total": 0.544
+  },
+  {
    "title": "File:Geranium in Santa Fe.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
-   "q": 0.66,
-   "total": 0.908
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.99,
+   "cut": 0.946,
+   "q": 0.72,
+   "seg": 0.57,
+   "total": 0.815
+  },
+  {
+   "title": "Openverse/rawpixel: Orange geranium",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.988,
+   "cut": 0.941,
+   "q": 0.98,
+   "seg": 0.86,
+   "total": 0.935
+  },
+  {
+   "title": "File:Red and white horseshoe geranium in Tuntorp 2.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.974,
+   "cut": 0.0,
+   "q": 1.0,
+   "seg": 0.65,
+   "total": 0.569
+  },
+  {
+   "title": "File:Flower in a cauldron.JPG",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.961,
+   "cut": 0.448,
+   "q": 1.0,
+   "seg": 0.69,
+   "total": 0.746
+  },
+  {
+   "title": "Openverse/flickr: Geranium x magnificum 'Blue Blood' 6/2022 Geranium R2-",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.968,
+   "cut": 0.036,
+   "q": 0.05,
+   "seg": 0.0,
+   "total": 0.188
+  },
+  {
+   "title": "Openverse/rawpixel: Hanging Baskets in the Park",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.913,
+   "cut": 0.932,
+   "q": 0.7,
+   "seg": 0.66,
+   "total": 0.815
+  },
+  {
+   "title": "Openverse/rawpixel: Greek Vase of Geraniums",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.743,
+   "cut": 0.282,
+   "q": 1.0,
+   "seg": 0.0,
+   "total": 0.434
+  },
+  {
+   "sheet": [
+    "full | File:Geranium Flower pot 154925.jpg",
+    "full | File:Maceta.jpg",
+    "full | Openverse/flickr: Gardening enthusiast planting flowers in pots at a local garden center during springtime",
+    "crop | Openverse/flickr: Gardening enthusiast planting flowers in pots at a local garden center during springtime",
+    "full | File:Geranium in Santa Fe.jpg",
+    "crop | File:Geranium in Santa Fe.jpg",
+    "full | Openverse/rawpixel: Orange geranium",
+    "raw | Openverse/rawpixel: Orange geranium",
+    "raw | File:Red and white horseshoe geranium in Tuntorp 2.jpg",
+    "crop | File:Red and white horseshoe geranium in Tuntorp 2.jpg",
+    "full | File:Flower in a cauldron.JPG",
+    "raw | Openverse/flickr: Geranium x magnificum 'Blue Blood' 6/2022 Geranium R2-",
+    "full | Openverse/rawpixel: Hanging Baskets in the Park",
+    "full | Openverse/rawpixel: Greek Vase of Geraniums"
+   ]
   }
  ],
  "petunia": [
@@ -2119,86 +3787,548 @@
    "tier": "white",
    "meth": "full",
    "clip": 0.997,
-   "cut": 0.999,
+   "cut": 0.995,
    "q": 1.0,
-   "seg": 0.5,
-   "total": 0.913
+   "seg": 0.62,
+   "total": 0.943
   },
   {
    "title": "File:Petunia × hybrida - Karlsruhe.jpg",
    "tier": "habit",
    "meth": "crop",
-   "clip": 0.992,
-   "cut": 0.346,
+   "clip": 0.991,
+   "cut": 0.087,
    "q": 1.0,
-   "seg": 0.39,
-   "total": 0.598
+   "seg": 0.4,
+   "total": 0.501
+  },
+  {
+   "title": "Openverse/flickr: Mexican Petunia",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.985,
+   "cut": 0.915,
+   "q": 0.75,
+   "seg": 0.04,
+   "total": 0.676
   },
   {
    "title": "File:Hanging Smart Pot Wiki.jpg",
    "tier": "habit",
-   "meth": "crop",
-   "clip": 0.985,
-   "cut": 0.24,
-   "q": 1.0,
-   "seg": 0.44,
-   "total": 0.569
-  },
-  {
-   "title": "File:Flower pot (7965479110).jpg",
-   "tier": "white",
-   "meth": "full",
-   "clip": 0.976,
-   "cut": 0.652,
-   "q": 0.1,
-   "seg": 0.26,
-   "total": 0.539
-  },
-  {
-   "title": "File:Petunia and Portulaca - June (4757206652).jpg",
-   "tier": "white",
-   "meth": "full",
-   "clip": 0.971,
-   "cut": 0.652,
-   "q": 0.75,
-   "seg": 0.86,
-   "total": 0.817
-  },
-  {
-   "title": "File:Starr 071227-0971 Petunia x hybrida.jpg",
-   "tier": "habit",
-   "meth": "crop",
-   "clip": 0.97,
-   "cut": 0.0,
-   "q": 0.4,
-   "seg": 0.03,
-   "total": 0.252
-  },
-  {
-   "title": "File:Flower pots at Rose Garden, Ooty.jpg",
-   "tier": "white",
-   "meth": "full",
-   "clip": 0.97,
-   "cut": 0.991,
-   "q": 0.99,
-   "seg": 0.65,
-   "total": 0.941
-  },
-  {
-   "title": "File:Petunia and Verbena (4757207498).jpg",
-   "tier": "white",
-   "meth": "crop",
-   "clip": 0.966,
-   "cut": 0.355,
-   "q": 0.45,
-   "seg": 0.18,
-   "total": 0.475
+   "meth": "raw",
+   "clip": 0.982,
+   "cut": 0.989,
+   "q": 0.89,
+   "seg": 0.2,
+   "total": 0.771
   },
   {
    "title": "File:Ukwiecony kwietnik.png",
    "tier": "png",
    "meth": null,
-   "clip": 0.963,
+   "clip": 0.977,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:00 1737 Petunia × atkinsiana.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.972,
+   "cut": 0.977,
+   "q": 1.0,
+   "seg": 0.9,
+   "total": 0.962
+  },
+  {
+   "title": "File:Petunia and Portulaca - June (4757206652).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.97,
+   "cut": 0.952,
+   "q": 0.75,
+   "seg": 0.84,
+   "total": 0.927
+  },
+  {
+   "title": "File:Flower pots at Rose Garden, Ooty.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.968,
+   "cut": 0.876,
+   "q": 0.99,
+   "seg": 0.63,
+   "total": 0.892
+  },
+  {
+   "title": "Openverse/flickr: 20220511_Terrasse_015",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.868,
+   "cut": 0.441,
+   "q": 1.0,
+   "seg": 0.78,
+   "total": 0.71
+  },
+  {
+   "title": "Openverse/rawpixel: Blooming petunia flower",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.865,
+   "cut": 0.069,
+   "q": 0.57,
+   "seg": 0.1,
+   "total": 0.311
+  },
+  {
+   "title": "Openverse/flickr: 20220515_Terrasse_008",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.67,
+   "cut": 0.152,
+   "q": 1.0,
+   "seg": 0.45,
+   "total": 0.484
+  },
+  {
+   "sheet": [
+    "full | File:Petunia Pot (2582450057).jpg",
+    "full | File:Petunia × hybrida - Karlsruhe.jpg",
+    "crop | File:Petunia × hybrida - Karlsruhe.jpg",
+    "full | Openverse/flickr: Mexican Petunia",
+    "raw | Openverse/flickr: Mexican Petunia",
+    "crop | Openverse/flickr: Mexican Petunia",
+    "full | File:Hanging Smart Pot Wiki.jpg",
+    "raw | File:Hanging Smart Pot Wiki.jpg",
+    "crop | File:Hanging Smart Pot Wiki.jpg",
+    "full | File:00 1737 Petunia × atkinsiana.jpg",
+    "full | File:Petunia and Portulaca - June (4757206652).jpg",
+    "raw | File:Petunia and Portulaca - June (4757206652).jpg",
+    "full | File:Flower pots at Rose Garden, Ooty.jpg",
+    "full | Openverse/flickr: 20220511_Terrasse_015",
+    "full | Openverse/rawpixel: Blooming petunia flower",
+    "raw | Openverse/rawpixel: Blooming petunia flower",
+    "crop | Openverse/rawpixel: Blooming petunia flower",
+    "full | Openverse/flickr: 20220515_Terrasse_008"
+   ]
+  }
+ ],
+ "marigold": [
+  {
+   "title": "File:Association potager.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.988,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:'Vanilla Hybrid' marigold - Tagetes erecta.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.952,
+   "cut": 0.1,
+   "q": 0.45,
+   "seg": 0.23,
+   "total": 0.406
+  },
+  {
+   "title": "Openverse/flickr: The Sun in a Flower",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.935,
+   "cut": 0.321,
+   "q": 0.4,
+   "seg": 0.84,
+   "total": 0.572
+  },
+  {
+   "title": "File:Calendula maritima 0030.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.866,
+   "cut": 0.817,
+   "q": 1.0,
+   "seg": 0.83,
+   "total": 0.865
+  },
+  {
+   "title": "File:Intercropping coconut n Tagetes erecta.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.844,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Calendula officinalis Orange King (pot marigold) (SaatPilot).jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.84,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Calendula officinalis Orange King (pot marigold), view 2 (SaatPilot).jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.837,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Calendula officinalis 27122014 (5).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.692,
+   "cut": 0.9,
+   "q": 0.75,
+   "seg": 0.81,
+   "total": 0.852
+  },
+  {
+   "title": "Openverse/flickr: IMG_0997",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.829,
+   "cut": 0.101,
+   "q": 1.0,
+   "seg": 0.81,
+   "total": 0.583
+  },
+  {
+   "title": "Openverse/flickr: Field of Flowers",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.828,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Zinnias and Calendula",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.769,
+   "cut": 0.725,
+   "q": 0.1,
+   "seg": 0.16,
+   "total": 0.465
+  },
+  {
+   "sheet": [
+    "full | File:'Vanilla Hybrid' marigold - Tagetes erecta.png",
+    "full | Openverse/flickr: The Sun in a Flower",
+    "full | File:Calendula maritima 0030.jpg",
+    "crop | File:Calendula maritima 0030.jpg",
+    "full | File:Calendula officinalis 27122014 (5).jpg",
+    "full | Openverse/flickr: IMG_0997",
+    "full | Openverse/flickr: Zinnias and Calendula",
+    "crop | Openverse/flickr: Zinnias and Calendula"
+   ]
+  }
+ ],
+ "tulip": [
+  {
+   "title": "Openverse/flickr: planted barrel",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.915,
+   "q": 1.0,
+   "seg": 0.33,
+   "total": 0.799
+  },
+  {
+   "title": "File:Tulipa05RA.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.979,
+   "cut": 0.691,
+   "q": 0.69,
+   "seg": 0.57,
+   "total": 0.75
+  },
+  {
+   "title": "File:Frühlingsallee Tulpenblüte 2010 (1).jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.973,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Wilted flowers on Friedhof Obermenzing 01.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.968,
+   "cut": 0.922,
+   "q": 1.0,
+   "seg": 0.0,
+   "total": 0.715
+  },
+  {
+   "title": "File:Tulip Field Tulips Red Holland Nature Flowers.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.962,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/rawpixel: untitled",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.946,
+   "cut": 0.007,
+   "q": 0.0,
+   "seg": 0.0,
+   "total": 0.163
+  },
+  {
+   "title": "File:Flowers (16264707987).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.725,
+   "cut": 0.215,
+   "q": 0.75,
+   "seg": 0.75,
+   "total": 0.581
+  },
+  {
+   "title": "File:Bulbs roses plants of all kinds for winter blooming (15773343434).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.662,
+   "cut": 0.094,
+   "q": 1.0,
+   "seg": 0.33,
+   "total": 0.472
+  },
+  {
+   "sheet": [
+    "full | Openverse/flickr: planted barrel",
+    "raw | Openverse/flickr: planted barrel",
+    "crop | Openverse/flickr: planted barrel",
+    "full | File:Tulipa05RA.jpg",
+    "crop | File:Tulipa05RA.jpg",
+    "full | File:Wilted flowers on Friedhof Obermenzing 01.jpg",
+    "crop | Openverse/rawpixel: untitled",
+    "full | File:Flowers (16264707987).jpg",
+    "raw | File:Flowers (16264707987).jpg",
+    "full | File:Bulbs roses plants of all kinds for winter blooming (15773343434).jpg"
+   ]
+  }
+ ],
+ "hyacinth": [
+  {
+   "title": "File:Texel - Prins Hendrikpolder - Pontweg - Hyacinth Flowerfield - April 2010 04.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.979,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Noordwijkerhout, veld met hyacinthen aan de Oosterduinen IMG 9048 2021-04-27 14.02.jpg",
+   "tier": "habit",
+   "meth": "raw",
+   "clip": 0.979,
+   "cut": 0.002,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.247
+  },
+  {
+   "title": "File:Persian New Year in Los Angeles.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.973,
+   "cut": 0.006,
+   "q": 0.4,
+   "seg": 0.17,
+   "total": 0.33
+  },
+  {
+   "title": "File:Floraison jacinthe.jpg",
+   "tier": "white",
+   "meth": "raw",
+   "clip": 0.973,
+   "cut": 0.597,
+   "q": 0.88,
+   "seg": 0.19,
+   "total": 0.656
+  },
+  {
+   "title": "File:Bulbs and plants (16387437412).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.964,
+   "cut": 0.521,
+   "q": 1.0,
+   "seg": 0.63,
+   "total": 0.759
+  },
+  {
+   "title": "File:Prachtvolle Gartenhyazinthen blau.JPG",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.889,
+   "cut": 0.799,
+   "q": 1.0,
+   "seg": 0.9,
+   "total": 0.918
+  },
+  {
+   "title": "File:Growing-and-caring-for-hyacinth-plants.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.884,
+   "cut": 0.907,
+   "q": 1.0,
+   "seg": 0.92,
+   "total": 0.966
+  },
+  {
+   "title": "File:Hyacint - (Hyacinthus orientalis) - 2025.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.847,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Flowers in Keukenhof Gardens, the Netherlands",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.698,
+   "cut": 0.599,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.366
+  },
+  {
+   "title": "Openverse/flickr: Hyacinths Rainham Riverside 21st March 2023",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.655,
+   "cut": 0.119,
+   "q": 0.75,
+   "seg": 0.41,
+   "total": 0.409
+  },
+  {
+   "sheet": [
+    "raw | File:Noordwijkerhout, veld met hyacinthen aan de Oosterduinen IMG 9048 2021-04-27 14.02.jpg",
+    "raw | File:Persian New Year in Los Angeles.jpg",
+    "crop | File:Persian New Year in Los Angeles.jpg",
+    "full | File:Floraison jacinthe.jpg",
+    "raw | File:Floraison jacinthe.jpg",
+    "crop | File:Floraison jacinthe.jpg",
+    "full | File:Bulbs and plants (16387437412).jpg",
+    "full | File:Prachtvolle Gartenhyazinthen blau.JPG",
+    "full | File:Growing-and-caring-for-hyacinth-plants.jpg",
+    "full | Openverse/flickr: Flowers in Keukenhof Gardens, the Netherlands",
+    "full | Openverse/flickr: Hyacinths Rainham Riverside 21st March 2023",
+    "crop | Openverse/flickr: Hyacinths Rainham Riverside 21st March 2023"
+   ]
+  }
+ ],
+ "narcissus": [
+  {
+   "title": "Openverse/flickr: planted barrel",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.995,
+   "cut": 0.871,
+   "q": 1.0,
+   "seg": 0.29,
+   "total": 0.773
+  },
+  {
+   "title": "File:Münster, Park Sentmaring -- 2018 -- 1988.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.99,
+   "cut": 0.769,
+   "q": 0.1,
+   "seg": 0.07,
+   "total": 0.497
+  },
+  {
+   "title": "File:Münster, Park Sentmaring -- 2017 -- 9207.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.98,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Narcissus 'Tête á Tête' and deer skull at Nuthurst, West Sussex, England.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.974,
+   "cut": 1.0,
+   "q": 0.75,
+   "seg": 0.79,
+   "total": 0.933
+  },
+  {
+   "title": "File:Daffodils at Showa Kinen Park.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.96,
+   "cut": 0.953,
+   "q": 0.82,
+   "seg": 0.56,
+   "total": 0.83
+  },
+  {
+   "title": "File:Goodnestone House and Garden, A clump of daffodils completely in flower - geograph.org.uk - 7427117.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.958,
+   "cut": 0.983,
+   "q": 0.45,
+   "seg": 0.34,
+   "total": 0.711
+  },
+  {
+   "title": "File:Pot Bank - geograph.org.uk - 3951652.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.946,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.02,
+   "total": 0.285
+  },
+  {
+   "title": "File:Daffodil at Kisak's Cinnamon Hill.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.895,
    "cut": 0,
    "q": 0,
    "seg": 0,
@@ -2206,987 +4336,2241 @@
   },
   {
    "sheet": [
-    "full | File:Petunia Pot (2582450057).jpg",
-    "crop | File:Petunia Pot (2582450057).jpg",
-    "full | File:Petunia × hybrida - Karlsruhe.jpg",
-    "crop | File:Petunia × hybrida - Karlsruhe.jpg",
-    "full | File:Hanging Smart Pot Wiki.jpg",
-    "crop | File:Hanging Smart Pot Wiki.jpg",
-    "full | File:Flower pot (7965479110).jpg",
-    "crop | File:Flower pot (7965479110).jpg",
-    "full | File:Petunia and Portulaca - June (4757206652).jpg",
-    "full | File:Starr 071227-0971 Petunia x hybrida.jpg",
-    "crop | File:Starr 071227-0971 Petunia x hybrida.jpg",
-    "full | File:Flower pots at Rose Garden, Ooty.jpg",
-    "full | File:Petunia and Verbena (4757207498).jpg",
-    "crop | File:Petunia and Verbena (4757207498).jpg"
+    "full | Openverse/flickr: planted barrel",
+    "raw | Openverse/flickr: planted barrel",
+    "crop | Openverse/flickr: planted barrel",
+    "full | File:Münster, Park Sentmaring -- 2018 -- 1988.jpg",
+    "full | File:Narcissus 'Tête á Tête' and deer skull at Nuthurst, West Sussex, England.jpg",
+    "raw | File:Narcissus 'Tête á Tête' and deer skull at Nuthurst, West Sussex, England.jpg",
+    "full | File:Daffodils at Showa Kinen Park.jpg",
+    "crop | File:Daffodils at Showa Kinen Park.jpg",
+    "full | File:Goodnestone House and Garden, A clump of daffodils completely in flower - geograph.org.uk - 7427117.jpg",
+    "crop | File:Goodnestone House and Garden, A clump of daffodils completely in flower - geograph.org.uk - 7427117.jpg",
+    "crop | File:Pot Bank - geograph.org.uk - 3951652.jpg"
    ]
-  }
- ],
- "marigold": [
-  {
-   "i": 0,
-   "title": "File:Tagetes erecta 26122014 (2).jpg",
-   "clip": 0.984,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.995
-  },
-  {
-   "i": 1,
-   "title": "File:Tagete erecta.jpg",
-   "clip": 0.976,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.993
-  },
-  {
-   "i": 2,
-   "title": "File:Calendula maritima 0030.jpg",
-   "clip": 0.975,
-   "cut": 0.958,
-   "q": 0.1,
-   "total": 0.749
-  },
-  {
-   "i": 3,
-   "title": "File:Marigold Flower plant.jpg",
-   "clip": 0.968,
-   "cut": 1.0,
-   "q": 0.34,
-   "total": 0.824
-  },
-  {
-   "i": 4,
-   "title": "File:French marigold garden 2009 G1.jpg",
-   "clip": 0.968,
-   "cut": 0.987,
-   "q": 1.0,
-   "total": 0.984
-  }
- ],
- "tulip": [
-  {
-   "i": 0,
-   "title": "File:A bouquet of red tulips in a basket.jpg",
-   "clip": 0.984,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.995
-  },
-  {
-   "i": 1,
-   "title": "File:Red tulips on a black table.jpg",
-   "clip": 0.98,
-   "cut": 0.995,
-   "q": 1.0,
-   "total": 0.992
-  },
-  {
-   "i": 2,
-   "title": "File:Tulip cultivar 'Banja Luka' Moscow Oblast, Russia, 21 May 2022 (IMGP1191a2).jpg",
-   "clip": 0.976,
-   "cut": 1.0,
-   "q": 0.93,
-   "total": 0.974
-  },
-  {
-   "i": 3,
-   "title": "File:Lazoor Tulip Garden 2020-04-29 06.jpg",
-   "clip": 0.972,
-   "cut": 0.002,
-   "q": 0.1,
-   "total": 0.317
-  },
-  {
-   "i": 4,
-   "title": "File:Tulipa suaveolens floriade to Canberra.jpg",
-   "clip": 0.972,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.992
-  }
- ],
- "hyacinth": [
-  {
-   "i": 0,
-   "title": "File:Hyacinthus orientalis et apis melifera.jpg",
-   "clip": 0.988,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.996
-  },
-  {
-   "i": 1,
-   "title": "File:Hyacinthus orientalis Blüte 01.JPG",
-   "clip": 0.984,
-   "cut": 0.786,
-   "q": 1.0,
-   "total": 0.899
-  },
-  {
-   "i": 2,
-   "title": "File:Growing-and-caring-for-hyacinth-plants.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.994
-  },
-  {
-   "i": 3,
-   "title": "File:Pink Hyacinthus orientalis in Ontario.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.994
-  },
-  {
-   "i": 4,
-   "title": "File:Hyacinth - Anglesey Abbey.jpg",
-   "clip": 0.972,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.992
-  }
- ],
- "narcissus": [
-  {
-   "i": 0,
-   "title": "File:Goodnestone House and Garden, A clump of daffodils completely in flower - geograph.org.uk - 7427117.jpg",
-   "clip": 0.996,
-   "cut": 1.0,
-   "q": 0.45,
-   "total": 0.861
-  },
-  {
-   "i": 1,
-   "title": "File:Narcissus 'Tête á Tête' at Nuthurst, West Sussex, England 01.jpg",
-   "clip": 0.988,
-   "cut": 1.0,
-   "q": 0.43,
-   "total": 0.854
-  },
-  {
-   "i": 2,
-   "title": "File:Narcissus-tazetta-2014-Zachi-Evenor.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
-   "q": 0.84,
-   "total": 0.955
-  },
-  {
-   "i": 3,
-   "title": "File:Narcissus flowers.jpg",
-   "clip": 0.976,
-   "cut": 1.0,
-   "q": 0.48,
-   "total": 0.862
-  },
-  {
-   "i": 4,
-   "title": "File:Münster, Park Sentmaring -- 2018 -- 1988.jpg",
-   "clip": 0.96,
-   "cut": 0.976,
-   "q": 0.1,
-   "total": 0.752
   }
  ],
  "lilium": [
   {
-   "i": 0,
-   "title": "File:Formosa lily, Nagai Park, Osaka.jpg",
+   "title": "File:Lilium Rosemary North - Flickr - peganum (4).jpg",
+   "tier": "white",
+   "meth": "full",
    "clip": 0.989,
-   "cut": 0.997,
-   "q": 1.0,
-   "total": 0.996
+   "cut": 0.867,
+   "q": 0.1,
+   "seg": 0.01,
+   "total": 0.56
   },
   {
-   "i": 1,
-   "title": "File:Lilium kesselringianum in Sochi.jpg",
+   "title": "File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51272765136).jpg",
+   "tier": "white",
+   "meth": "full",
    "clip": 0.988,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.996
+   "cut": 0.938,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.584
   },
   {
-   "i": 2,
-   "title": "File:Asiatic hybrid lilium stereogram flipped.jpg",
-   "clip": 0.981,
-   "cut": 0.986,
-   "q": 1.0,
-   "total": 0.988
+   "title": "File:The best homes in America plant my flowers, why not you? (16388386592).jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.964,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 3,
-   "title": "File:Лилии у дома на бульваре Новаторов 04.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
-   "q": 0.92,
-   "total": 0.974
+   "title": "Openverse/flickr: Lilium 'Matrix', 2017",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.963,
+   "cut": 0.537,
+   "q": 1.0,
+   "seg": 0.46,
+   "total": 0.684
   },
   {
-   "i": 4,
-   "title": "File:Lilium longiflorum Himeji 01.jpg",
-   "clip": 0.98,
-   "cut": 0.999,
+   "title": "File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51273492409).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.948,
+   "cut": 0.749,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.81,
+   "total": 0.89
+  },
+  {
+   "title": "File:Lilium 'Matrix' 6 2021 Asiatic Hybrid Lily- (51269087210).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.913,
+   "cut": 0.693,
+   "q": 1.0,
+   "seg": 0.82,
+   "total": 0.864
+  },
+  {
+   "title": "File:Lilium 'Matrix' 6 2021 Asiatic Hybrid Lily- (51269087530).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.889,
+   "cut": 0.668,
+   "q": 1.0,
+   "seg": 0.86,
+   "total": 0.859
+  },
+  {
+   "title": "File:2018-06-18 (100) Mixed flowers at Bichlhäusl in Frankenfels, Austria.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.853,
+   "cut": 0.926,
+   "q": 0.1,
+   "seg": 0.2,
+   "total": 0.606
+  },
+  {
+   "title": "Openverse/flickr: Tel Aviv, 2022",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.885,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Flowers in Keukenhof Gardens, the Netherlands",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.685,
+   "cut": 0.087,
+   "q": 0.1,
+   "seg": 0.25,
+   "total": 0.232
+  },
+  {
+   "sheet": [
+    "full | File:Lilium Rosemary North - Flickr - peganum (4).jpg",
+    "raw | File:Lilium Rosemary North - Flickr - peganum (4).jpg",
+    "crop | File:Lilium Rosemary North - Flickr - peganum (4).jpg",
+    "full | File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51272765136).jpg",
+    "raw | File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51272765136).jpg",
+    "full | Openverse/flickr: Lilium 'Matrix', 2017",
+    "full | File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51273492409).jpg",
+    "full | File:Lilium 'Matrix' 6 2021 Asiatic Hybrid Lily- (51269087210).jpg",
+    "full | File:Lilium 'Matrix' 6 2021 Asiatic Hybrid Lily- (51269087530).jpg",
+    "full | File:2018-06-18 (100) Mixed flowers at Bichlhäusl in Frankenfels, Austria.jpg",
+    "crop | File:2018-06-18 (100) Mixed flowers at Bichlhäusl in Frankenfels, Austria.jpg",
+    "full | Openverse/flickr: Flowers in Keukenhof Gardens, the Netherlands",
+    "crop | Openverse/flickr: Flowers in Keukenhof Gardens, the Netherlands"
+   ]
   }
  ],
  "chrysanthemum": [
   {
-   "i": 0,
    "title": "File:Chrysanthemum - September 2022 - Sarah Stierch.jpg",
-   "clip": 0.996,
-   "cut": 0.999,
-   "q": 0.97,
-   "total": 0.991
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.998,
+   "cut": 0.877,
+   "q": 0.75,
+   "seg": 0.64,
+   "total": 0.854
   },
   {
-   "i": 1,
+   "title": "Openverse/rawpixel: Mum Varieties for Sale",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.988,
+   "cut": 0.0,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.188
+  },
+  {
    "title": "File:Pink chrysanthemum 'Mei-Kyo' in Övre Tuntorp.jpg",
-   "clip": 0.992,
-   "cut": 1.0,
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.985,
+   "cut": 0.756,
    "q": 1.0,
-   "total": 0.998
+   "seg": 0.94,
+   "total": 0.929
   },
   {
-   "i": 2,
+   "title": "Openverse/flickr: Chrysanthemum 'Ruby Mound' 10/2021 Mum-",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.983,
+   "cut": 0.439,
+   "q": 0.07,
+   "seg": 0.06,
+   "total": 0.363
+  },
+  {
+   "title": "File:Chrysanthemum frutescense-1-asambur-yercaud-salem-India.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.969,
+   "cut": 0.429,
+   "q": 0.75,
+   "seg": 0.19,
+   "total": 0.525
+  },
+  {
+   "title": "File:Chrysanthemum × morifolium 05.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.959,
+   "cut": 0.675,
+   "q": 0.4,
+   "seg": 0.08,
+   "total": 0.52
+  },
+  {
+   "title": "File:Chrysanthemumxmorifolium27RA.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.952,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
    "title": "File:Chrysanthemum × morifolium Dompierre 1.jpg",
-   "clip": 0.976,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.993
+   "tier": "white",
+   "meth": null,
+   "clip": 0.848,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 3,
-   "title": "File:Chrysanthemum x morifolium Dompierre 2.jpg",
-   "clip": 0.972,
-   "cut": 0.004,
-   "q": 0.1,
-   "total": 0.319
+   "title": "Openverse/flickr: Chrysanthemum koreana 'Mei Kyo' 11/2021 Mum-",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.582,
+   "cut": 0.284,
+   "q": 0.94,
+   "seg": 0.44,
+   "total": 0.504
   },
   {
-   "i": 4,
-   "title": "File:Chrysanthemum x morifolium Dompierre 3.jpg",
-   "clip": 0.968,
-   "cut": 0.005,
-   "q": 0.1,
-   "total": 0.318
+   "title": "Openverse/flickr: 20221103_Terrasse_001",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.575,
+   "cut": 0.011,
+   "q": 0.45,
+   "seg": 0.16,
+   "total": 0.231
+  },
+  {
+   "title": "Openverse/flickr: Young Chrysanthemum Poolside",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.54,
+   "cut": 0.598,
+   "q": 0.96,
+   "seg": 0.5,
+   "total": 0.637
+  },
+  {
+   "sheet": [
+    "full | File:Chrysanthemum - September 2022 - Sarah Stierch.jpg",
+    "raw | Openverse/rawpixel: Mum Varieties for Sale",
+    "full | File:Pink chrysanthemum 'Mei-Kyo' in Övre Tuntorp.jpg",
+    "full | Openverse/flickr: Chrysanthemum 'Ruby Mound' 10/2021 Mum-",
+    "crop | Openverse/flickr: Chrysanthemum 'Ruby Mound' 10/2021 Mum-",
+    "full | File:Chrysanthemum frutescense-1-asambur-yercaud-salem-India.jpg",
+    "full | File:Chrysanthemum × morifolium 05.jpg",
+    "full | Openverse/flickr: Chrysanthemum koreana 'Mei Kyo' 11/2021 Mum-",
+    "full | Openverse/flickr: 20221103_Terrasse_001",
+    "full | Openverse/flickr: Young Chrysanthemum Poolside"
+   ]
   }
  ],
  "yucca": [
   {
-   "i": 0,
-   "title": "File:Yucca gigantea - Jardín Botánico Canario Viera y Clavijo - Gran Canaria.jpg",
-   "clip": 0.996,
-   "cut": 0.041,
-   "q": 0.03,
-   "total": 0.324
+   "title": "File:Yucca elephantipes 'Silver Star' Pot 1330px.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.997,
+   "cut": 0.952,
+   "q": 0.84,
+   "seg": 0.51,
+   "total": 0.868
   },
   {
-   "i": 1,
-   "title": "File:Yucca elephantipes HRM2.JPG",
-   "clip": 0.992,
-   "cut": 0.888,
-   "q": 0.7,
-   "total": 0.872
+   "title": "File:Yucca elephantipes-Stammsteckling.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.976,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 2,
-   "title": "File:Yucca gigantea kz01.jpg",
-   "clip": 0.988,
-   "cut": 0.086,
-   "q": 0.4,
-   "total": 0.435
-  },
-  {
-   "i": 3,
-   "title": "File:Yucca gigantea kz05.jpg",
-   "clip": 0.984,
-   "cut": 0.999,
-   "q": 0.4,
-   "total": 0.845
-  },
-  {
-   "i": 4,
-   "title": "File:Yucca gigantea kz04.jpg",
-   "clip": 0.98,
-   "cut": 0.291,
+   "title": "File:Yucca gloriosa in clay pot.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.97,
+   "cut": 0.963,
    "q": 1.0,
-   "total": 0.675
+   "seg": 0.78,
+   "total": 0.965
+  },
+  {
+   "title": "Openverse/flickr: A group of yucca plants",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.903,
+   "cut": 0.567,
+   "q": 1.0,
+   "seg": 0.52,
+   "total": 0.699
+  },
+  {
+   "title": "File:Yucca gigantea kz03.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.869,
+   "cut": 0.517,
+   "q": 0.7,
+   "seg": 0.25,
+   "total": 0.547
+  },
+  {
+   "title": "File:Yucca gigantea kz02.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.869,
+   "cut": 0.449,
+   "q": 0.66,
+   "seg": 0.23,
+   "total": 0.507
+  },
+  {
+   "title": "File:Villa Olmi G.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.858,
+   "cut": 0.93,
+   "q": 1.0,
+   "seg": 0.33,
+   "total": 0.821
+  },
+  {
+   "title": "File:EarthShots – Yucca Flat (Landsat).png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.734,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/rawpixel: Potted plant",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.783,
+   "cut": 0.918,
+   "q": 1.0,
+   "seg": 0.67,
+   "total": 0.85
+  },
+  {
+   "title": "Openverse/flickr: Yucca plant in front of panoramic view of mountains",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.714,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Flower blooming on a Banana yucca plant at Moran Point, Grand Canyon National Park, Arizona",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.371,
+   "cut": 0.055,
+   "q": 0.75,
+   "seg": 0.2,
+   "total": 0.284
+  },
+  {
+   "sheet": [
+    "full | File:Yucca elephantipes 'Silver Star' Pot 1330px.jpg",
+    "crop | File:Yucca elephantipes 'Silver Star' Pot 1330px.jpg",
+    "full | File:Yucca gloriosa in clay pot.jpg",
+    "full | Openverse/flickr: A group of yucca plants",
+    "crop | Openverse/flickr: A group of yucca plants",
+    "full | File:Yucca gigantea kz03.jpg",
+    "full | File:Yucca gigantea kz02.jpg",
+    "full | File:Villa Olmi G.jpg",
+    "crop | File:Villa Olmi G.jpg",
+    "full | Openverse/rawpixel: Potted plant",
+    "full | Openverse/flickr: Flower blooming on a Banana yucca plant at Moran Point, Grand Canyon National Park, Arizona",
+    "crop | Openverse/flickr: Flower blooming on a Banana yucca plant at Moran Point, Grand Canyon National Park, Arizona"
+   ]
   }
  ],
  "agave": [
   {
-   "i": 0,
+   "title": "File:Agave americana 'variegata'.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.987,
+   "cut": 0.929,
+   "q": 0.95,
+   "seg": 0.66,
+   "total": 0.916
+  },
+  {
+   "title": "Openverse/flickr: Echeveria and Ponytail Agave",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.977,
+   "cut": 0.694,
+   "q": 1.0,
+   "seg": 0.86,
+   "total": 0.846
+  },
+  {
+   "title": "File:Plant pot at the County Hall, 2020 Salgótarján.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.975,
+   "cut": 0.945,
+   "q": 0.75,
+   "seg": 0.64,
+   "total": 0.875
+  },
+  {
+   "title": "File:Agave Americana with yellow (NL).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.975,
+   "cut": 0.987,
+   "q": 0.98,
+   "seg": 0.88,
+   "total": 0.996
+  },
+  {
+   "title": "Openverse/flickr: Coit Tower, San Francisco 4/27/22",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.973,
+   "cut": 0.772,
+   "q": 1.0,
+   "seg": 0.85,
+   "total": 0.871
+  },
+  {
    "title": "File:Variegated Century Plant -- Agave americana 'Marginata'.jpg",
-   "clip": 0.996,
-   "cut": 0.999,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.968,
+   "cut": 0.751,
    "q": 1.0,
-   "total": 0.999
+   "seg": 0.83,
+   "total": 0.857
   },
   {
-   "i": 1,
-   "title": "File:Agave July 2011-1.jpg",
-   "clip": 0.991,
-   "cut": 0.036,
-   "q": 0.7,
-   "total": 0.488
+   "title": "File:Agave Americana yellow and green (NL).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.968,
+   "cut": 0.977,
+   "q": 0.9,
+   "seg": 0.79,
+   "total": 0.954
   },
   {
-   "i": 2,
-   "title": "File:Agave americana 009.JPG",
-   "clip": 0.988,
-   "cut": 0.402,
-   "q": 0.99,
-   "total": 0.725
-  },
-  {
-   "i": 3,
-   "title": "File:20250702 Agave americana.jpg",
-   "clip": 0.983,
-   "cut": 0.988,
-   "q": 0.45,
-   "total": 0.852
-  },
-  {
-   "i": 4,
-   "title": "File:Agave americana - JARDIN D'ESSAI OUIDAH - 20.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
+   "title": "File:Agave lophanta.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.967,
+   "cut": 0.911,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.47,
+   "total": 0.868
+  },
+  {
+   "title": "Openverse/flickr: Agave at the Mendocino Coast Botanical Gardens",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.965,
+   "cut": 0.947,
+   "q": 1.0,
+   "seg": 0.76,
+   "total": 0.914
+  },
+  {
+   "title": "Openverse/flickr: 2016/366/173 The Time Has Come",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.945,
+   "cut": 0.257,
+   "q": 1.0,
+   "seg": 0.78,
+   "total": 0.654
+  },
+  {
+   "title": "Openverse/flickr: 2023-07-19 Chris Obst by agave plants near Puerto Vallarto, Mexico",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.938,
+   "cut": 0.0,
+   "q": 1.0,
+   "seg": 0.01,
+   "total": 0.361
+  },
+  {
+   "sheet": [
+    "full | File:Agave americana 'variegata'.jpg",
+    "full | Openverse/flickr: Echeveria and Ponytail Agave",
+    "full | File:Plant pot at the County Hall, 2020 Salgótarján.jpg",
+    "full | File:Agave Americana with yellow (NL).jpg",
+    "full | Openverse/flickr: Coit Tower, San Francisco 4/27/22",
+    "full | File:Variegated Century Plant -- Agave americana 'Marginata'.jpg",
+    "full | File:Agave Americana yellow and green (NL).jpg",
+    "full | File:Agave lophanta.jpg",
+    "crop | File:Agave lophanta.jpg",
+    "full | Openverse/flickr: Agave at the Mendocino Coast Botanical Gardens",
+    "full | Openverse/flickr: 2016/366/173 The Time Has Come",
+    "raw | Openverse/flickr: 2016/366/173 The Time Has Come",
+    "crop | Openverse/flickr: 2016/366/173 The Time Has Come",
+    "full | Openverse/flickr: 2023-07-19 Chris Obst by agave plants near Puerto Vallarto, Mexico",
+    "raw | Openverse/flickr: 2023-07-19 Chris Obst by agave plants near Puerto Vallarto, Mexico",
+    "crop | Openverse/flickr: 2023-07-19 Chris Obst by agave plants near Puerto Vallarto, Mexico"
+   ]
   }
  ],
  "aloe": [
   {
-   "i": 0,
-   "title": "File:Aloe vera Lanzarote.jpg",
-   "clip": 0.995,
-   "cut": 0.985,
+   "title": "File:Aloe Vera Plant.JPG",
+   "tier": "white",
+   "meth": "raw",
+   "clip": 0.982,
+   "cut": 0.987,
    "q": 1.0,
-   "total": 0.992
+   "seg": 0.28,
+   "total": 0.852
   },
   {
-   "i": 1,
-   "title": "File:Split Aloe.jpg",
-   "clip": 0.984,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.995
+   "title": "File:Aloe vera in pot.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.981,
+   "cut": 0.654,
+   "q": 0.98,
+   "seg": 0.81,
+   "total": 0.852
   },
   {
-   "i": 2,
-   "title": "File:A potted aloe vera plant.jpg",
+   "title": "File:Aloe vera pot.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.977,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Plant pot at the County Hall, 2020 Salgótarján.jpg",
+   "tier": "white",
+   "meth": "full",
    "clip": 0.976,
-   "cut": 1.0,
-   "q": 0.77,
-   "total": 0.936
+   "cut": 0.903,
+   "q": 0.75,
+   "seg": 0.64,
+   "total": 0.858
   },
   {
-   "i": 3,
+   "title": "File:Starr-110215-1020-Aloe vera-flowering habit-KiHana Nursery Kihei-Maui (24779607610).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.975,
+   "cut": 0.83,
+   "q": 0.75,
+   "seg": 0.38,
+   "total": 0.727
+  },
+  {
+   "title": "File:Aloe vera 101.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.97,
+   "cut": 0.965,
+   "q": 0.94,
+   "seg": 0.8,
+   "total": 0.919
+  },
+  {
+   "title": "File:250227-Paignton-Zoo-Gardens-Botanics-Winter-FA-HR-7.png",
+   "tier": "png",
+   "meth": "crop",
+   "clip": 0.964,
+   "cut": 0.825,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.618
+  },
+  {
    "title": "File:Aloe Vera in a metal Pot.jpg",
-   "clip": 0.972,
-   "cut": 1.0,
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.964,
+   "cut": 0.884,
    "q": 0.97,
-   "total": 0.984
+   "seg": 0.63,
+   "total": 0.891
   },
   {
-   "i": 4,
-   "title": "File:Aloe vera plant in a container.jpg",
-   "clip": 0.972,
-   "cut": 0.239,
+   "title": "Openverse/flickr: Large aloe vera plant in Spain",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.947,
+   "cut": 0.881,
+   "q": 0.98,
+   "seg": 0.78,
+   "total": 0.886
+  },
+  {
+   "title": "Openverse/inaturalist: Aloe vera chinensis",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.941,
+   "cut": 0.432,
    "q": 0.1,
-   "total": 0.424
+   "seg": 0.01,
+   "total": 0.347
+  },
+  {
+   "title": "Openverse/rawpixel: Free aloe vera close image",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.866,
+   "cut": 0.015,
+   "q": 0.1,
+   "seg": 0.02,
+   "total": 0.178
+  },
+  {
+   "sheet": [
+    "full | File:Aloe Vera Plant.JPG",
+    "raw | File:Aloe Vera Plant.JPG",
+    "full | File:Aloe vera in pot.jpg",
+    "crop | File:Aloe vera in pot.jpg",
+    "full | File:Plant pot at the County Hall, 2020 Salgótarján.jpg",
+    "full | File:Starr-110215-1020-Aloe vera-flowering habit-KiHana Nursery Kihei-Maui (24779607610).jpg",
+    "crop | File:Starr-110215-1020-Aloe vera-flowering habit-KiHana Nursery Kihei-Maui (24779607610).jpg",
+    "full | File:Aloe vera 101.jpg",
+    "crop | File:250227-Paignton-Zoo-Gardens-Botanics-Winter-FA-HR-7.png",
+    "full | File:Aloe Vera in a metal Pot.jpg",
+    "raw | File:Aloe Vera in a metal Pot.jpg",
+    "full | Openverse/flickr: Large aloe vera plant in Spain",
+    "full | Openverse/inaturalist: Aloe vera chinensis",
+    "crop | Openverse/inaturalist: Aloe vera chinensis",
+    "full | Openverse/rawpixel: Free aloe vera close image",
+    "crop | Openverse/rawpixel: Free aloe vera close image"
+   ]
   }
  ],
  "cycas": [
   {
-   "i": 0,
-   "title": "File:Cycas revoluta1327A.JPG",
-   "clip": 0.992,
-   "cut": 0.008,
-   "q": 0.75,
-   "total": 0.489
-  },
-  {
-   "i": 1,
-   "title": "File:Cycas revoluta Thunb. - šiška.JPG",
-   "clip": 0.988,
-   "cut": 0.892,
-   "q": 0.98,
-   "total": 0.943
-  },
-  {
-   "i": 2,
-   "title": "File:Cycas du Japon - JARDIN D'ESSAI OUIDAH - 15.jpg",
-   "clip": 0.984,
-   "cut": 1.0,
-   "q": 0.75,
-   "total": 0.932
-  },
-  {
-   "i": 3,
-   "title": "File:2016 Cycas revoluta. Funchal. Madeira. Portugal-111.jpg",
-   "clip": 0.98,
-   "cut": 0.095,
-   "q": 0.75,
-   "total": 0.524
-  },
-  {
-   "i": 4,
-   "title": "File:Cycas revoluta sago palm.jpg",
-   "clip": 0.976,
-   "cut": 0.001,
+   "title": "File:Cycas revoluta from Sirsi, Karnataka.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.917,
+   "cut": 0.762,
    "q": 0.1,
-   "total": 0.318
+   "seg": 0.06,
+   "total": 0.481
+  },
+  {
+   "title": "File:Sago palm plant image.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.905,
+   "cut": 0.041,
+   "q": 0.1,
+   "seg": 0.02,
+   "total": 0.195
+  },
+  {
+   "title": "File:Sago palm, St.Augustine, Fla, from Robert N. Dennis collection of stereoscopic views.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.884,
+   "cut": 0.793,
+   "q": 1.0,
+   "seg": 0.77,
+   "total": 0.905
+  },
+  {
+   "title": "File:Cycas revoluta-France 2025-feuillaison-a3.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.87,
+   "cut": 0.166,
+   "q": 0.4,
+   "seg": 0.05,
+   "total": 0.343
+  },
+  {
+   "title": "File:2016 Cycas revoluta. Funchal. Madeira. Portugal-111.jpg",
+   "tier": "habit",
+   "meth": "raw",
+   "clip": 0.86,
+   "cut": 0.333,
+   "q": 0.75,
+   "seg": 0.01,
+   "total": 0.426
+  },
+  {
+   "title": "File:Cycas revoluta sago palm.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.853,
+   "cut": 0.003,
+   "q": 0.1,
+   "seg": 0.04,
+   "total": 0.176
+  },
+  {
+   "title": "File:Cycas revoluta (Tangopaso) D260621 1.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.808,
+   "cut": 0.929,
+   "q": 0.97,
+   "seg": 0.53,
+   "total": 0.857
+  },
+  {
+   "title": "File:Cycas revoluta (Tangopaso) D260625 1.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.778,
+   "cut": 0.889,
+   "q": 1.0,
+   "seg": 0.54,
+   "total": 0.846
+  },
+  {
+   "sheet": [
+    "full | File:Cycas revoluta from Sirsi, Karnataka.jpg",
+    "crop | File:Cycas revoluta from Sirsi, Karnataka.jpg",
+    "full | File:Sago palm plant image.jpg",
+    "full | File:Sago palm, St.Augustine, Fla, from Robert N. Dennis collection of stereoscopic views.png",
+    "raw | File:Sago palm, St.Augustine, Fla, from Robert N. Dennis collection of stereoscopic views.png",
+    "full | File:Cycas revoluta-France 2025-feuillaison-a3.jpg",
+    "full | File:2016 Cycas revoluta. Funchal. Madeira. Portugal-111.jpg",
+    "raw | File:2016 Cycas revoluta. Funchal. Madeira. Portugal-111.jpg",
+    "crop | File:2016 Cycas revoluta. Funchal. Madeira. Portugal-111.jpg",
+    "full | File:Cycas revoluta sago palm.jpg",
+    "full | File:Cycas revoluta (Tangopaso) D260621 1.jpg",
+    "full | File:Cycas revoluta (Tangopaso) D260625 1.jpg",
+    "crop | File:Cycas revoluta (Tangopaso) D260625 1.jpg"
+   ]
   }
  ],
  "opuntia": [
   {
-   "i": 0,
-   "title": "File:Hint inciri - Indian fig - Opuntia ficus-indica 02.JPG",
-   "clip": 0.986,
-   "cut": 0.994,
-   "q": 1.0,
-   "total": 0.993
+   "title": "File:Aloe ferox in pot D250508 1.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.996,
+   "q": 0.94,
+   "seg": 0.0,
+   "total": 0.776
   },
   {
-   "i": 1,
-   "title": "File:Opuntia ficus-indica, Springbokvlakte.jpg",
+   "title": "File:Opuntia ficus indica + Florero.jpg",
+   "tier": "white",
+   "meth": null,
    "clip": 0.982,
-   "cut": 0.995,
-   "q": 1.0,
-   "total": 0.993
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 2,
-   "title": "File:Opuntia ficus indica Spain.jpg",
-   "clip": 0.98,
-   "cut": 0.376,
-   "q": 0.4,
-   "total": 0.563
-  },
-  {
-   "i": 3,
-   "title": "File:Cactus (Opuntia phaeacantha) flower.JPG",
-   "clip": 0.979,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.994
-  },
-  {
-   "i": 4,
    "title": "File:Opuntia microdasys var angelwings.jpg",
-   "clip": 0.976,
-   "cut": 0.999,
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.98,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Opuntia 1.png",
+   "tier": "png",
+   "meth": "alpha",
+   "clip": 0.961,
+   "cut": 0.983,
+   "q": 0.88,
+   "seg": 0.75,
+   "total": 0.981
+  },
+  {
+   "title": "File:Prickly Pear Cactus - Opuntia ficus-indica.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.936,
+   "cut": 0.692,
    "q": 1.0,
-   "total": 0.992
+   "seg": 0.0,
+   "total": 0.622
+  },
+  {
+   "title": "File:Prickly Pear Cactus (43185370162).jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.905,
+   "cut": 0.357,
+   "q": 0.75,
+   "seg": 0.24,
+   "total": 0.5
+  },
+  {
+   "title": "File:Opuntia.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.731,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:TheCactusFamily.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.728,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Opuntia humifusa (eastern prickly pear cactus) 1",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.83,
+   "cut": 0.597,
+   "q": 1.0,
+   "seg": 0.0,
+   "total": 0.568
+  },
+  {
+   "title": "Openverse/flickr: Opuntia stricta (erect prickly pear cactus) 1",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.709,
+   "cut": 0.0,
+   "q": 0.95,
+   "seg": 0.84,
+   "total": 0.52
+  },
+  {
+   "title": "Openverse/flickr: Opuntia stricta (erect prickly pear cactus) 2",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.399,
+   "cut": 0.578,
+   "q": 1.0,
+   "seg": 0.0,
+   "total": 0.488
+  },
+  {
+   "sheet": [
+    "full | File:Aloe ferox in pot D250508 1.jpg",
+    "alpha | File:Opuntia 1.png",
+    "full | File:Prickly Pear Cactus - Opuntia ficus-indica.jpg",
+    "full | File:Prickly Pear Cactus (43185370162).jpg",
+    "raw | File:Prickly Pear Cactus (43185370162).jpg",
+    "crop | File:Prickly Pear Cactus (43185370162).jpg",
+    "full | Openverse/flickr: Opuntia humifusa (eastern prickly pear cactus) 1",
+    "raw | Openverse/flickr: Opuntia stricta (erect prickly pear cactus) 1",
+    "crop | Openverse/flickr: Opuntia stricta (erect prickly pear cactus) 1",
+    "full | Openverse/flickr: Opuntia stricta (erect prickly pear cactus) 2"
+   ]
   }
  ],
  "pampas": [
   {
-   "i": 0,
-   "title": "File:Cortaderia selloana A74194920240831.jpg",
-   "clip": 0.996,
-   "cut": 1.0,
-   "q": 0.1,
-   "total": 0.774
-  },
-  {
-   "i": 1,
    "title": "File:Cortaderia selloana 20260613.jpg",
-   "clip": 0.992,
-   "cut": 0.159,
-   "q": 0.1,
-   "total": 0.394
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.972,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 2,
-   "title": "File:Cortaderia selloana, Parque Quinta Normal.jpg",
-   "clip": 0.988,
-   "cut": 1.0,
+   "title": "File:Cortaderia selloana, white selection (pampas grass), flower plumes (SaatPilot).jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.946,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Cortaderia selloana, pink selection (pampas grass), plumes (SaatPilot).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.936,
+   "cut": 0.767,
    "q": 1.0,
-   "total": 0.996
+   "seg": 0.58,
+   "total": 0.795
   },
   {
-   "i": 3,
-   "title": "File:Cortaderia selloana 44913616.jpg",
-   "clip": 0.98,
-   "cut": 0.995,
-   "q": 0.09,
-   "total": 0.764
+   "title": "File:Starr-031108-0125-Cortaderia selloana-habit-Anna Maria-Florida (24580722221).jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.936,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 4,
-   "title": "File:Cortaderia selloana 166121135.jpg",
-   "clip": 0.976,
-   "cut": 0.995,
-   "q": 0.69,
-   "total": 0.913
+   "title": "File:Cortaderia selloana, white selection (pampas grass) (SaatPilot).jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.929,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Cortaderia selloana, pink selection (pampas grass), plumes, view 2 (SaatPilot).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.929,
+   "cut": 0.651,
+   "q": 1.0,
+   "seg": 0.36,
+   "total": 0.695
+  },
+  {
+   "title": "File:Queensland State Archives 2279 Botanic Gardens Brisbane 1897.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.61,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Pampas grass. Florida, from Robert N. Dennis collection of stereoscopic views.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.516,
+   "cut": 0.226,
+   "q": 1.0,
+   "seg": 0.87,
+   "total": 0.651
+  },
+  {
+   "title": "Openverse/flickr: Pampas grass (Cortaderia selloana)",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.863,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: starr-211026-1236-Cortaderia_jubata-browsed_plant-Kamehamenui-Maui",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.773,
+   "cut": 0.398,
+   "q": 0.98,
+   "seg": 0.67,
+   "total": 0.646
+  },
+  {
+   "sheet": [
+    "full | File:Cortaderia selloana, pink selection (pampas grass), plumes (SaatPilot).jpg",
+    "full | File:Cortaderia selloana, pink selection (pampas grass), plumes, view 2 (SaatPilot).jpg",
+    "full | File:Pampas grass. Florida, from Robert N. Dennis collection of stereoscopic views.png",
+    "full | Openverse/flickr: starr-211026-1236-Cortaderia_jubata-browsed_plant-Kamehamenui-Maui"
+   ]
   }
  ],
  "pennisetum": [
   {
-   "i": 0,
-   "title": "File:Tender Fountain Grass (405627220).jpg",
-   "clip": 0.996,
-   "cut": 1.0,
-   "q": 0.98,
-   "total": 0.993
-  },
-  {
-   "i": 1,
-   "title": "File:Purple fountain grass (405627779).jpg",
-   "clip": 0.992,
-   "cut": 0.774,
+   "title": "Openverse/flickr: Pennisetum alopecuroides 'Hameln' 8/2021 Fountain Grass-",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.962,
+   "cut": 0.07,
    "q": 0.1,
-   "total": 0.671
+   "seg": 0.02,
+   "total": 0.216
   },
   {
-   "i": 2,
-   "title": "File:Fountain grass (405628386).jpg",
-   "clip": 0.988,
-   "cut": 0.995,
-   "q": 0.45,
-   "total": 0.856
+   "title": "Openverse/flickr: Pennisetum alopecuroides 'Hameln' WW45 Fountain Grass S4-",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.946,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 3,
-   "title": "File:Fountain grass (357069265).jpg",
-   "clip": 0.983,
-   "cut": 0.999,
-   "q": 0.98,
-   "total": 0.99
-  },
-  {
-   "i": 4,
-   "title": "File:Rose fountain grass (357071055).jpg",
-   "clip": 0.98,
-   "cut": 0.997,
+   "title": "Openverse/flickr: Cenchrus setaceus plant NC1",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.874,
+   "cut": 0.832,
    "q": 1.0,
-   "total": 0.993
+   "seg": 0.41,
+   "total": 0.767
+  },
+  {
+   "title": "File:Pennisetum setaceum Rubrum-1-Semmozhi Poonga-coimbatore-India.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.57,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Pennisetum setaceum kz1.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.57,
+   "cut": 0.453,
+   "q": 0.1,
+   "seg": 0.03,
+   "total": 0.295
+  },
+  {
+   "title": "File:Pennisetum setaceum Rubrum 0zz.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.537,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Pennisetum alopecuroides 'Jambalaya' WW43 Fountain Grass G2-",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.487,
+   "cut": 0.474,
+   "q": 0.1,
+   "seg": 0.06,
+   "total": 0.297
+  },
+  {
+   "title": "Openverse/flickr: Cenchrus setaceus plant NC3",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.452,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Cenchrus setaceus plant NC4",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.369,
+   "cut": 0.003,
+   "q": 0.1,
+   "seg": 0.02,
+   "total": 0.088
+  },
+  {
+   "sheet": [
+    "crop | Openverse/flickr: Pennisetum alopecuroides 'Hameln' 8/2021 Fountain Grass-",
+    "full | Openverse/flickr: Cenchrus setaceus plant NC1",
+    "full | File:Pennisetum setaceum kz1.jpg",
+    "full | Openverse/flickr: Pennisetum alopecuroides 'Jambalaya' WW43 Fountain Grass G2-",
+    "crop | Openverse/flickr: Pennisetum alopecuroides 'Jambalaya' WW43 Fountain Grass G2-",
+    "crop | Openverse/flickr: Cenchrus setaceus plant NC4"
+   ]
   }
  ],
  "papyrus": [
   {
-   "i": 0,
-   "title": "File:Cyperus papyrus kz10.jpg",
-   "clip": 0.989,
-   "cut": 0.956,
-   "q": 0.33,
-   "total": 0.81
+   "title": "File:Cyperus papyrus (plant)-Quito Botanical gardens-Ecuador.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.996,
+   "cut": 0.88,
+   "q": 0.1,
+   "seg": 0.03,
+   "total": 0.53
   },
   {
-   "i": 1,
    "title": "File:Riserva Fiume Ciane-Saline 2024 h –papyrus.jpg",
-   "clip": 0.984,
-   "cut": 0.953,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.996,
+   "cut": 0.305,
    "q": 0.06,
-   "total": 0.74
+   "seg": 0.02,
+   "total": 0.303
   },
   {
-   "i": 2,
-   "title": "File:Cyperus papyrus kz08.jpg",
-   "clip": 0.984,
-   "cut": 0.795,
+   "title": "File:Big Sun Container 2011 - August (6579451419).jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.996,
+   "cut": 0.905,
    "q": 0.1,
-   "total": 0.678
+   "seg": 0.05,
+   "total": 0.585
   },
   {
-   "i": 3,
-   "title": "File:Cyperus papyrus kz07.jpg",
-   "clip": 0.98,
-   "cut": 0.014,
-   "q": 0.4,
-   "total": 0.4
+   "title": "File:Starr-090623-1585-Cyperus papyrus-flowering habit-Kaeleku-Maui (24873596991).jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.991,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 4,
-   "title": "File:Cyperus papyrus.jpg",
-   "clip": 0.976,
-   "cut": 0.015,
+   "title": "File:Kew.gardens.papyrus.plant.arp.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.989,
+   "cut": 0.992,
+   "q": 0.75,
+   "seg": 0.09,
+   "total": 0.717
+  },
+  {
+   "title": "File:Papiro alla Fonte del Ciane.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.989,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Painted tomb walls from Thutmose III’s tomb.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.705,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:C+B-Papyrus-Plant.PNG",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.579,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: 2020-03-12_16-48-46_Costa_Rica_-_San_Gerardo_K70_JH",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.964,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: 2020-03-12_16-48-55_Costa_Rica_-_San_Gerardo_K70_JH",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.959,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: 2020-03-12_16-48-36_Costa_Rica_-_San_Gerardo_K70_JH",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.944,
+   "cut": 0.474,
    "q": 0.1,
-   "total": 0.325
+   "seg": 0.07,
+   "total": 0.377
+  },
+  {
+   "sheet": [
+    "full | File:Cyperus papyrus (plant)-Quito Botanical gardens-Ecuador.jpg",
+    "full | File:Riserva Fiume Ciane-Saline 2024 h –papyrus.jpg",
+    "crop | File:Big Sun Container 2011 - August (6579451419).jpg",
+    "full | File:Kew.gardens.papyrus.plant.arp.jpg",
+    "crop | File:Kew.gardens.papyrus.plant.arp.jpg",
+    "full | Openverse/flickr: 2020-03-12_16-48-36_Costa_Rica_-_San_Gerardo_K70_JH"
+   ]
   }
  ],
  "tomato": [
   {
-   "i": 0,
    "title": "File:Tomato plant 2026 G2.jpg",
-   "clip": 0.996,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.998,
    "cut": 1.0,
    "q": 1.0,
-   "total": 0.999
+   "seg": 0.86,
+   "total": 0.964
   },
   {
-   "i": 1,
-   "title": "File:Solanum lycopersicum 'Brandywine Red' (tomato), ripe fruits on the plant (SaatPilot).jpg",
-   "clip": 0.984,
-   "cut": 1.0,
-   "q": 0.84,
-   "total": 0.955
-  },
-  {
-   "i": 2,
-   "title": "File:Tomato je.jpg",
-   "clip": 0.984,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.995
-  },
-  {
-   "i": 3,
-   "title": "File:Tomato plant 2026 G3.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.994
-  },
-  {
-   "i": 4,
-   "title": "File:Solanum lycopersicum 'Moneymaker' (tomato), fruit (SaatPilot).jpg",
-   "clip": 0.98,
+   "title": "Openverse/flickr: Large Tomatoes - Plant Alpha",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.998,
    "cut": 0.998,
-   "q": 0.84,
-   "total": 0.954
+   "q": 1.0,
+   "seg": 0.55,
+   "total": 0.887
+  },
+  {
+   "title": "File:2017-12-21 Moneymaker tomato plant (Solanum lycopersicum), Albufeira.JPG",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.995,
+   "cut": 0.996,
+   "q": 0.62,
+   "seg": 0.88,
+   "total": 0.932
+  },
+  {
+   "title": "Openverse/flickr: Potting up tomato plants",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.992,
+   "cut": 0.319,
+   "q": 0.75,
+   "seg": 0.01,
+   "total": 0.443
+  },
+  {
+   "title": "File:Ring culture of tomato plants.JPG",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.989,
+   "cut": 1.0,
+   "q": 1.0,
+   "seg": 0.55,
+   "total": 0.926
+  },
+  {
+   "title": "File:TOMATO PLANTATION IN A NETHOUSE.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.984,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:2009-03-30 Rix Dobbs planting 4th plant in a tube.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.984,
+   "cut": 1.0,
+   "q": 1.0,
+   "seg": 0.39,
+   "total": 0.885
+  },
+  {
+   "title": "File:Paradajz u saksiji 07.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.964,
+   "cut": 0.999,
+   "q": 0.8,
+   "seg": 0.94,
+   "total": 0.978
+  },
+  {
+   "title": "Openverse/flickr: Mature Tomato Plants and Young Cucumber Plants in Dutch Buckets",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.981,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: volunteers",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.98,
+   "cut": 0.883,
+   "q": 0.86,
+   "seg": 0.41,
+   "total": 0.777
+  },
+  {
+   "title": "Openverse/flickr: Seedlings Potted On",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.962,
+   "cut": 0.976,
+   "q": 0.45,
+   "seg": 0.24,
+   "total": 0.685
+  },
+  {
+   "sheet": [
+    "full | File:Tomato plant 2026 G2.jpg",
+    "full | Openverse/flickr: Large Tomatoes - Plant Alpha",
+    "full | File:2017-12-21 Moneymaker tomato plant (Solanum lycopersicum), Albufeira.JPG",
+    "full | Openverse/flickr: Potting up tomato plants",
+    "full | File:Ring culture of tomato plants.JPG",
+    "full | File:2009-03-30 Rix Dobbs planting 4th plant in a tube.jpg",
+    "crop | File:2009-03-30 Rix Dobbs planting 4th plant in a tube.jpg",
+    "full | File:Paradajz u saksiji 07.jpg",
+    "full | Openverse/flickr: volunteers",
+    "full | Openverse/flickr: Seedlings Potted On",
+    "crop | Openverse/flickr: Seedlings Potted On"
+   ]
   }
  ],
  "pepper": [
   {
-   "i": 0,
-   "title": "File:Capsicum annuum var. Fiesta - MHNT.jpg",
-   "clip": 0.988,
-   "cut": 0.972,
-   "q": 0.1,
-   "total": 0.759
+   "title": "Openverse/wordpress: A potted hot chili plant",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.987,
+   "cut": 0.998,
+   "q": 1.0,
+   "seg": 0.0,
+   "total": 0.748
   },
   {
-   "i": 1,
-   "title": "File:Capsicum annuum var 01.JPG",
+   "title": "Openverse/flickr: Red Chilli Pepper Plant",
+   "tier": "ov",
+   "meth": "crop",
    "clip": 0.976,
-   "cut": 1.0,
+   "cut": 0.814,
    "q": 0.4,
-   "total": 0.843
+   "seg": 0.21,
+   "total": 0.608
   },
   {
-   "i": 2,
-   "title": "File:Red bell pepper.jpg",
-   "clip": 0.967,
-   "cut": 0.994,
+   "title": "Openverse/flickr: The vines going up the trees are all pepper plants",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.974,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.246
+  },
+  {
+   "title": "Openverse/flickr: 20210702-NRCS-BJOC-053",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.968,
+   "cut": 0.0,
    "q": 1.0,
-   "total": 0.988
+   "seg": 0.01,
+   "total": 0.367
   },
   {
-   "i": 3,
-   "title": "File:Capsicum annuum fruits IMGP0049.jpg",
-   "clip": 0.963,
-   "cut": 0.995,
+   "title": "File:Chiltepin Cluster.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.959,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/flickr: Pepper Plant",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.898,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.01,
+   "total": 0.234
+  },
+  {
+   "title": "File:Le piment 03.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.733,
+   "cut": 0.953,
+   "q": 0.98,
+   "seg": 0.66,
+   "total": 0.907
+  },
+  {
+   "title": "File:Le piment 01.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.632,
+   "cut": 0.923,
+   "q": 0.62,
+   "seg": 0.76,
+   "total": 0.831
+  },
+  {
+   "title": "Openverse/flickr: potted chilli",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.422,
+   "cut": 0.143,
+   "q": 0.66,
+   "seg": 0.43,
+   "total": 0.366
+  },
+  {
+   "title": "Openverse/flickr: friggitello peppers",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.377,
+   "cut": 0.216,
    "q": 1.0,
-   "total": 0.987
+   "seg": 0.78,
+   "total": 0.541
   },
   {
-   "i": 4,
-   "title": "File:Capsicum annuum 'Black Pearl' 9289.JPG",
-   "clip": 0.96,
-   "cut": 0.155,
-   "q": 0.75,
-   "total": 0.545
+   "sheet": [
+    "full | Openverse/wordpress: A potted hot chili plant",
+    "raw | Openverse/wordpress: A potted hot chili plant",
+    "full | Openverse/flickr: Red Chilli Pepper Plant",
+    "crop | Openverse/flickr: Red Chilli Pepper Plant",
+    "full | Openverse/flickr: The vines going up the trees are all pepper plants",
+    "full | Openverse/flickr: 20210702-NRCS-BJOC-053",
+    "raw | Openverse/flickr: 20210702-NRCS-BJOC-053",
+    "full | Openverse/flickr: Pepper Plant",
+    "full | File:Le piment 03.png",
+    "full | File:Le piment 01.png",
+    "full | Openverse/flickr: potted chilli",
+    "full | Openverse/flickr: friggitello peppers"
+   ]
   }
  ],
  "lettuce": [
   {
-   "i": 0,
-   "title": "File:Lactuca sativa 'Lollo Bionda'.jpg",
-   "clip": 0.996,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.999
+   "title": "File:Lettuce (Lactuca sativa) growing in a pot.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.967,
+   "cut": 0.116,
+   "q": 0.75,
+   "seg": 0.35,
+   "total": 0.445
   },
   {
-   "i": 1,
+   "title": "Openverse/flickr: 20220513-NRCS-BJOC-011",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.963,
+   "cut": 0.663,
+   "q": 0.75,
+   "seg": 0.55,
+   "total": 0.704
+  },
+  {
    "title": "File:Lactuca sativa 'Ashbrook'.jpg",
-   "clip": 0.992,
-   "cut": 1.0,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.963,
+   "cut": 0.956,
    "q": 1.0,
-   "total": 0.998
+   "seg": 0.96,
+   "total": 0.967
   },
   {
-   "i": 2,
-   "title": "File:Romaine lettuce.jpg",
-   "clip": 0.988,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.996
+   "title": "Openverse/flickr: 20211105-FPAC-PJK-2016_TONED",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.961,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 3,
-   "title": "File:2018-06-18 (109) Lactuca sativa (garden lettuce) at Bichlhäusl in Frankenfels, Austria.jpg",
-   "clip": 0.984,
-   "cut": 0.001,
+   "title": "File:Leaf lettuce plant in a pot 09.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.935,
+   "cut": 0.968,
+   "q": 0.92,
+   "seg": 0.89,
+   "total": 0.971
+  },
+  {
+   "title": "File:Collard greens under urban farming.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.912,
+   "cut": 0.803,
+   "q": 1.0,
+   "seg": 0.87,
+   "total": 0.919
+  },
+  {
+   "title": "File:Une salade dans un plant 02.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.894,
+   "cut": 0.517,
    "q": 0.4,
-   "total": 0.396
+   "seg": 0.27,
+   "total": 0.535
   },
   {
-   "i": 4,
-   "title": "File:2018-06-01 (129) Lactuca sativa (garden lettuce) Nature at Bichlhäusl in Frankenfels, Austria.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
+   "title": "File:Leaf lettuce plant in a pot 10.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.892,
+   "cut": 0.963,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.87,
+   "total": 0.974
+  },
+  {
+   "title": "Openverse/flickr: 20220513-NRCS-BJOC-046",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.907,
+   "cut": 0.0,
+   "q": 0.84,
+   "seg": 0.01,
+   "total": 0.326
+  },
+  {
+   "title": "Openverse/rawpixel: Trays lettuce, herbs, rashies, vegetables",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.374,
+   "cut": 0.009,
+   "q": 0.4,
+   "seg": 0.01,
+   "total": 0.15
+  },
+  {
+   "sheet": [
+    "full | File:Lettuce (Lactuca sativa) growing in a pot.jpg",
+    "crop | File:Lettuce (Lactuca sativa) growing in a pot.jpg",
+    "full | Openverse/flickr: 20220513-NRCS-BJOC-011",
+    "crop | Openverse/flickr: 20220513-NRCS-BJOC-011",
+    "full | File:Lactuca sativa 'Ashbrook'.jpg",
+    "full | File:Leaf lettuce plant in a pot 09.jpg",
+    "full | File:Collard greens under urban farming.jpg",
+    "crop | File:Collard greens under urban farming.jpg",
+    "full | File:Une salade dans un plant 02.jpg",
+    "crop | File:Une salade dans un plant 02.jpg",
+    "full | File:Leaf lettuce plant in a pot 10.jpg",
+    "full | Openverse/flickr: 20220513-NRCS-BJOC-046",
+    "raw | Openverse/flickr: 20220513-NRCS-BJOC-046",
+    "crop | Openverse/flickr: 20220513-NRCS-BJOC-046",
+    "full | Openverse/rawpixel: Trays lettuce, herbs, rashies, vegetables",
+    "crop | Openverse/rawpixel: Trays lettuce, herbs, rashies, vegetables"
+   ]
   }
  ],
  "mint": [
   {
-   "i": 0,
-   "title": "File:Mentha spicata var. viridis kz01.jpg",
-   "clip": 0.986,
-   "cut": 0.006,
-   "q": 0.4,
-   "total": 0.398
-  },
-  {
-   "i": 1,
-   "title": "File:Mentha spicata 15-p.bot-mentha.spic-10.jpg",
-   "clip": 0.985,
-   "cut": 0.014,
-   "q": 0.1,
-   "total": 0.327
-  },
-  {
-   "i": 2,
-   "title": "File:Starr-080608-7435-Mentha spicata-leaves-Water plant Sand Island-Midway Atoll (41264499822).jpg",
-   "clip": 0.984,
-   "cut": 0.008,
-   "q": 0.4,
-   "total": 0.399
-  },
-  {
-   "i": 3,
-   "title": "File:Mint plants.jpg",
-   "clip": 0.98,
-   "cut": 0.008,
-   "q": 0.4,
-   "total": 0.397
-  },
-  {
-   "i": 4,
-   "title": "File:Mint leaves (Mentha spicata).jpg",
-   "clip": 0.971,
-   "cut": 0.967,
+   "title": "Openverse/rawpixel: Overhead shot green potted plant",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.999,
+   "cut": 0.997,
    "q": 1.0,
-   "total": 0.977
+   "seg": 0.77,
+   "total": 0.94
+  },
+  {
+   "title": "Openverse/rawpixel: Plants dessert L'Eto Caffe London",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.986,
+   "cut": 0.997,
+   "q": 0.75,
+   "seg": 0.2,
+   "total": 0.745
+  },
+  {
+   "title": "File:Mint plants.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.982,
+   "cut": 0.072,
+   "q": 0.4,
+   "seg": 0.01,
+   "total": 0.317
+  },
+  {
+   "title": "Openverse/rawpixel: Plectranthus verticillatus ceramic pot",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.978,
+   "cut": 0.977,
+   "q": 1.0,
+   "seg": 0.87,
+   "total": 0.954
+  },
+  {
+   "title": "Openverse/flickr: Mint Plant",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.976,
+   "cut": 0.694,
+   "q": 1.0,
+   "seg": 0.69,
+   "total": 0.801
+  },
+  {
+   "title": "Openverse/rawpixel: Mint grows Perkins' Good Earth",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.969,
+   "cut": 0.676,
+   "q": 1.0,
+   "seg": 0.02,
+   "total": 0.627
+  },
+  {
+   "title": "File:Ocimum basilicum, lemon basil, view 2 (SaatPilot).jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.953,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Ocimum basilicum, lemon basil (SaatPilot).jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.952,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "Openverse/rawpixel: Basil Garden Plant",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.96,
+   "cut": 0.927,
+   "q": 1.0,
+   "seg": 0.95,
+   "total": 0.953
+  },
+  {
+   "title": "Openverse/rawpixel: Toy camera",
+   "tier": "ov",
+   "meth": "raw",
+   "clip": 0.867,
+   "cut": 0.0,
+   "q": 1.0,
+   "seg": 0.0,
+   "total": 0.348
+  },
+  {
+   "title": "Openverse/flickr: Virginia mountain mint (Pycnanthemum)",
+   "tier": "ov",
+   "meth": null,
+   "clip": 0.82,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "sheet": [
+    "full | Openverse/rawpixel: Overhead shot green potted plant",
+    "full | Openverse/rawpixel: Plants dessert L'Eto Caffe London",
+    "raw | Openverse/rawpixel: Plants dessert L'Eto Caffe London",
+    "crop | Openverse/rawpixel: Plants dessert L'Eto Caffe London",
+    "crop | File:Mint plants.jpg",
+    "full | Openverse/rawpixel: Plectranthus verticillatus ceramic pot",
+    "full | Openverse/flickr: Mint Plant",
+    "full | Openverse/rawpixel: Mint grows Perkins' Good Earth",
+    "raw | Openverse/rawpixel: Mint grows Perkins' Good Earth",
+    "full | Openverse/rawpixel: Basil Garden Plant",
+    "full | Openverse/rawpixel: Toy camera",
+    "raw | Openverse/rawpixel: Toy camera"
+   ]
   }
  ],
  "vine": [
   {
-   "i": 0,
    "title": "File:Vitis vinifera and Papaver rhoeas, Castelnau-de-Guers, Hérault 02.jpg",
-   "clip": 0.992,
-   "cut": 0.217,
-   "q": 0.1,
-   "total": 0.42
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.995,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 1,
-   "title": "File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 01.jpg",
-   "clip": 0.988,
-   "cut": 0.779,
-   "q": 0.93,
-   "total": 0.878
+   "title": "File:Gülfem Köseoğlu Vineyard.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.976,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 2,
-   "title": "File:Vitis vinifera 'Boskoop Glory' Blauwe druif. 08-08-2025. (actm.) 02.jpg",
-   "clip": 0.97,
-   "cut": 0.872,
-   "q": 0.83,
-   "total": 0.892
+   "title": "File:Young grapevine leaves, tendrils and flowers 1.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.975,
+   "cut": 0.903,
+   "q": 1.0,
+   "seg": 0.53,
+   "total": 0.882
   },
   {
-   "i": 3,
-   "title": "File:Vitis californica with grapes.jpg",
-   "clip": 0.968,
-   "cut": 0.013,
-   "q": 0.1,
-   "total": 0.321
+   "title": "File:Young grapevine leaves, tendrils and flowers 3.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.969,
+   "cut": 0.639,
+   "q": 0.73,
+   "seg": 0.36,
+   "total": 0.682
   },
   {
-   "i": 4,
-   "title": "File:Vitis vinifera Wildbacher Herbstblätter und Trauben 01.jpg",
-   "clip": 0.964,
-   "cut": 0.995,
-   "q": 0.1,
-   "total": 0.762
+   "title": "File:Young grapevine leaves, tendrils and flowers 2.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.952,
+   "cut": 0.753,
+   "q": 0.92,
+   "seg": 0.9,
+   "total": 0.897
+  },
+  {
+   "title": "File:Young grapevine leaves, tendrils and flowers 4.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.939,
+   "cut": 0.593,
+   "q": 0.45,
+   "seg": 0.74,
+   "total": 0.699
+  },
+  {
+   "title": "File:Grapevine leaves in Lysekil.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.892,
+   "cut": 0.85,
+   "q": 0.95,
+   "seg": 0.42,
+   "total": 0.81
+  },
+  {
+   "title": "File:CSIRO ScienceImage 4474 Tile drainage installation machine on farm in Griffith NSW Machine is installing clay tile drainage pipes in area planted with young grapevines Mature vines in background.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.855,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.01,
+   "total": 0.267
+  },
+  {
+   "title": "Openverse/flickr: nature_plant_grapevines",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.916,
+   "cut": 0.335,
+   "q": 0.4,
+   "seg": 0.1,
+   "total": 0.389
+  },
+  {
+   "title": "Openverse/flickr: Chardonnay",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.9,
+   "cut": 0.017,
+   "q": 0.09,
+   "seg": 0.02,
+   "total": 0.183
+  },
+  {
+   "title": "Openverse/flickr: 2014-01-27_16-51-13_NZ_Blenheim_vineyards",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.643,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.01,
+   "total": 0.192
+  },
+  {
+   "sheet": [
+    "full | File:Young grapevine leaves, tendrils and flowers 1.jpg",
+    "full | File:Young grapevine leaves, tendrils and flowers 3.jpg",
+    "crop | File:Young grapevine leaves, tendrils and flowers 3.jpg",
+    "full | File:Young grapevine leaves, tendrils and flowers 2.jpg",
+    "crop | File:Young grapevine leaves, tendrils and flowers 2.jpg",
+    "full | File:Young grapevine leaves, tendrils and flowers 4.jpg",
+    "full | File:Grapevine leaves in Lysekil.jpg",
+    "full | File:CSIRO ScienceImage 4474 Tile drainage installation machine on farm in Griffith NSW Machine is installing clay tile drainage pipes in area planted with young grapevines Mature vines in background.jpg",
+    "full | Openverse/flickr: nature_plant_grapevines",
+    "full | Openverse/flickr: Chardonnay",
+    "crop | Openverse/flickr: Chardonnay",
+    "crop | Openverse/flickr: 2014-01-27_16-51-13_NZ_Blenheim_vineyards"
+   ]
   }
  ],
  "pot_terracotta": [
   {
-   "i": 0,
+   "title": "Openverse/rawpixel: stack ceramic garden pots.",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.998,
+   "cut": 1.0,
+   "q": 1.0,
+   "seg": 0.79,
+   "total": 0.947
+  },
+  {
    "title": "File:Clay pot 02.jpg",
-   "clip": 0.972,
-   "cut": 0.968,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.998,
+   "cut": 1.0,
    "q": 0.73,
+   "seg": 0.86,
    "total": 0.909
   },
   {
-   "i": 1,
    "title": "File:Clay pots-1.jpg",
-   "clip": 0.968,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.996,
    "cut": 1.0,
    "q": 0.94,
-   "total": 0.975
+   "seg": 0.88,
+   "total": 0.956
   },
   {
-   "i": 2,
    "title": "File:Clay Pot with Crow Statues.jpg",
-   "clip": 0.964,
-   "cut": 1.0,
-   "q": 0.99,
-   "total": 0.988
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.994,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 3,
-   "title": "File:Ceratostylis retisquama in bloom.jpg",
-   "clip": 0.959,
-   "cut": 0.995,
-   "q": 1.0,
-   "total": 0.986
-  },
-  {
-   "i": 4,
    "title": "File:\"Meillandine\" Rose in clay pot.jpg",
-   "clip": 0.952,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.988,
    "cut": 1.0,
    "q": 1.0,
+   "seg": 0.82,
+   "total": 0.952
+  },
+  {
+   "title": "File:Plant Pots.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.986,
+   "cut": 1.0,
+   "q": 1.0,
+   "seg": 0.95,
    "total": 0.985
+  },
+  {
+   "title": "File:Epipremnum aureum (Marble Queen) houseplant.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.533,
+   "cut": 0.574,
+   "q": 1.0,
+   "seg": 0.81,
+   "total": 0.771
+  },
+  {
+   "title": "Openverse/flickr: Woman watering pink flowers in a garden closeup",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.955,
+   "cut": 0.945,
+   "q": 1.0,
+   "seg": 0.79,
+   "total": 0.92
+  },
+  {
+   "sheet": [
+    "full | Openverse/rawpixel: stack ceramic garden pots.",
+    "full | File:Clay pot 02.jpg",
+    "full | File:Clay pots-1.jpg",
+    "full | File:\"Meillandine\" Rose in clay pot.jpg",
+    "raw | File:\"Meillandine\" Rose in clay pot.jpg",
+    "full | File:Plant Pots.jpg",
+    "full | File:Epipremnum aureum (Marble Queen) houseplant.png",
+    "full | Openverse/flickr: Woman watering pink flowers in a garden closeup",
+    "raw | Openverse/flickr: Woman watering pink flowers in a garden closeup",
+    "crop | Openverse/flickr: Woman watering pink flowers in a garden closeup"
+   ]
   }
  ],
  "bench": [
   {
-   "i": 0,
-   "title": "File:Front view of a wooden outdoor bench in Singapore Botanic Gardens with plants in sunshine and blue sky.jpg",
-   "clip": 0.994,
-   "cut": 1.0,
-   "q": 0.4,
-   "total": 0.848
+   "title": "File:Bredevoort (NL), Parkbank -- 2016 -- 1398.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.998,
+   "cut": 0.991,
+   "q": 1.0,
+   "seg": 0.76,
+   "total": 0.937
   },
   {
-   "i": 1,
-   "title": "File:Outdoor wooden bench in Singapore Botanic Gardens at golden hour.jpg",
+   "title": "File:Photo for advert.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.998,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Benches at Oakes Garden Theatre, Niagara Falls, Canada.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.996,
+   "cut": 0.528,
+   "q": 1.0,
+   "seg": 0.87,
+   "total": 0.788
+  },
+  {
+   "title": "File:Garden wooden bench Heyrons High Easter Essex 01.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.958,
+   "q": 0.75,
+   "seg": 0.88,
+   "total": 0.903
+  },
+  {
+   "title": "File:Wooden bench in Copped Hall Kitchen Garden, Epping, Essex, England.jpg",
+   "tier": "habit",
+   "meth": "full",
    "clip": 0.992,
    "cut": 1.0,
+   "q": 1.0,
+   "seg": 0.87,
+   "total": 0.966
+  },
+  {
+   "title": "File:Bank in Engelse tuin. Locatie, Tuinen Mien Ruys.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.992,
+   "cut": 1.0,
+   "q": 1.0,
+   "seg": 0.85,
+   "total": 0.962
+  },
+  {
+   "title": "File:View up Frank’s Lane, Tamerton Foliot.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.967,
+   "cut": 0.999,
    "q": 0.4,
-   "total": 0.848
+   "seg": 0.79,
+   "total": 0.881
   },
   {
-   "i": 2,
-   "title": "File:Garden wooden bench Heyrons High Easter Essex 01.jpg",
+   "title": "File:View half way up Frank’s Lane,Tamerton Foliot.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.958,
+   "cut": 1.0,
+   "q": 0.4,
+   "seg": 0.79,
+   "total": 0.88
+  },
+  {
+   "title": "Openverse/flickr: Under the Cedar Tree",
+   "tier": "ov",
+   "meth": "crop",
    "clip": 0.988,
-   "cut": 0.8,
+   "cut": 0.99,
+   "q": 1.0,
+   "seg": 0.9,
+   "total": 0.969
+  },
+  {
+   "title": "Openverse/flickr: Garden wooden bench Heyrons High Easter Essex 01",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.978,
+   "cut": 0.958,
    "q": 0.75,
-   "total": 0.844
+   "seg": 0.88,
+   "total": 0.901
   },
   {
-   "i": 3,
-   "title": "File:Wooden bench in Copped Hall Kitchen Garden, Epping, Essex, England.jpg",
-   "clip": 0.984,
+   "title": "Openverse/flickr: Rackets court wooden bench in Copped Hall Gardens, Epping, Essex, England",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.976,
    "cut": 1.0,
-   "q": 1.0,
-   "total": 0.995
+   "q": 0.75,
+   "seg": 0.72,
+   "total": 0.877
   },
   {
-   "i": 4,
-   "title": "File:Bredevoort (NL), Parkbank -- 2016 -- 1398.jpg",
-   "clip": 0.984,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.995
+   "sheet": [
+    "full | File:Bredevoort (NL), Parkbank -- 2016 -- 1398.jpg",
+    "full | File:Benches at Oakes Garden Theatre, Niagara Falls, Canada.jpg",
+    "crop | File:Benches at Oakes Garden Theatre, Niagara Falls, Canada.jpg",
+    "full | File:Garden wooden bench Heyrons High Easter Essex 01.jpg",
+    "full | File:Wooden bench in Copped Hall Kitchen Garden, Epping, Essex, England.jpg",
+    "full | File:Bank in Engelse tuin. Locatie, Tuinen Mien Ruys.jpg",
+    "full | File:View up Frank’s Lane, Tamerton Foliot.png",
+    "full | File:View half way up Frank’s Lane,Tamerton Foliot.png",
+    "full | Openverse/flickr: Under the Cedar Tree",
+    "crop | Openverse/flickr: Under the Cedar Tree",
+    "full | Openverse/flickr: Garden wooden bench Heyrons High Easter Essex 01",
+    "full | Openverse/flickr: Rackets court wooden bench in Copped Hall Gardens, Epping, Essex, England"
+   ]
   }
  ],
  "boulder": [
   {
-   "i": 0,
-   "title": "File:Isolated boulder amongst the spruce trees - geograph.org.uk - 3230292.jpg",
-   "clip": 0.988,
-   "cut": 0.988,
-   "q": 0.75,
-   "total": 0.928
+   "title": "File:Moeraki boulder. (25815906284).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.996,
+   "cut": 0.999,
+   "q": 1.0,
+   "seg": 0.77,
+   "total": 0.981
   },
   {
-   "i": 1,
    "title": "File:Cote Granite Rose pano.jpg",
-   "clip": 0.98,
-   "cut": 0.005,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.0,
    "q": 0.1,
-   "total": 0.321
+   "seg": 0.0,
+   "total": 0.189
   },
   {
-   "i": 2,
+   "title": "File:Isolated boulder amongst the spruce trees - geograph.org.uk - 3230292.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.997,
+   "q": 0.75,
+   "seg": 0.95,
+   "total": 0.935
+  },
+  {
+   "title": "File:Moeraki Boulder.(A concretion) (50802479701).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 1.0,
+   "q": 1.0,
+   "seg": 0.91,
+   "total": 1.017
+  },
+  {
    "title": "File:Granite boulder beside Argyll and Sutherland Highlanders War Memorial, Oban, July 2020.jpg",
-   "clip": 0.976,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.994,
    "cut": 1.0,
    "q": 1.0,
-   "total": 0.993
+   "seg": 0.98,
+   "total": 0.994
   },
   {
-   "i": 3,
-   "title": "File:Huge isolated boulder east of Cnoc Scoraig, Ullapool - geograph.org.uk - 4157364.jpg",
-   "clip": 0.972,
-   "cut": 1.0,
+   "title": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.994,
    "q": 1.0,
-   "total": 0.992
+   "seg": 0.91,
+   "total": 0.975
   },
   {
-   "i": 4,
-   "title": "File:Hampi, India, Rocky landscape of Hampi, Granite rocks of Matanga Hill.jpg",
-   "clip": 0.971,
-   "cut": 0.001,
-   "q": 0.06,
-   "total": 0.308
+   "title": "File:Rock group on the beach. (9420750176).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.992,
+   "cut": 0.495,
+   "q": 0.75,
+   "seg": 0.92,
+   "total": 0.776
+  },
+  {
+   "title": "File:Isola del Giglio boulder.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.988,
+   "cut": 1.0,
+   "q": 0.75,
+   "seg": 0.96,
+   "total": 0.998
+  },
+  {
+   "sheet": [
+    "full | File:Moeraki boulder. (25815906284).jpg",
+    "full | File:Cote Granite Rose pano.jpg",
+    "full | File:Isolated boulder amongst the spruce trees - geograph.org.uk - 3230292.jpg",
+    "full | File:Moeraki Boulder.(A concretion) (50802479701).jpg",
+    "full | File:Granite boulder beside Argyll and Sutherland Highlanders War Memorial, Oban, July 2020.jpg",
+    "full | File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
+    "full | File:Rock group on the beach. (9420750176).jpg",
+    "full | File:Isola del Giglio boulder.png"
+   ]
   }
  ],
  "lamp_post": [
   {
-   "i": 0,
    "title": "File:Lamp post opposite 50 Ennismore Gardens, June 2023.jpg",
-   "clip": 0.993,
-   "cut": 0.998,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.997,
+   "cut": 0.706,
    "q": 0.4,
-   "total": 0.847
+   "seg": 0.54,
+   "total": 0.654
   },
   {
-   "i": 1,
    "title": "File:Classic Ornamental Lamps of Old Maguwo Station.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.996,
+   "cut": 0.979,
    "q": 0.75,
-   "total": 0.931
+   "seg": 0.66,
+   "total": 0.856
   },
   {
-   "i": 2,
-   "title": "File:Lamp post opposite 47 Ennismore Gardens, Knightsbridge, June 2023.jpg",
-   "clip": 0.976,
-   "cut": 1.0,
-   "q": 0.1,
-   "total": 0.768
-  },
-  {
-   "i": 3,
    "title": "File:Paris lamp post top lantern .jpg",
-   "clip": 0.968,
-   "cut": 1.0,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.996,
+   "cut": 0.752,
    "q": 0.58,
+   "seg": 0.93,
+   "total": 0.803
+  },
+  {
+   "title": "Openverse/flickr: Lamp in stormy weather",
+   "tier": "ov",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.979,
+   "q": 0.4,
+   "seg": 0.64,
+   "total": 0.781
+  },
+  {
+   "title": "File:Tampa Classic Federal Courthouse Lamp post (8471020907).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.853,
+   "q": 1.0,
+   "seg": 0.77,
    "total": 0.885
   },
   {
-   "i": 4,
    "title": "File:Lantern, old Wilkinsburg post office, 2026-06-17.jpg",
-   "clip": 0.964,
-   "cut": 1.0,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.938,
    "q": 1.0,
-   "total": 0.989
+   "seg": 0.9,
+   "total": 0.95
+  },
+  {
+   "title": "Openverse/flickr: Lamp post by 1 St Bartholomew's Gardens",
+   "tier": "ov",
+   "meth": "crop",
+   "clip": 0.965,
+   "cut": 0.713,
+   "q": 0.45,
+   "seg": 0.5,
+   "total": 0.651
+  },
+  {
+   "sheet": [
+    "full | File:Lamp post opposite 50 Ennismore Gardens, June 2023.jpg",
+    "crop | File:Lamp post opposite 50 Ennismore Gardens, June 2023.jpg",
+    "full | File:Classic Ornamental Lamps of Old Maguwo Station.jpg",
+    "full | File:Paris lamp post top lantern .jpg",
+    "full | Openverse/flickr: Lamp in stormy weather",
+    "full | File:Tampa Classic Federal Courthouse Lamp post (8471020907).jpg",
+    "raw | File:Tampa Classic Federal Courthouse Lamp post (8471020907).jpg",
+    "full | File:Lantern, old Wilkinsburg post office, 2026-06-17.jpg",
+    "full | Openverse/flickr: Lamp post by 1 St Bartholomew's Gardens",
+    "crop | Openverse/flickr: Lamp post by 1 St Bartholomew's Gardens"
+   ]
   }
  ]
 }
