@@ -1,170 +1,359 @@
 {
  "olive": [
   {
-   "i": 0,
    "title": "File:Lun olive tree 1600 years.jpg",
-   "clip": 0.996,
-   "cut": 0.088,
-   "q": 0.1,
-   "total": 0.363
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.998,
+   "cut": 0.201,
+   "q": 0.4,
+   "seg": 0.02,
+   "total": 0.331
   },
   {
-   "i": 1,
-   "title": "File:Olea europaea, Murviel-lès-Béziers.jpg",
-   "clip": 0.988,
-   "cut": 0.002,
-   "q": 0.1,
-   "total": 0.322
-  },
-  {
-   "i": 2,
    "title": "File:Lun Olive-Gardens (2).jpg",
-   "clip": 0.986,
-   "cut": 0,
-   "q": 0,
-   "total": 0
-  },
-  {
-   "i": 3,
-   "title": "File:Olea europaea Preveli 01.JPG",
-   "clip": 0.984,
-   "cut": 0,
-   "q": 0,
-   "total": 0
-  },
-  {
-   "i": 4,
-   "title": "File:Olea europaea Thronos 01.JPG",
-   "clip": 0.98,
-   "cut": 0.01,
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.995,
+   "cut": 0.003,
    "q": 0.1,
-   "total": 0.323
+   "seg": 0.0,
+   "total": 0.19
+  },
+  {
+   "title": "File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, b.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.994,
+   "cut": 0.006,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.192
+  },
+  {
+   "title": "File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.992,
+   "cut": 0.004,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.25
+  },
+  {
+   "title": "File:Olea europaea subsp cuspidata, habitus, Roodeplaat NR, a.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.991,
+   "cut": 0.012,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.193
+  },
+  {
+   "title": "File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a2.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.99,
+   "cut": 0.001,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.189
+  },
+  {
+   "title": "File:Old olive tree in Bidnija, Malta trunks.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.979,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Maslina.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.906,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Olive Tree (PSF).png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.605,
+   "cut": 0.975,
+   "q": 1.0,
+   "seg": 0.64,
+   "total": 0.894
+  },
+  {
+   "sheet": [
+    "full | File:Lun olive tree 1600 years.jpg",
+    "crop | File:Lun olive tree 1600 years.jpg",
+    "crop | File:Lun Olive-Gardens (2).jpg",
+    "full | File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, b.jpg",
+    "full | File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a.jpg",
+    "full | File:Olea europaea subsp cuspidata, habitus, Roodeplaat NR, a.jpg",
+    "full | File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a2.jpg",
+    "crop | File:Olea europaea subsp cuspidata, habitus, Pretoria NBT, a2.jpg",
+    "full | File:Olive Tree (PSF).png"
+   ]
   }
  ],
  "orange": [
   {
-   "i": 0,
-   "title": "File:Citrus-sinensis-fruto.jpg",
-   "clip": 0.981,
-   "cut": 0.991,
-   "q": 0.75,
-   "total": 0.928
-  },
-  {
-   "i": 1,
-   "title": "File:Orange Garden in Sittong.jpg",
-   "clip": 0.978,
-   "cut": 0.382,
-   "q": 0.4,
-   "total": 0.566
-  },
-  {
-   "i": 2,
-   "title": "File:Orange Garden and a girl.jpg",
-   "clip": 0.969,
-   "cut": 0.0,
-   "q": 0.94,
-   "total": 0.526
-  },
-  {
-   "i": 3,
-   "title": "File:Planche botanique de l’oranger doux (Citrus sinensis).jpg",
-   "clip": 0.968,
-   "cut": 1.0,
+   "title": "File:Citrus Sinensis and ×Paradisi (cropped).png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.99,
+   "cut": 0.733,
    "q": 1.0,
-   "total": 0.99
+   "seg": 0.81,
+   "total": 0.91
   },
   {
-   "i": 4,
    "title": "File:An Orange tree, Tredegar House Gardens - geograph.org.uk - 6627632.jpg",
-   "clip": 0.956,
-   "cut": 0.798,
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.984,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Citrus sinensis - -1- - Orange tree in Southern France.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.982,
+   "cut": 0.014,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.313
+  },
+  {
+   "title": "File:Citrus sinensis - -3- - Orange tree (cropped).png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.981,
+   "cut": 0.107,
+   "q": 0.1,
+   "seg": 0.03,
+   "total": 0.294
+  },
+  {
+   "title": "File:Citrus-sinensis-1-Orange tree in California.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.98,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Citrus sinensis 2 - Orange tree in California.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.978,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Citrus Sinensis and ×Paradisi.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.978,
+   "cut": 0.481,
    "q": 1.0,
-   "total": 0.896
+   "seg": 0.79,
+   "total": 0.808
+  },
+  {
+   "title": "File:Citrus sinensis - -2- - Orange tree (cropped).png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.978,
+   "cut": 0.0,
+   "q": 0.1,
+   "seg": 0.01,
+   "total": 0.249
+  },
+  {
+   "title": "File:Citrus collage.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.771,
+   "cut": 0.001,
+   "q": 0.1,
+   "seg": 0.01,
+   "total": 0.213
+  },
+  {
+   "sheet": [
+    "full | File:Citrus Sinensis and ×Paradisi (cropped).png",
+    "full | File:Citrus sinensis - -1- - Orange tree in Southern France.png",
+    "full | File:Citrus sinensis - -3- - Orange tree (cropped).png",
+    "full | File:Citrus Sinensis and ×Paradisi.png",
+    "full | File:Citrus sinensis - -2- - Orange tree (cropped).png",
+    "full | File:Citrus collage.png",
+    "crop | File:Citrus collage.png"
+   ]
   }
  ],
  "lemon": [
   {
-   "i": 0,
-   "title": "File:Lemon tree - Tower Hill Botanical Garden.jpg",
-   "clip": 0.984,
-   "cut": 0.008,
-   "q": 0.39,
-   "total": 0.396
-  },
-  {
-   "i": 1,
    "title": "File:Lemon tree in the Rooftop Garden.jpg",
-   "clip": 0.976,
-   "cut": 0.002,
-   "q": 0.34,
-   "total": 0.379
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.993,
+   "cut": 0.162,
+   "q": 0.54,
+   "seg": 0.34,
+   "total": 0.424
   },
   {
-   "i": 2,
    "title": "File:Lemon tree from my garden.jpg",
-   "clip": 0.971,
-   "cut": 0.002,
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.991,
+   "cut": 0.001,
    "q": 0.1,
-   "total": 0.317
+   "seg": 0.03,
+   "total": 0.196
   },
   {
-   "i": 3,
    "title": "File:Casa de Pilatos, Jardín Grande, Lemon Tree (283714414).jpg",
-   "clip": 0.968,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.988,
    "cut": 0.002,
    "q": 0.4,
-   "total": 0.391
+   "seg": 0.0,
+   "total": 0.249
   },
   {
-   "i": 4,
-   "title": "File:Five Lemons on lemon tree, Burj Bhalaike.jpg",
-   "clip": 0.965,
-   "cut": 0.999,
-   "q": 0.4,
-   "total": 0.839
+   "title": "File:Lemon tree full of Lemons, Burj Bhalaike.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.984,
+   "cut": 0.773,
+   "q": 0.75,
+   "seg": 0.34,
+   "total": 0.696
+  },
+  {
+   "title": "File:2018-01-04 Lemon tree, Albufeira.JPG",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.982,
+   "cut": 0.994,
+   "q": 1.0,
+   "seg": 0.61,
+   "total": 0.896
+  },
+  {
+   "title": "File:Lemon tree (3723384937).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.975,
+   "cut": 0.001,
+   "q": 0.1,
+   "seg": 0.01,
+   "total": 0.188
+  },
+  {
+   "sheet": [
+    "full | File:Lemon tree in the Rooftop Garden.jpg",
+    "crop | File:Lemon tree in the Rooftop Garden.jpg",
+    "full | File:Lemon tree from my garden.jpg",
+    "crop | File:Lemon tree from my garden.jpg",
+    "full | File:Casa de Pilatos, Jardín Grande, Lemon Tree (283714414).jpg",
+    "full | File:Lemon tree full of Lemons, Burj Bhalaike.jpg",
+    "crop | File:Lemon tree full of Lemons, Burj Bhalaike.jpg",
+    "full | File:2018-01-04 Lemon tree, Albufeira.JPG",
+    "crop | File:2018-01-04 Lemon tree, Albufeira.JPG",
+    "full | File:Lemon tree (3723384937).jpg"
+   ]
   }
  ],
  "pomegranate": [
   {
-   "i": 0,
-   "title": "File:Granado (Punica granatum), Mahdia, Túnez, 2016-09-03, DD 02.jpg",
-   "clip": 0.996,
-   "cut": 0.265,
-   "q": 0.1,
-   "total": 0.443
-  },
-  {
-   "i": 1,
-   "title": "File:Punica granatum (pomegranate), pomegranate shrub with an orange-red flower and rounding fruits (SaatPilot).jpg",
-   "clip": 0.984,
-   "cut": 0.411,
-   "q": 0.1,
-   "total": 0.505
-  },
-  {
-   "i": 2,
-   "title": "File:Punica granatum (pomegranate), shrub with narrow glossy leaves, orange-red flowers and young fruits (SaatPilot).jpg",
+   "title": "File:Punica granatum with fruit in august.JPG",
+   "tier": "habit",
+   "meth": null,
    "clip": 0.98,
-   "cut": 0.871,
-   "q": 0.4,
-   "total": 0.786
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 3,
-   "title": "File:Pomegranate fruit and flower (Punica granatum) – Mediterranean Symbol in Shkodër.jpg",
+   "title": "File:Pomegranate tree in Beit Castel, Safed, Israel.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.976,
+   "cut": 0.0,
+   "q": 0.33,
+   "seg": 0.04,
+   "total": 0.243
+  },
+  {
+   "title": "File:Pomegranate tree in April season.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.976,
+   "cut": 0.001,
+   "q": 0.37,
+   "seg": 0.0,
+   "total": 0.241
+  },
+  {
+   "title": "File:Punica granatum 'Nana', Tallinn Botanic Garden 04.jpg",
+   "tier": "habit",
+   "meth": "full",
    "clip": 0.973,
-   "cut": 0.988,
-   "q": 0.75,
-   "total": 0.924
+   "cut": 0.051,
+   "q": 0.1,
+   "seg": 0.06,
+   "total": 0.221
   },
   {
-   "i": 4,
-   "title": "File:Starr 980601-4313 Punica granatum.jpg",
-   "clip": 0.972,
-   "cut": 0.044,
-   "q": 0.1,
-   "total": 0.336
+   "title": "File:A pomegranate tree near the Dabovici railway station (Montenegro).jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.967,
+   "cut": 0.003,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.246
+  },
+  {
+   "title": "File:Grenades testour.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.963,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "sheet": [
+    "full | File:Pomegranate tree in Beit Castel, Safed, Israel.jpg",
+    "crop | File:Pomegranate tree in Beit Castel, Safed, Israel.jpg",
+    "full | File:Pomegranate tree in April season.jpg",
+    "crop | File:Pomegranate tree in April season.jpg",
+    "full | File:Punica granatum 'Nana', Tallinn Botanic Garden 04.jpg",
+    "full | File:A pomegranate tree near the Dabovici railway station (Montenegro).jpg",
+    "crop | File:A pomegranate tree near the Dabovici railway station (Montenegro).jpg"
+   ]
   }
  ],
  "fig": [
@@ -673,44 +862,110 @@
  ],
  "magnolia": [
   {
-   "i": 0,
-   "title": "File:Magnolia flower Duke campus.jpg",
-   "clip": 0.994,
-   "cut": 0.143,
-   "q": 0.75,
-   "total": 0.55
+   "title": "File:Magnolia wielokwiatowa.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.995,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 1,
-   "title": "File:UCB Magnolia grandiflora habit.JPG",
-   "clip": 0.983,
-   "cut": 0.058,
-   "q": 0.4,
-   "total": 0.421
+   "title": "File:Magnolia grandiflora \"Sempreverde\".jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.986,
+   "cut": 0.997,
+   "q": 0.97,
+   "seg": 0.51,
+   "total": 0.867
   },
   {
-   "i": 2,
-   "title": "File:Starr-090421-6303-Magnolia grandiflora-flowering habit-Pukalani-Maui (24584819599).jpg",
-   "clip": 0.98,
-   "cut": 0.014,
-   "q": 0.1,
-   "total": 0.325
-  },
-  {
-   "i": 3,
    "title": "File:Magnolia grandiflora 48317805.jpg",
-   "clip": 0.98,
-   "cut": 0.013,
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.985,
+   "cut": 0.034,
    "q": 0.1,
-   "total": 0.325
+   "seg": 0.04,
+   "total": 0.209
   },
   {
-   "i": 4,
-   "title": "File:Magnolia grandiflora - flower 1.jpg",
-   "clip": 0.977,
-   "cut": 0.961,
+   "title": "File:UCB Magnolia grandiflora habit.JPG",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.984,
+   "cut": 0.003,
+   "q": 0.4,
+   "seg": 0.01,
+   "total": 0.251
+  },
+  {
+   "title": "File:Magnolia Catajo 005.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.981,
+   "cut": 0.987,
    "q": 1.0,
-   "total": 0.976
+   "seg": 0.33,
+   "total": 0.884
+  },
+  {
+   "title": "File:The Southern Magnolia on the South Carolina State House Grounds.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.979,
+   "cut": 0.006,
+   "q": 0.1,
+   "seg": 0.05,
+   "total": 0.2
+  },
+  {
+   "title": "File:Magnolia Catajo 001.png",
+   "tier": "png",
+   "meth": "crop",
+   "clip": 0.972,
+   "cut": 0.99,
+   "q": 1.0,
+   "seg": 0.58,
+   "total": 0.946
+  },
+  {
+   "title": "File:Tree 005 magnolia little gem habit 001.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.968,
+   "cut": 0.031,
+   "q": 0.1,
+   "seg": 0.06,
+   "total": 0.271
+  },
+  {
+   "title": "File:Tree at Cheekwood Garden.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.965,
+   "cut": 0.001,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.245
+  },
+  {
+   "sheet": [
+    "full | File:Magnolia grandiflora \"Sempreverde\".jpg",
+    "full | File:Magnolia grandiflora 48317805.jpg",
+    "crop | File:Magnolia grandiflora 48317805.jpg",
+    "full | File:UCB Magnolia grandiflora habit.JPG",
+    "crop | File:UCB Magnolia grandiflora habit.JPG",
+    "full | File:Magnolia Catajo 005.png",
+    "full | File:The Southern Magnolia on the South Carolina State House Grounds.jpg",
+    "crop | File:The Southern Magnolia on the South Carolina State House Grounds.jpg",
+    "full | File:Magnolia Catajo 001.png",
+    "crop | File:Magnolia Catajo 001.png",
+    "full | File:Tree 005 magnolia little gem habit 001.png",
+    "full | File:Tree at Cheekwood Garden.png"
+   ]
   }
  ],
  "melia": [
@@ -757,44 +1012,113 @@
  ],
  "rose": [
   {
-   "i": 0,
-   "title": "File:Bush Rose Garden - Salem, Oregon - 14616961595.jpg",
-   "clip": 0.987,
-   "cut": 0.001,
+   "title": "File:Rosebush Australian Backyard.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.995,
+   "cut": 0.801,
    "q": 0.1,
-   "total": 0.321
+   "seg": 0.13,
+   "total": 0.527
   },
   {
-   "i": 1,
-   "title": "File:Rosa rubiginosa (sweet briar, eglantine), flowering shrub (SaatPilot).jpg",
-   "clip": 0.984,
+   "title": "File:Rosa pendulina L. - 52514667790.png",
+   "tier": "png",
+   "meth": "crop",
+   "clip": 0.994,
+   "cut": 0.004,
+   "q": 0.4,
+   "seg": 0.0,
+   "total": 0.311
+  },
+  {
+   "title": "File:Rosebush - panoramio (3714).jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.99,
+   "cut": 0.0,
+   "q": 0.1,
+   "seg": 0.02,
+   "total": 0.194
+  },
+  {
+   "title": "File:Rosa Piccadilly Shrub.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.988,
+   "cut": 0.002,
+   "q": 0.4,
+   "seg": 0.04,
+   "total": 0.26
+  },
+  {
+   "title": "File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.986,
    "cut": 0.998,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.63,
+   "total": 0.904
   },
   {
-   "i": 2,
-   "title": "File:Bush Rose Garden - Salem, Oregon - 14614897124.jpg",
-   "clip": 0.984,
-   "cut": 0.001,
-   "q": 0.08,
-   "total": 0.315
+   "title": "File:New guide to rose culture (16369583233).jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.985,
+   "cut": 0.027,
+   "q": 0.75,
+   "seg": 0.28,
+   "total": 0.437
   },
   {
-   "i": 3,
-   "title": "File:Rosa Piccadilly Shrub.jpg",
-   "clip": 0.98,
-   "cut": 0.843,
-   "q": 0.45,
-   "total": 0.786
-  },
-  {
-   "i": 4,
-   "title": "File:Bush Rose Garden - Salem, Oregon - 14430311160.jpg",
-   "clip": 0.98,
-   "cut": 0.003,
+   "title": "File:Rosa pendulina L. - 52514732933.png",
+   "tier": "png",
+   "meth": "crop",
+   "clip": 0.974,
+   "cut": 0.009,
    "q": 0.4,
-   "total": 0.396
+   "seg": 0.04,
+   "total": 0.32
+  },
+  {
+   "title": "File:Rosa pendulina L. - 52514666830.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.964,
+   "cut": 0.548,
+   "q": 0.75,
+   "seg": 0.74,
+   "total": 0.767
+  },
+  {
+   "title": "File:Rosa pendulina L.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.868,
+   "cut": 0.038,
+   "q": 0.4,
+   "seg": 0.93,
+   "total": 0.534
+  },
+  {
+   "sheet": [
+    "full | File:Rosebush Australian Backyard.jpg",
+    "crop | File:Rosebush Australian Backyard.jpg",
+    "full | File:Rosa pendulina L. - 52514667790.png",
+    "crop | File:Rosa pendulina L. - 52514667790.png",
+    "crop | File:Rosebush - panoramio (3714).jpg",
+    "full | File:Rosa Piccadilly Shrub.jpg",
+    "crop | File:Rosa Piccadilly Shrub.jpg",
+    "full | File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg",
+    "crop | File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg",
+    "full | File:New guide to rose culture (16369583233).jpg",
+    "crop | File:New guide to rose culture (16369583233).jpg",
+    "full | File:Rosa pendulina L. - 52514732933.png",
+    "crop | File:Rosa pendulina L. - 52514732933.png",
+    "full | File:Rosa pendulina L. - 52514666830.png",
+    "full | File:Rosa pendulina L.png"
+   ]
   }
  ],
  "bougainvillea": [
@@ -841,128 +1165,303 @@
  ],
  "oleander": [
   {
-   "i": 0,
-   "title": "File:Oleander (Nerium oleander) habit.jpg",
-   "clip": 0.988,
-   "cut": 0.009,
-   "q": 0.1,
-   "total": 0.325
-  },
-  {
-   "i": 1,
-   "title": "File:Nerium oleander Tassili.png",
-   "clip": 0.988,
-   "cut": 0.0,
-   "q": 0.1,
-   "total": 0.321
-  },
-  {
-   "i": 2,
-   "title": "File:Nerium oleander plant.jpg",
-   "clip": 0.984,
-   "cut": 0.041,
-   "q": 0.1,
-   "total": 0.339
-  },
-  {
-   "i": 3,
-   "title": "File:Nerium oleander flower and leaves.jpg",
-   "clip": 0.98,
-   "cut": 0.997,
-   "q": 1.0,
-   "total": 0.993
-  },
-  {
-   "i": 4,
    "title": "File:Oleander bush by Prahlad balaji.jpg",
-   "clip": 0.976,
-   "cut": 0.001,
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.993,
+   "cut": 0.988,
+   "q": 1.0,
+   "seg": 0.87,
+   "total": 0.962
+  },
+  {
+   "title": "File:Nerium oleander plant.jpg",
+   "tier": "habit",
+   "meth": null,
+   "clip": 0.99,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Oleander bush by Prahlad balaji (cropped).jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.989,
+   "cut": 0.701,
+   "q": 0.75,
+   "seg": 0.37,
+   "total": 0.677
+  },
+  {
+   "title": "File:Nerium oleander Tunisia 01.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.977,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.02,
+   "total": 0.251
+  },
+  {
+   "title": "File:Nerium oleander bush.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.977,
+   "cut": 0.182,
    "q": 0.1,
-   "total": 0.318
+   "seg": 0.03,
+   "total": 0.263
+  },
+  {
+   "title": "File:Flickr - schmuela - IMG 7195.jpg",
+   "tier": "white",
+   "meth": null,
+   "clip": 0.977,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Nerium oleander (laurier-rose) in pot D220610.jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.961,
+   "cut": 0.78,
+   "q": 1.0,
+   "seg": 0.22,
+   "total": 0.754
+  },
+  {
+   "title": "File:OleanderInPot.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.956,
+   "cut": 0.982,
+   "q": 0.75,
+   "seg": 0.87,
+   "total": 0.943
+  },
+  {
+   "title": "File:Nerium oleander (laurier-rose) in pot D160724.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.934,
+   "cut": 0.931,
+   "q": 0.85,
+   "seg": 0.78,
+   "total": 0.916
+  },
+  {
+   "sheet": [
+    "crop | File:Oleander bush by Prahlad balaji.jpg",
+    "crop | File:Oleander bush by Prahlad balaji (cropped).jpg",
+    "full | File:Nerium oleander Tunisia 01.jpg",
+    "crop | File:Nerium oleander Tunisia 01.jpg",
+    "full | File:Nerium oleander bush.jpg",
+    "crop | File:Nerium oleander bush.jpg",
+    "full | File:Nerium oleander (laurier-rose) in pot D220610.jpg",
+    "crop | File:Nerium oleander (laurier-rose) in pot D220610.jpg",
+    "full | File:OleanderInPot.jpg",
+    "full | File:Nerium oleander (laurier-rose) in pot D160724.jpg"
+   ]
   }
  ],
  "hibiscus": [
   {
-   "i": 0,
-   "title": "File:Hibiscus rosa sinensis plenus-3-bsi-yercaud-salem-India.jpg",
-   "clip": 0.992,
-   "cut": 0.952,
-   "q": 0.75,
-   "total": 0.913
-  },
-  {
-   "i": 1,
-   "title": "File:Hibiscus rosa sinensis plenus-2-bsi-yercaud-salem-India.jpg",
-   "clip": 0.988,
-   "cut": 0.997,
+   "title": "File:Hibiscus rosa-sinensis plant 1.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.978,
+   "cut": 0.016,
    "q": 1.0,
-   "total": 0.995
+   "seg": 0.67,
+   "total": 0.539
   },
   {
-   "i": 2,
-   "title": "File:Hibiscus rosa sinensis-2-xavier cottage-yercaud-salem-India.jpg",
-   "clip": 0.984,
-   "cut": 0.998,
-   "q": 0.75,
-   "total": 0.932
-  },
-  {
-   "i": 3,
-   "title": "File:Hibiscus rosa sinensis-1-xavier cottage-yercaud-salem-India.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
-   "q": 0.75,
-   "total": 0.931
-  },
-  {
-   "i": 4,
-   "title": "File:Hibiscus rosa sinensis plenus-1-bsi-yercaud-salem-India.jpg",
-   "clip": 0.976,
-   "cut": 0.995,
+   "title": "File:Hibiscus rosa sinensis-19-yercaud-salem-India.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.953,
+   "cut": 0.158,
    "q": 1.0,
-   "total": 0.99
+   "seg": 0.96,
+   "total": 0.662
+  },
+  {
+   "title": "File:Hibiscus rosa-sinensis (241).jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.953,
+   "cut": 0.099,
+   "q": 1.0,
+   "seg": 0.91,
+   "total": 0.627
+  },
+  {
+   "title": "File:Bunga Sepatu Liar.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.945,
+   "cut": 0.083,
+   "q": 0.4,
+   "seg": 0.66,
+   "total": 0.496
+  },
+  {
+   "title": "File:Hibiscus rosa sinensis-15-yercaud-salem-India.JPG",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.929,
+   "cut": 0.137,
+   "q": 1.0,
+   "seg": 0.91,
+   "total": 0.639
+  },
+  {
+   "title": "File:Hibiscus Rosa-Sinensis from side in pot.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.911,
+   "cut": 0.714,
+   "q": 1.0,
+   "seg": 0.81,
+   "total": 0.868
+  },
+  {
+   "title": "File:Hibiscus rosa-sinensis 'Orange'.png",
+   "tier": "png",
+   "meth": "crop",
+   "clip": 0.86,
+   "cut": 0.059,
+   "q": 0.96,
+   "seg": 0.94,
+   "total": 0.654
+  },
+  {
+   "title": "File:The Hibiscus.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.71,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "title": "File:Hibiscus rosa-sinensis flower in private Austrian garden on 2016-03-20.png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.687,
+   "cut": 0.523,
+   "q": 1.0,
+   "seg": 0.92,
+   "total": 0.806
+  },
+  {
+   "sheet": [
+    "full | File:Hibiscus rosa-sinensis plant 1.jpg",
+    "crop | File:Hibiscus rosa-sinensis plant 1.jpg",
+    "full | File:Hibiscus rosa sinensis-19-yercaud-salem-India.jpg",
+    "full | File:Hibiscus rosa-sinensis (241).jpg",
+    "crop | File:Hibiscus rosa-sinensis (241).jpg",
+    "full | File:Bunga Sepatu Liar.png",
+    "full | File:Hibiscus rosa sinensis-15-yercaud-salem-India.JPG",
+    "crop | File:Hibiscus rosa sinensis-15-yercaud-salem-India.JPG",
+    "full | File:Hibiscus Rosa-Sinensis from side in pot.jpg",
+    "full | File:Hibiscus rosa-sinensis 'Orange'.png",
+    "crop | File:Hibiscus rosa-sinensis 'Orange'.png",
+    "full | File:Hibiscus rosa-sinensis flower in private Austrian garden on 2016-03-20.png"
+   ]
   }
  ],
  "lavender": [
   {
-   "i": 0,
-   "title": "File:Lavandula angustifolia in Sedovo 1.jpg",
-   "clip": 0.988,
-   "cut": 0.998,
-   "q": 1.0,
-   "total": 0.995
+   "title": "File:Lavendelfeld.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.99,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
   },
   {
-   "i": 1,
-   "title": "File:Lavandula angustifolia june.jpg",
-   "clip": 0.98,
-   "cut": 0.993,
+   "title": "File:Starr 070621-7410 Lavandula angustifolia.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.982,
+   "cut": 0.168,
    "q": 0.1,
+   "seg": 0.05,
+   "total": 0.262
+  },
+  {
+   "title": "File:Strandflieder (horstartig, Wangerooge).png",
+   "tier": "png",
+   "meth": "full",
+   "clip": 0.981,
+   "cut": 0.802,
+   "q": 0.75,
+   "seg": 0.34,
    "total": 0.766
   },
   {
-   "i": 2,
-   "title": "File:Lavandula angustifolia (English lavender), flower spikes (SaatPilot).jpg",
-   "clip": 0.972,
-   "cut": 0.828,
-   "q": 0.34,
-   "total": 0.749
+   "title": "File:Starr 070621-7408 Lavandula angustifolia.jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.98,
+   "cut": 0.006,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.189
   },
   {
-   "i": 3,
-   "title": "File:Lavanda Lavandula Angustifolia in Madrid.jpg",
+   "title": "File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli Rd Kula-Maui (24261358864).jpg",
+   "tier": "habit",
+   "meth": "full",
+   "clip": 0.976,
+   "cut": 0.006,
+   "q": 0.1,
+   "seg": 0.0,
+   "total": 0.188
+  },
+  {
+   "title": "File:Starr-070621-7410-Lavandula angustifolia-flowering habit-Waipoli Rd Kula-Maui (24521909349).jpg",
+   "tier": "habit",
+   "meth": "full",
    "clip": 0.968,
-   "cut": 0.0,
-   "q": 0.75,
-   "total": 0.478
+   "cut": 0.168,
+   "q": 0.1,
+   "seg": 0.05,
+   "total": 0.259
   },
   {
-   "i": 4,
    "title": "File:Lavandula angustifolia (English lavender) (SaatPilot).jpg",
-   "clip": 0.964,
-   "cut": 1.0,
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.403,
+   "cut": 0.771,
    "q": 1.0,
-   "total": 0.989
+   "seg": 0.47,
+   "total": 0.718
+  },
+  {
+   "sheet": [
+    "full | File:Starr 070621-7410 Lavandula angustifolia.jpg",
+    "crop | File:Starr 070621-7410 Lavandula angustifolia.jpg",
+    "full | File:Strandflieder (horstartig, Wangerooge).png",
+    "crop | File:Strandflieder (horstartig, Wangerooge).png",
+    "full | File:Starr 070621-7408 Lavandula angustifolia.jpg",
+    "crop | File:Starr 070621-7408 Lavandula angustifolia.jpg",
+    "full | File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli Rd Kula-Maui (24261358864).jpg",
+    "crop | File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli Rd Kula-Maui (24261358864).jpg",
+    "full | File:Starr-070621-7410-Lavandula angustifolia-flowering habit-Waipoli Rd Kula-Maui (24521909349).jpg",
+    "crop | File:Starr-070621-7410-Lavandula angustifolia-flowering habit-Waipoli Rd Kula-Maui (24521909349).jpg",
+    "full | File:Lavandula angustifolia (English lavender) (SaatPilot).jpg"
+   ]
   }
  ],
  "rosemary": [
@@ -1471,44 +1970,112 @@
  ],
  "petunia": [
   {
-   "i": 0,
-   "title": "File:Petunia × hybrida - Karlsruhe.jpg",
-   "clip": 0.992,
-   "cut": 0.065,
-   "q": 0.91,
-   "total": 0.553
-  },
-  {
-   "i": 1,
-   "title": "File:Petunia ×atkinsiana.jpg",
-   "clip": 0.988,
-   "cut": 1.0,
-   "q": 1.0,
-   "total": 0.996
-  },
-  {
-   "i": 2,
    "title": "File:Petunia Pot (2582450057).jpg",
-   "clip": 0.984,
-   "cut": 1.0,
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.997,
+   "cut": 0.999,
    "q": 1.0,
-   "total": 0.995
+   "seg": 0.5,
+   "total": 0.913
   },
   {
-   "i": 3,
-   "title": "File:Petunia (Petunia ×atkinsiana).jpg",
-   "clip": 0.984,
-   "cut": 1.0,
+   "title": "File:Petunia × hybrida - Karlsruhe.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.992,
+   "cut": 0.346,
    "q": 1.0,
-   "total": 0.995
+   "seg": 0.39,
+   "total": 0.598
   },
   {
-   "i": 4,
-   "title": "File:A mega pink vein petunia in Oregon.jpg",
-   "clip": 0.98,
-   "cut": 1.0,
+   "title": "File:Hanging Smart Pot Wiki.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.985,
+   "cut": 0.24,
    "q": 1.0,
-   "total": 0.994
+   "seg": 0.44,
+   "total": 0.569
+  },
+  {
+   "title": "File:Flower pot (7965479110).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.976,
+   "cut": 0.652,
+   "q": 0.1,
+   "seg": 0.26,
+   "total": 0.539
+  },
+  {
+   "title": "File:Petunia and Portulaca - June (4757206652).jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.971,
+   "cut": 0.652,
+   "q": 0.75,
+   "seg": 0.86,
+   "total": 0.817
+  },
+  {
+   "title": "File:Starr 071227-0971 Petunia x hybrida.jpg",
+   "tier": "habit",
+   "meth": "crop",
+   "clip": 0.97,
+   "cut": 0.0,
+   "q": 0.4,
+   "seg": 0.03,
+   "total": 0.252
+  },
+  {
+   "title": "File:Flower pots at Rose Garden, Ooty.jpg",
+   "tier": "white",
+   "meth": "full",
+   "clip": 0.97,
+   "cut": 0.991,
+   "q": 0.99,
+   "seg": 0.65,
+   "total": 0.941
+  },
+  {
+   "title": "File:Petunia and Verbena (4757207498).jpg",
+   "tier": "white",
+   "meth": "crop",
+   "clip": 0.966,
+   "cut": 0.355,
+   "q": 0.45,
+   "seg": 0.18,
+   "total": 0.475
+  },
+  {
+   "title": "File:Ukwiecony kwietnik.png",
+   "tier": "png",
+   "meth": null,
+   "clip": 0.963,
+   "cut": 0,
+   "q": 0,
+   "seg": 0,
+   "total": 0
+  },
+  {
+   "sheet": [
+    "full | File:Petunia Pot (2582450057).jpg",
+    "crop | File:Petunia Pot (2582450057).jpg",
+    "full | File:Petunia × hybrida - Karlsruhe.jpg",
+    "crop | File:Petunia × hybrida - Karlsruhe.jpg",
+    "full | File:Hanging Smart Pot Wiki.jpg",
+    "crop | File:Hanging Smart Pot Wiki.jpg",
+    "full | File:Flower pot (7965479110).jpg",
+    "crop | File:Flower pot (7965479110).jpg",
+    "full | File:Petunia and Portulaca - June (4757206652).jpg",
+    "full | File:Starr 071227-0971 Petunia x hybrida.jpg",
+    "crop | File:Starr 071227-0971 Petunia x hybrida.jpg",
+    "full | File:Flower pots at Rose Garden, Ooty.jpg",
+    "full | File:Petunia and Verbena (4757207498).jpg",
+    "crop | File:Petunia and Verbena (4757207498).jpg"
+   ]
   }
  ],
  "marigold": [

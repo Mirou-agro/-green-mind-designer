@@ -1,5 +1,30 @@
 [
  {
+  "id": "olive",
+  "ar": "زيتون",
+  "fr": "Olivier",
+  "sci": "Olea europaea",
+  "cat": "tree",
+  "h": 5,
+  "w": 4.5,
+  "sun": "full",
+  "water": "low",
+  "use": [
+   "garden",
+   "farm"
+  ],
+  "img": "plants/olive.webp",
+  "thumb": "plants/thumbs/olive.webp",
+  "iw": 606,
+  "ih": 760,
+  "credit": {
+   "title": "File:Olive Tree (PSF).png",
+   "author": "Pearson Scott Foresman",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Olive_Tree_(PSF).png"
+  }
+ },
+ {
   "id": "orange",
   "ar": "برتقال",
   "fr": "Oranger",
@@ -15,13 +40,13 @@
   ],
   "img": "plants/orange.webp",
   "thumb": "plants/thumbs/orange.webp",
-  "iw": 659,
+  "iw": 863,
   "ih": 760,
   "credit": {
-   "title": "File:Planche botanique de l’oranger doux (Citrus sinensis).jpg",
-   "author": "Saporificifque",
-   "license": "CC0",
-   "url": "https://commons.wikimedia.org/wiki/File:Planche_botanique_de_l%E2%80%99oranger_doux_(Citrus_sinensis).jpg"
+   "title": "File:Citrus Sinensis and ×Paradisi (cropped).png",
+   "author": "Pdreijnders",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Citrus_Sinensis_and_%C3%97Paradisi_(cropped).png"
   }
  },
  {
@@ -40,13 +65,13 @@
   ],
   "img": "plants/lemon.webp",
   "thumb": "plants/thumbs/lemon.webp",
-  "iw": 671,
+  "iw": 582,
   "ih": 760,
   "credit": {
-   "title": "File:Five Lemons on lemon tree, Burj Bhalaike.jpg",
-   "author": "Kuldeepburjbhalaike",
+   "title": "File:2018-01-04 Lemon tree, Albufeira.JPG",
+   "author": "Kolforn (Kolforn)\nI'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wik",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Five_Lemons_on_lemon_tree,_Burj_Bhalaike.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:2018-01-04_Lemon_tree,_Albufeira.JPG"
   }
  },
  {
@@ -383,13 +408,13 @@
   ],
   "img": "plants/magnolia.webp",
   "thumb": "plants/thumbs/magnolia.webp",
-  "iw": 656,
-  "ih": 699,
+  "iw": 936,
+  "ih": 721,
   "credit": {
-   "title": "File:Magnolia grandiflora - flower 1.jpg",
-   "author": "Ianaré Sévi",
-   "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Magnolia_grandiflora_-_flower_1.jpg"
+   "title": "File:Magnolia Catajo 001.png",
+   "author": "Pampuco",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Magnolia_Catajo_001.png"
   }
  },
  {
@@ -433,13 +458,13 @@
   ],
   "img": "plants/rose.webp",
   "thumb": "plants/thumbs/rose.webp",
-  "iw": 1007,
+  "iw": 568,
   "ih": 760,
   "credit": {
-   "title": "File:Rosa rubiginosa (sweet briar, eglantine), flowering shrub (SaatPilot).jpg",
-   "author": "Steffen Bauer (www.saatpilot.de)",
-   "license": "CC BY 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_(sweet_briar,_eglantine),_flowering_shrub_(SaatPilot).jpg"
+   "title": "File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg",
+   "author": "Dougtone",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bush_Rose_Garden_-_Salem,_Oregon_-_14593957896.jpg"
   }
  },
  {
@@ -481,13 +506,13 @@
   ],
   "img": "plants/oleander.webp",
   "thumb": "plants/thumbs/oleander.webp",
-  "iw": 687,
-  "ih": 760,
+  "iw": 276,
+  "ih": 511,
   "credit": {
-   "title": "File:Nerium oleander flower and leaves.jpg",
-   "author": "Poojasasikumar",
+   "title": "File:Oleander bush by Prahlad balaji.jpg",
+   "author": "Prahlad balaji",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Nerium_oleander_flower_and_leaves.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Oleander_bush_by_Prahlad_balaji.jpg"
   }
  },
  {
@@ -505,13 +530,13 @@
   ],
   "img": "plants/hibiscus.webp",
   "thumb": "plants/thumbs/hibiscus.webp",
-  "iw": 718,
-  "ih": 612,
+  "iw": 549,
+  "ih": 760,
   "credit": {
-   "title": "File:Hibiscus rosa sinensis plenus-2-bsi-yercaud-salem-India.jpg",
-   "author": "Yercaud-elango",
+   "title": "File:Hibiscus Rosa-Sinensis from side in pot.jpg",
+   "author": "Riquix",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Hibiscus_rosa_sinensis_plenus-2-bsi-yercaud-salem-India.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Hibiscus_Rosa-Sinensis_from_side_in_pot.jpg"
   }
  },
  {
@@ -529,13 +554,13 @@
   ],
   "img": "plants/lavender.webp",
   "thumb": "plants/thumbs/lavender.webp",
-  "iw": 286,
+  "iw": 1020,
   "ih": 760,
   "credit": {
-   "title": "File:Lavandula angustifolia in Sedovo 1.jpg",
-   "author": "Andrey Butko",
-   "license": "CC BY-SA 3.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_in_Sedovo_1.jpg"
+   "title": "File:Lavandula angustifolia (English lavender) (SaatPilot).jpg",
+   "author": "Steffen Bauer (www.saatpilot.de)",
+   "license": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_(English_lavender)_(SaatPilot).jpg"
   }
  },
  {
@@ -841,13 +866,13 @@
   ],
   "img": "plants/petunia.webp",
   "thumb": "plants/thumbs/petunia.webp",
-  "iw": 795,
-  "ih": 555,
+  "iw": 1229,
+  "ih": 500,
   "credit": {
-   "title": "File:Petunia ×atkinsiana.jpg",
-   "author": "Dandy1022",
+   "title": "File:Flower pots at Rose Garden, Ooty.jpg",
+   "author": "Rangan Datta Wiki",
    "license": "CC BY-SA 4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Petunia_%C3%97atkinsiana.jpg"
+   "url": "https://commons.wikimedia.org/wiki/File:Flower_pots_at_Rose_Garden,_Ooty.jpg"
   }
  },
  {
