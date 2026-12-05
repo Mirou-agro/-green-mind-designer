@@ -1,1079 +1,437 @@
-[   16s] [clip] ViT-L-14 laion2b_s32b_b82k
-[   16s] [clip] model ready
-[   16s] [plants] to process: ['olive', 'date_palm', 'magnolia', 'boxwood', 'strelitzia', 'lilium', 'pennisetum', 'bench']
-[   16s] [plant] olive — olive tree
-[   26s]    candidates: {'png': 19, 'white': 26, 'habit': 15, 'ov': 18} (+pick 0)
-[  126s] [clipseg] model ready
-[  175s] [rembg] model isnet-general-use
-[  181s]    [ov/full] clip=1.00 cut=1.00 q=1.00 seg=0.83 total=0.96 Openverse/flickr: Olive Tree
-[  187s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Lun olive tree 1600 years.jpg
-[  192s]    [habit/crop] clip=1.00 cut=0.01 q=0.40 seg=0.01 total=0.26 File:Lun olive tree 1600 years.jpg
-[  199s]    [ov/full] clip=1.00 cut=0.39 q=0.45 seg=0.20 total=0.46 Openverse/flickr: Chionanthus retusus WW44 Chinese Fringe Tree N
-[  209s]    [ov/full] clip=0.99 cut=0.88 q=0.40 seg=0.10 total=0.61 Openverse/flickr: very old olive tree
-[  213s]    [ov/crop] clip=0.99 cut=0.88 q=0.40 seg=0.11 total=0.61 Openverse/flickr: very old olive tree
-[  217s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Olivos de Quinta de El Pardo - Olive trees
-[  221s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Olea europaea, Murviel-lès-Béziers.jpg
-[  232s]    [white/full] clip=0.98 cut=0.98 q=0.10 seg=0.30 total=0.68 File:AlvorNR (155).jpg
-[  236s]    [white/crop] clip=0.98 cut=0.99 q=0.45 seg=0.36 total=0.76 File:AlvorNR (155).jpg
-[  252s]    [ov/full] clip=0.97 cut=0.09 q=0.40 seg=0.07 total=0.30 Openverse/flickr: Ancient Olive Tree
-[  257s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: ES Mallorca Soller olive trees - 1961 (EU6
-[  261s]    [ov/crop] clip=0.97 cut=0.01 q=0.10 seg=0.03 total=0.20 Openverse/flickr: ES Mallorca Soller olive trees - 1961 (EU61-K0
-[  264s]    -> Openverse/flickr: Olive Tree (CC BY-SA 2.0, Chris Hunkeler)
-[  264s] [plant] date_palm — date palm tree
-[  281s]    candidates: {'png': 17, 'white': 32, 'habit': 14, 'ov': 11} (+pick 0)
-[  390s]    [white/full] clip=0.98 cut=0.07 q=0.45 seg=0.58 total=0.47 File:Young Palm Tree Growing on Farmland.jpg
-[  394s]    [white/crop] clip=0.98 cut=0.02 q=0.70 seg=0.62 total=0.51 File:Young Palm Tree Growing on Farmland.jpg
-[  407s]    cand failed File:Dattier dans les dunes de sable.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Dattier_dans_les_dunes_de_sable.png/880px-Dattier_dans_les_dunes_de_sable.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  411s]    [white/full] skipped: grey or empty cut sat=0.12 File:Young Mango Tree in a Garden.jpg
-[  421s]    [white/full] clip=0.94 cut=0.17 q=0.75 seg=0.40 total=0.51 File:A palm tree at Explorer Marina, Entebbe.jpg
-[  425s]    [white/crop] clip=0.94 cut=0.06 q=1.00 seg=0.42 total=0.53 File:A palm tree at Explorer Marina, Entebbe.jpg
-[  432s]    [white/full] skipped: grey or empty cut sat=0.00 File:Small palm tree outside.jpg
-[  437s]    [white/crop] clip=0.93 cut=0.00 q=0.10 seg=0.02 total=0.22 File:Small palm tree outside.jpg
-[  445s]    [white/full] clip=0.91 cut=0.65 q=0.88 seg=0.51 total=0.74 File:Palm tree 11.jpg
-[  451s]    [white/full] skipped: grey or empty cut sat=0.00 File:2010-06-18 14-10-04 Israel Masada JH (52770389058).jpg
-[  455s]    [white/raw] clip=0.88 cut=0.00 q=0.73 seg=0.01 total=0.34 File:2010-06-18 14-10-04 Israel Masada JH (52770389058).jpg
-[  459s]    [white/crop] clip=0.88 cut=0.62 q=0.86 seg=0.72 total=0.78 File:2010-06-18 14-10-04 Israel Masada JH (52770389058).jpg
-[  469s]    [png/full] clip=0.85 cut=0.87 q=1.00 seg=0.84 total=0.95 File:খেজুর গাছ, কৃষি বিশ্ববিদ্যালয় কলেজ, ময়মনসিংহ.png
-[  477s]    -> File:খেজুর গাছ, কৃষি বিশ্ববিদ্যালয় কলেজ, ময়মনসিংহ.png (CC BY 4.0, Adib Hossain)
-[  477s] [plant] magnolia — southern magnolia tree
-[  490s]    candidates: {'png': 15, 'white': 12, 'habit': 36, 'ov': 8} (+pick 0)
-[  593s]    cand failed File:Magnolia wielokwiatowa.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Magnolia_wielokwiatowa.png/1200px-Magnolia_wielokwiatowa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  603s]    [white/full] clip=1.00 cut=0.02 q=0.10 seg=0.03 total=0.24 File:Magnolia grandiflora 48317805.jpg
-[  608s]    [white/crop] clip=1.00 cut=0.00 q=0.10 seg=0.03 total=0.24 File:Magnolia grandiflora 48317805.jpg
-[  616s]    [habit/full] clip=0.99 cut=0.27 q=0.98 seg=0.24 total=0.53 File:Sunstar between the branches of a southern magnolia (Magnol
-[  624s]    [habit/full] clip=0.99 cut=1.00 q=0.97 seg=0.49 total=0.86 File:Magnolia grandiflora "Sempreverde".jpg
-[  629s]    [png/full] skipped: grey or empty cut sat=0.00 File:Magnolia Catajo 002.png
-[  637s]    [png/full] clip=0.98 cut=0.44 q=1.00 seg=0.32 total=0.67 File:Magnolia Catajo 005.png
-[  641s]    [png/full] skipped: grey or empty cut sat=0.00 File:Magnolia Catajo 004.png
-[  652s]    [png/full] clip=0.97 cut=0.00 q=0.10 seg=0.05 total=0.26 File:Magnolia Catajo 001.png
-[  656s]    [png/crop] clip=0.97 cut=0.59 q=1.00 seg=0.61 total=0.80 File:Magnolia Catajo 001.png
-[  668s]    [ov/full] clip=0.93 cut=0.00 q=0.10 seg=0.01 total=0.18 Openverse/flickr: 190 Magnolia Grandiflora, 'Exmouth', AKA South
-[  670s]    -> File:Magnolia grandiflora "Sempreverde".jpg (CC BY-SA 4.0, Al*from*Lig)
-[  670s] [plant] boxwood — boxwood shrub
-[  683s]    candidates: {'png': 2, 'white': 15, 'habit': 39, 'ov': 10} (+pick 0)
-[  782s]    cand failed File:Buxus sempervirens bush.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Buxus_sempervirens_bush.jpg/1024px-Buxus_sempervirens_bush.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  790s]    [ov/full] clip=0.99 cut=0.13 q=0.75 seg=0.70 total=0.54 Openverse/flickr: Buxus 'Winter Gem' 2/2022 Little Leaf Boxwood 
-[  795s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Buxus 'Green Mountain' 11/2021 Boxwood-
-[  803s]    [habit/full] clip=0.99 cut=0.99 q=1.00 seg=0.92 total=0.97 File:Buxus sempervirens topiary at RHS Garden Hyde Hall, Essex, 
-[  813s]    [habit/full] clip=0.99 cut=0.88 q=0.45 seg=0.27 total=0.66 File:Buxus x 'Green Mountain' (23292335340).jpg
-[  818s]    [habit/crop] clip=0.99 cut=0.02 q=0.10 seg=0.03 total=0.20 File:Buxus x 'Green Mountain' (23292335340).jpg
-[  828s]    [ov/full] clip=0.98 cut=0.00 q=0.10 seg=0.04 total=0.20 Openverse/flickr: Buxus 'Green Mountain' WW36 Boxwood E4
-[  832s]    [ov/raw] clip=0.98 cut=0.20 q=0.10 seg=0.04 total=0.27 Openverse/flickr: Buxus 'Green Mountain' WW36 Boxwood E4
-[  837s]    [ov/crop] clip=0.98 cut=0.00 q=0.40 seg=0.01 total=0.25 Openverse/flickr: Buxus 'Green Mountain' WW36 Boxwood E4
-[  849s]    cand failed File:Buxus.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Buxus.png/506px-Buxus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  857s]    [white/full] clip=0.98 cut=0.81 q=1.00 seg=0.67 total=0.88 File:Jardin d'Embarthe 02.JPG
-[  862s]    [ov/full] skipped: grey or empty cut sat=0.11 Openverse/flickr: Buxus 'Green Beauty' 3/2022 Boxwood F4-
-[  867s]    [ov/crop] clip=0.98 cut=0.20 q=0.45 seg=0.15 total=0.37 Openverse/flickr: Buxus 'Green Beauty' 3/2022 Boxwood F4-
-[  878s]    [ov/full] clip=0.65 cut=0.67 q=1.00 seg=0.39 total=0.66 Openverse/flickr: Crispy boxwood foliage after a freeze
-[  880s]    -> File:Buxus sempervirens topiary at RHS Garden Hyde Hall, Essex, England.jpg (CC BY-SA 4.0, Acabashi)
-[  880s] [plant] strelitzia — bird of paradise plant
-[  892s]    candidates: {'png': 4, 'white': 3, 'habit': 32, 'ov': 13} (+pick 0)
-[  975s]    cand failed File:Bird of paradise plant care infographic - 55197965997.p 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Bird_of_paradise_plant_care_infographic_-_55197965997.png/1000px-Bird_of_paradise_plant_care_infographic_-_55197965997.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  984s]    [habit/full] clip=0.91 cut=0.97 q=0.96 seg=0.62 total=0.87 File:Madeira. Bird of paradise plant. (51859569461).jpg
-[  988s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Bird of Paradise plant, ca.1920 (CHS-5397).jpg
-[  998s]    [ov/full] clip=0.81 cut=0.07 q=0.75 seg=0.41 total=0.41 Openverse/flickr: Caesalpinia pulcherrima. Mexican Bird of Parad
-[ 1002s]    [ov/crop] clip=0.81 cut=0.89 q=1.00 seg=0.42 total=0.78 Openverse/flickr: Caesalpinia pulcherrima. Mexican Bird of Parad
-[ 1011s]    [habit/full] clip=0.77 cut=0.87 q=0.40 seg=0.73 total=0.72 File:Bird of Paradise Plant.jpg
-[ 1019s]    [habit/full] clip=0.64 cut=0.63 q=0.44 seg=0.18 total=0.48 File:Caesalpinia gilliesii Mexican bird of paradise plant (48593
-[ 1024s]    -> File:Madeira. Bird of paradise plant. (51859569461).jpg (Public domain, Anne and David from Kent, England UK)
-[ 1024s] [plant] lilium — lily plant with flowers
-[ 1036s]    candidates: {'png': 23, 'white': 27, 'habit': 13, 'ov': 15} (+pick 0)
-[ 1149s]    [white/full] clip=0.99 cut=0.87 q=0.10 seg=0.01 total=0.56 File:Lilium Rosemary North - Flickr - peganum (4).jpg
-[ 1154s]    [white/raw] clip=0.99 cut=0.71 q=0.10 seg=0.01 total=0.50 File:Lilium Rosemary North - Flickr - peganum (4).jpg
-[ 1158s]    [white/crop] clip=0.99 cut=0.00 q=0.75 seg=0.14 total=0.39 File:Lilium Rosemary North - Flickr - peganum (4).jpg
-[ 1170s]    [white/full] clip=0.99 cut=0.94 q=0.10 seg=0.00 total=0.58 File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51272765
-[ 1174s]    [white/raw] clip=0.99 cut=0.85 q=0.10 seg=0.00 total=0.55 File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51272765
-[ 1174s]    [white/crop] skipped: grey or empty cut sat=0.07 File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (5127
-[ 1178s]    [white/full] skipped: grey or empty cut sat=0.12 File:The best homes in America plant my flowers, why not you
-[ 1186s]    [ov/full] clip=0.96 cut=0.54 q=1.00 seg=0.46 total=0.68 Openverse/flickr: Lilium 'Matrix', 2017
-[ 1196s]    [white/full] clip=0.95 cut=0.75 q=1.00 seg=0.81 total=0.89 File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51273492
-[ 1204s]    [white/full] clip=0.91 cut=0.69 q=1.00 seg=0.82 total=0.86 File:Lilium 'Matrix' 6 2021 Asiatic Hybrid Lily- (51269087210).j
-[ 1212s]    [white/full] clip=0.89 cut=0.67 q=1.00 seg=0.86 total=0.86 File:Lilium 'Matrix' 6 2021 Asiatic Hybrid Lily- (51269087530).j
-[ 1223s]    [white/full] clip=0.85 cut=0.93 q=0.10 seg=0.20 total=0.61 File:2018-06-18 (100) Mixed flowers at Bichlhäusl in Frankenfels
-[ 1228s]    [white/crop] clip=0.85 cut=0.00 q=0.10 seg=0.02 total=0.21 File:2018-06-18 (100) Mixed flowers at Bichlhäusl in Frankenfels
-[ 1231s]    [ov/full] skipped: grey or empty cut sat=0.10 Openverse/flickr: Tel Aviv, 2022
-[ 1241s]    [ov/full] clip=0.68 cut=0.09 q=0.10 seg=0.25 total=0.23 Openverse/flickr: Flowers in Keukenhof Gardens, the Netherlands
-[ 1246s]    [ov/crop] clip=0.68 cut=0.02 q=0.40 seg=0.08 total=0.22 Openverse/flickr: Flowers in Keukenhof Gardens, the Netherlands
-[ 1249s]    -> File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51273492409).jpg (CC BY-SA 2.0, F. D. Richards from Clinton, MI)
-[ 1250s] [plant] pennisetum — fountain grass plant
-[ 1261s]    candidates: {'png': 10, 'white': 0, 'habit': 30, 'ov': 11} (+pick 0)
-[ 1336s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pennisetum alopecuroides 'Hameln' 8/2021 F
-[ 1341s]    [ov/crop] clip=0.96 cut=0.07 q=0.10 seg=0.02 total=0.22 Openverse/flickr: Pennisetum alopecuroides 'Hameln' 8/2021 Fount
-[ 1346s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pennisetum alopecuroides 'Hameln' WW45 Fou
-[ 1354s]    [ov/full] clip=0.87 cut=0.83 q=1.00 seg=0.41 total=0.77 Openverse/flickr: Cenchrus setaceus plant NC1
-[ 1358s]    [habit/full] skipped: grey or empty cut sat=0.06 File:Pennisetum setaceum Rubrum-1-Semmozhi Poonga-coimbatore
-[ 1367s]    [habit/full] clip=0.57 cut=0.45 q=0.10 seg=0.03 total=0.30 File:Pennisetum setaceum kz1.jpg
-[ 1379s]    cand failed File:Pennisetum setaceum Rubrum 0zz.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pennisetum_setaceum_Rubrum_0zz.jpg/1000px-Pennisetum_setaceum_Rubrum_0zz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1389s]    [ov/full] clip=0.49 cut=0.03 q=0.10 seg=0.03 total=0.12 Openverse/flickr: Pennisetum alopecuroides 'Jambalaya' WW43 Foun
-[ 1393s]    [ov/crop] clip=0.49 cut=0.47 q=0.10 seg=0.06 total=0.30 Openverse/flickr: Pennisetum alopecuroides 'Jambalaya' WW43 Foun
-[ 1402s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Cenchrus setaceus plant NC4
-[ 1407s]    [ov/crop] clip=0.37 cut=0.00 q=0.10 seg=0.02 total=0.09 Openverse/flickr: Cenchrus setaceus plant NC4
-[ 1411s]    -> Openverse/flickr: Cenchrus setaceus plant NC1 (CC BY 2.0, Macleay Grass Man)
-[ 1411s] [plant] bench — wooden garden bench
-[ 1417s]    candidates: {'png': 5, 'white': 0, 'habit': 39, 'ov': 11} (+pick 0)
-[ 1499s]    [habit/full] clip=1.00 cut=0.99 q=1.00 seg=0.76 total=0.94 File:Bredevoort (NL), Parkbank -- 2016 -- 1398.jpg
-[ 1511s]    cand failed File:Photo for advert.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Photo_for_advert.png/962px-Photo_for_advert.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1519s]    [habit/full] clip=1.00 cut=0.00 q=0.40 seg=0.32 total=0.33 File:Benches at Oakes Garden Theatre, Niagara Falls, Canada.jpg
-[ 1523s]    [habit/crop] clip=1.00 cut=0.53 q=1.00 seg=0.87 total=0.79 File:Benches at Oakes Garden Theatre, Niagara Falls, Canada.jpg
-[ 1530s]    [habit/full] clip=0.99 cut=0.96 q=0.75 seg=0.88 total=0.90 File:Garden wooden bench Heyrons High Easter Essex 01.jpg
-[ 1536s]    [habit/full] clip=0.99 cut=1.00 q=1.00 seg=0.87 total=0.97 File:Wooden bench in Copped Hall Kitchen Garden, Epping, Essex, 
-[ 1543s]    [habit/full] clip=0.99 cut=1.00 q=1.00 seg=0.85 total=0.96 File:Bank in Engelse tuin. Locatie, Tuinen Mien Ruys.jpg
-[ 1552s]    [png/full] clip=0.97 cut=1.00 q=0.40 seg=0.79 total=0.88 File:View up Frank’s Lane, Tamerton Foliot.png
-[ 1560s]    [png/full] clip=0.96 cut=1.00 q=0.40 seg=0.79 total=0.88 File:View half way up Frank’s Lane,Tamerton Foliot.png
-[ 1568s]    [ov/full] clip=0.99 cut=0.00 q=0.40 seg=0.59 total=0.40 Openverse/flickr: Under the Cedar Tree
-[ 1572s]    [ov/crop] clip=0.99 cut=0.99 q=1.00 seg=0.90 total=0.97 Openverse/flickr: Under the Cedar Tree
-[ 1578s]    [ov/full] clip=0.98 cut=0.96 q=0.75 seg=0.88 total=0.90 Openverse/flickr: Garden wooden bench Heyrons High Easter Essex 
-[ 1585s]    [ov/full] clip=0.98 cut=1.00 q=0.75 seg=0.72 total=0.88 Openverse/flickr: Rackets court wooden bench in Copped Hall Gard
-[ 1586s]    -> Openverse/flickr: Under the Cedar Tree (CC BY 2.0, CapCase)
+[    6s] [clip] ViT-L-14 laion2b_s32b_b82k
+[    6s] [clip] model ready
+[    6s] [plants] to process: ['orange', 'magnolia', 'wisteria', 'vine']
+[    6s] [plant] orange — orange tree
+[    6s]    pinned only: ['File:Citrus-sinensis-fruto.jpg']
+[   10s] [clipseg] model ready
+[   48s] [rembg] model isnet-general-use
+[   53s]    [pick/full] clip=5.99 cut=0.90 q=0.75 seg=0.63 total=10.82 File:Citrus-sinensis-fruto.jpg
+[   55s]    -> File:Citrus-sinensis-fruto.jpg (CC BY-SA 2.5 es, Luis Fernández García)
+[   55s] [plant] magnolia — southern magnolia tree
+[   55s]    pinned only: ['File:Magnolia Catajo 001.png']
+[   65s]    [pick/full] clip=6.00 cut=0.00 q=0.10 seg=0.05 total=10.20 File:Magnolia Catajo 001.png
+[   68s]    [pick/crop] clip=6.00 cut=0.59 q=1.00 seg=0.61 total=10.75 File:Magnolia Catajo 001.png
+[   71s]    -> File:Magnolia Catajo 001.png (CC BY-SA 4.0, Pampuco)
+[   71s] [plant] wisteria — wisteria tree with purple flowers
+[   83s]    avoid filter removed 23
+[   83s]    candidates: {'png': 7, 'white': 3, 'habit': 33, 'ov': 15} (+pick 0)
+[  131s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Wisteria on oak.jpg
+[  131s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Wisteria on oak.jpg
+[  136s]    [habit/full] clip=0.94 cut=0.00 q=0.10 seg=0.00 total=0.18 File:Wisteria tree 01.jpg
+[  140s]    [habit/raw] clip=0.94 cut=0.00 q=0.10 seg=0.00 total=0.18 File:Wisteria tree 01.jpg
+[  146s]    [ov/full] clip=0.93 cut=0.97 q=1.00 seg=0.43 total=0.83 Openverse/flickr: Wisteria and Judas Tree
+[  149s]    [ov/crop] clip=0.93 cut=0.11 q=0.75 seg=0.26 total=0.42 Openverse/flickr: Wisteria and Judas Tree
+[  153s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Wisteria tree 1 2022-03-30.jpeg
+[  153s]    [habit/raw] skipped: grey or empty cut sat=0.10 File:Wisteria tree 1 2022-03-30.jpeg
+[  157s]    [habit/crop] clip=0.92 cut=0.00 q=0.40 seg=0.08 total=0.26 File:Wisteria tree 1 2022-03-30.jpeg
+[  163s]    [habit/full] clip=0.91 cut=0.04 q=0.40 seg=0.48 total=0.37 File:Wisteria sinensis (Chinese wisteria).jpg
+[  167s]    [habit/raw] clip=0.91 cut=0.31 q=1.00 seg=0.14 total=0.51 File:Wisteria sinensis (Chinese wisteria).jpg
+[  167s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Wisteria sinensis (Chinese wisteria).jpg
+[  173s]    [habit/full] clip=0.91 cut=0.00 q=0.10 seg=0.01 total=0.18 File:Yuya no Naga Fuji, a wisteria tree a natural monument of Ja
+[  177s]    [habit/raw] clip=0.91 cut=0.00 q=0.45 seg=0.01 total=0.25 File:Yuya no Naga Fuji, a wisteria tree a natural monument of Ja
+[  180s]    [habit/crop] clip=0.91 cut=0.00 q=0.10 seg=0.02 total=0.18 File:Yuya no Naga Fuji, a wisteria tree a natural monument of Ja
+[  183s]    [png/full] skipped: grey or empty cut sat=0.00 File:Wisteria sinensis (Sims 1819) (Fabales Fabaceæ Faboideæ
+[  189s]    [ov/full] clip=0.63 cut=0.00 q=0.10 seg=0.07 total=0.14 Openverse/flickr: Tree Wisteria by Elena Ortiz
+[  192s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Cottage in Eynsford
+[  196s]    [ov/raw] clip=0.58 cut=0.00 q=0.10 seg=0.00 total=0.12 Openverse/flickr: Cottage in Eynsford
+[  199s]    [ov/crop] clip=0.58 cut=0.00 q=0.40 seg=0.07 total=0.20 Openverse/flickr: Cottage in Eynsford
+[  207s]    [ov/full] clip=0.50 cut=0.00 q=0.10 seg=0.07 total=0.12 Openverse/flickr: Wisteria at Hidcote
+[  210s]    [ov/raw] clip=0.50 cut=0.00 q=0.10 seg=0.06 total=0.12 Openverse/flickr: Wisteria at Hidcote
+[  213s]    [ov/crop] clip=0.50 cut=0.02 q=0.40 seg=0.05 total=0.19 Openverse/flickr: Wisteria at Hidcote
+[  215s]    -> Openverse/flickr: Wisteria and Judas Tree (CC BY 2.0, muffinn)
+[  215s] [plant] vine — grapevine plant
+[  215s]    pinned only: ['File:Young grapevine leaves, tendrils and flowers ']
+[  224s]    [pick/full] clip=5.99 cut=0.90 q=1.00 seg=0.53 total=10.85 File:Young grapevine leaves, tendrils and flowers 1.jpg
+[  226s]    -> File:Young grapevine leaves, tendrils and flowers 1.jpg (CC0, W.carter)
 
-[   28s] [clip] ViT-L-14 laion2b_s32b_b82k
-[   28s] [clip] model ready
-[   28s] [plants] to process: ['orange', 'canary_palm', 'melia', 'photinia', 'agapanthus', 'chrysanthemum', 'papyrus', 'boulder']
-[   28s] [plant] orange — orange tree
-[   33s]    candidates: {'png': 21, 'white': 22, 'habit': 21, 'ov': 24} (+pick 0)
-[   48s]    thumb failed Openverse/stocksnap: Orange Tree 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/FTNEU4F1JY.jpg
-[  141s] [clipseg] model ready
-[  182s] [rembg] model isnet-general-use
-[  189s]    [ov/full] clip=1.00 cut=0.00 q=0.10 seg=0.02 total=0.19 Openverse/flickr: LEGO Orange Tree
-[  193s]    [ov/crop] clip=1.00 cut=0.12 q=0.40 seg=0.02 total=0.30 Openverse/flickr: LEGO Orange Tree
-[  200s]    [png/full] clip=0.99 cut=0.91 q=1.00 seg=0.80 total=0.98 File:Citrus Sinensis and ×Paradisi (cropped).png
-[  208s]    [png/full] clip=0.99 cut=0.65 q=1.00 seg=0.78 total=0.87 File:Citrus Sinensis and ×Paradisi.png
-[  211s]    [ov/full] skipped: grey or empty cut sat=0.10 Openverse/flickr: Snow on Orange Tree, Southern California 2
-[  219s]    [habit/full] clip=0.99 cut=0.00 q=0.40 seg=0.04 total=0.26 File:The Orange Tree pub and garden, Totteridge - geograph.org.u
-[  223s]    [habit/raw] clip=0.99 cut=0.99 q=1.00 seg=0.02 total=0.75 File:The Orange Tree pub and garden, Totteridge - geograph.org.u
-[  230s]    [habit/full] clip=0.98 cut=0.90 q=0.75 seg=0.63 total=0.82 File:Citrus-sinensis-fruto.jpg
-[  233s]    [png/full] skipped: grey or empty cut sat=0.00 File:Citrus sinensis - -1- - Orange tree in Southern France.
-[  240s]    [png/full] clip=0.98 cut=0.04 q=0.10 seg=0.02 total=0.27 File:Citrus sinensis - -3- - Orange tree (cropped).png
-[  249s]    [ov/full] clip=0.97 cut=0.00 q=0.03 seg=0.02 total=0.18 Openverse/flickr: 20220224 19 Orange tree, Georgia Coastal Botan
-[  249s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: 20220224 19 Orange tree, Georgia Coastal B
-[  256s]    [ov/full] clip=0.96 cut=0.10 q=1.00 seg=0.67 total=0.57 Openverse/flickr: Sida rhombifolia plant9
-[  262s]    -> File:Citrus Sinensis and ×Paradisi (cropped).png (CC BY-SA 3.0, Pdreijnders)
-[  262s] [plant] canary_palm — canary island date palm tree
-[  274s]    candidates: {'png': 4, 'white': 7, 'habit': 32, 'ov': 1} (+pick 0)
-[  335s]    cand failed File:La Palmera del Parque.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/La_Palmera_del_Parque.png/753px-La_Palmera_del_Parque.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  343s]    [white/crop] clip=0.96 cut=0.02 q=0.75 seg=0.18 total=0.41 File:Phoenix canariensis - Canary Island Date Palms at South Coa
-[  352s]    [habit/full] clip=0.91 cut=0.95 q=0.75 seg=0.48 total=0.79 File:Phoenix canariensis 003.jpg
-[  356s]    [habit/crop] clip=0.91 cut=0.95 q=1.00 seg=0.43 total=0.82 File:Phoenix canariensis 003.jpg
-[  360s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Phoenix canariensis kz04.jpg
-[  360s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Phoenix canariensis kz04.jpg
-[  364s]    [habit/crop] clip=0.88 cut=0.00 q=0.40 seg=0.06 total=0.24 File:Phoenix canariensis kz04.jpg
-[  371s]    [habit/full] clip=0.88 cut=0.94 q=1.00 seg=0.88 total=0.93 File:Phoenix canariensis kz05 (cropped).jpg
-[  380s]    [habit/full] clip=0.85 cut=0.69 q=0.45 seg=0.48 total=0.61 File:Haria - Phoenix canariensis 01.jpg
-[  384s]    [habit/crop] clip=0.85 cut=0.97 q=1.00 seg=0.73 total=0.89 File:Haria - Phoenix canariensis 01.jpg
-[  389s]    [white/full] skipped: grey or empty cut sat=0.00 File:Bird protection B.jpg
-[  392s]    [white/crop] clip=0.66 cut=0.71 q=0.96 seg=0.57 total=0.76 File:Bird protection B.jpg
-[  401s]    [ov/full] clip=0.38 cut=0.46 q=0.22 seg=0.26 total=0.35 Openverse/flickr: 224 Phoenix Canariensis, AKA Canary Island Dat
-[  405s]    [ov/crop] clip=0.38 cut=0.82 q=0.65 seg=0.84 total=0.71 Openverse/flickr: 224 Phoenix Canariensis, AKA Canary Island Dat
-[  409s]    -> File:Phoenix canariensis kz05 (cropped).jpg (CC BY-SA 4.0, Krzysztof Ziarnek, Kenraiz)
-[  409s] [plant] melia — chinaberry tree
-[  420s]    candidates: {'png': 17, 'white': 3, 'habit': 31, 'ov': 1} (+pick 0)
-[  485s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Pond of Kuruwapari Chaudharitol- Inaruwa, Kosi Municipa
-[  485s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Pond of Kuruwapari Chaudharitol- Inaruwa, Kosi Municipa
-[  494s]    [habit/full] clip=0.99 cut=1.00 q=0.75 seg=0.42 total=0.80 File:Melia azedarach during winter season, Burj Bhalaike.jpg
-[  498s]    [habit/crop] clip=0.99 cut=0.99 q=1.00 seg=0.40 total=0.85 File:Melia azedarach during winter season, Burj Bhalaike.jpg
-[  506s]    [habit/full] clip=0.99 cut=0.93 q=0.10 seg=0.33 total=0.62 File:Melia azedarach 01322.jpg
-[  510s]    [habit/crop] clip=0.99 cut=0.96 q=0.45 seg=0.27 total=0.69 File:Melia azedarach 01322.jpg
-[  515s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-090520-8212-Melia azedarach-flowering habit-Keoke
-[  519s]    [habit/crop] clip=0.99 cut=0.57 q=1.00 seg=0.56 total=0.73 File:Starr-090520-8212-Melia azedarach-flowering habit-Keokea-Ma
-[  526s]    [habit/full] clip=0.99 cut=0.00 q=0.09 seg=0.04 total=0.19 File:Melia azedarach with fruits-Jerusalem.jpg
-[  535s]    [habit/full] clip=0.99 cut=0.81 q=1.00 seg=0.62 total=0.83 File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg
-[  539s]    [habit/crop] clip=0.99 cut=0.91 q=1.00 seg=0.61 total=0.87 File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg
-[  543s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: starr-240323-0449-Melia_azedarach-erosion_
-[  543s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: starr-240323-0449-Melia_azedarach-erosion_
-[  548s]    -> File:Melia azedarach - Bead-tree, Adana 2016-11-12 01-1.jpg (CC BY-SA 4.0, Zeynel Cebeci)
-[  548s] [plant] photinia — photinia red robin shrub
-[  559s]    candidates: {'png': 0, 'white': 0, 'habit': 34, 'ov': 0} (+pick 0)
-[  600s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Photinia fraseri A.jpg
-[  600s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Photinia fraseri A.jpg
-[  605s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Kelvedon Hall wall arch with Photinia x fraseri Kelvedo
-[  609s]    [habit/raw] clip=0.92 cut=0.00 q=0.40 seg=0.00 total=0.24 File:Kelvedon Hall wall arch with Photinia x fraseri Kelvedon Ha
-[  609s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Kelvedon Hall wall arch with Photinia x fraseri Kelvedo
-[  616s]    [habit/full] clip=0.90 cut=0.84 q=1.00 seg=0.60 total=0.82 File:Photinia × fraseri - 28 March 2026.jpg
-[  619s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Photinia fraseri 'Red Robin'.jpg
-[  624s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Abbess Roding Essex England - Photinia × fraseri.jpg
-[  627s]    [habit/crop] clip=0.81 cut=0.00 q=0.10 seg=0.03 total=0.17 File:Abbess Roding Essex England - Photinia × fraseri.jpg
-[  636s]    [habit/full] clip=0.80 cut=0.87 q=0.10 seg=0.12 total=0.52 File:Red Tip Photinia Photinia × fraseri Waterperry Gardens Oxfo
-[  640s]    [habit/crop] clip=0.80 cut=0.77 q=0.10 seg=0.11 total=0.48 File:Red Tip Photinia Photinia × fraseri Waterperry Gardens Oxfo
-[  645s]    -> File:Photinia × fraseri - 28 March 2026.jpg (CC0, Aethonatic)
-[  645s] [plant] agapanthus — agapanthus plant with blue flowers
-[  657s]    candidates: {'png': 2, 'white': 6, 'habit': 43, 'ov': 2} (+pick 0)
-[  726s]    [habit/full] clip=0.94 cut=0.56 q=0.75 seg=0.38 total=0.62 File:Agapanthus africanus (4).JPG
-[  730s]    [habit/raw] clip=0.94 cut=0.92 q=0.80 seg=0.22 total=0.72 File:Agapanthus africanus (4).JPG
-[  734s]    [habit/crop] clip=0.94 cut=0.86 q=0.10 seg=0.16 total=0.55 File:Agapanthus africanus (4).JPG
-[  743s]    [habit/full] clip=0.83 cut=0.65 q=0.75 seg=0.61 total=0.69 File:Agapanthus africanus (3).JPG
-[  747s]    [habit/crop] clip=0.83 cut=0.69 q=1.00 seg=0.60 total=0.75 File:Agapanthus africanus (3).JPG
-[  754s]    [habit/full] clip=0.81 cut=0.77 q=1.00 seg=0.71 total=0.81 File:Starr-160906-5177-Agapanthus praecox subsp orientalis-flowe
-[  762s]    [habit/full] clip=0.80 cut=0.79 q=1.00 seg=0.10 total=0.66 File:Agapanthus in the Walled Garden of Goodnestone Park Kent En
-[  762s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Agapanthus in the Walled Garden of Goodnestone Park Ken
-[  779s]    [habit/full] clip=0.77 cut=0.65 q=1.00 seg=0.84 total=0.79 File:Blue agapanthus.jpg
-[  786s]    [habit/full] clip=0.72 cut=0.86 q=1.00 seg=0.72 total=0.83 File:Agapanthus africanus kz01.jpg
-[  798s]    cand failed File:Dreer's wholesale price list autumn edition September t 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Dreer%27s_wholesale_price_list_autumn_edition_September_to_December_1900_%2816418950016%29.jpg/1224px-Dreer%27s_wholesale_price_list_autumn_edition_September_to_December_1900_%2816418950016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  805s]    [ov/full] clip=0.36 cut=0.63 q=1.00 seg=0.88 total=0.72 Openverse/rawpixel: untitled
-[  809s]    -> File:Agapanthus africanus kz01.jpg (CC BY-SA 4.0, Krzysztof Ziarnek, Kenraiz)
-[  809s] [plant] chrysanthemum — chrysanthemum plant
-[  822s]    candidates: {'png': 13, 'white': 8, 'habit': 39, 'ov': 11} (+pick 0)
-[  823s]    thumb failed File:Mum Shirl.png cannot identify image file <_io.BytesIO object at 0x752063317060>
-[  910s]    [white/full] clip=1.00 cut=0.88 q=0.75 seg=0.64 total=0.85 File:Chrysanthemum - September 2022 - Sarah Stierch.jpg
-[  915s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/rawpixel: Mum Varieties for Sale
-[  919s]    [ov/raw] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 Openverse/rawpixel: Mum Varieties for Sale
-[  926s]    [white/full] clip=0.98 cut=0.76 q=1.00 seg=0.94 total=0.93 File:Pink chrysanthemum 'Mei-Kyo' in Övre Tuntorp.jpg
-[  934s]    [ov/full] clip=0.98 cut=0.16 q=0.10 seg=0.10 total=0.27 Openverse/flickr: Chrysanthemum 'Ruby Mound' 10/2021 Mum-
-[  938s]    [ov/crop] clip=0.98 cut=0.44 q=0.07 seg=0.06 total=0.36 Openverse/flickr: Chrysanthemum 'Ruby Mound' 10/2021 Mum-
-[  946s]    [habit/full] clip=0.97 cut=0.43 q=0.75 seg=0.19 total=0.53 File:Chrysanthemum frutescense-1-asambur-yercaud-salem-India.jpg
-[  955s]    [habit/full] clip=0.96 cut=0.68 q=0.40 seg=0.08 total=0.52 File:Chrysanthemum × morifolium 05.jpg
-[  955s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Chrysanthemum × morifolium 05.jpg
-[  967s]    cand failed File:Chrysanthemumxmorifolium27RA.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Chrysanthemumxmorifolium27RA.jpg/1129px-Chrysanthemumxmorifolium27RA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  970s]    [white/full] skipped: grey or empty cut sat=0.07 File:Chrysanthemum × morifolium Dompierre 1.jpg
-[  977s]    [ov/full] clip=0.58 cut=0.28 q=0.94 seg=0.44 total=0.50 Openverse/flickr: Chrysanthemum koreana 'Mei Kyo' 11/2021 Mum-
-[  984s]    [ov/full] clip=0.57 cut=0.01 q=0.45 seg=0.16 total=0.23 Openverse/flickr: 20221103_Terrasse_001
-[  991s]    [ov/full] clip=0.54 cut=0.60 q=0.96 seg=0.50 total=0.64 Openverse/flickr: Young Chrysanthemum Poolside
-[  994s]    -> File:Pink chrysanthemum 'Mei-Kyo' in Övre Tuntorp.jpg (CC BY-SA 4.0, W.carter)
-[  994s] [plant] papyrus — papyrus plant
-[ 1007s]    candidates: {'png': 12, 'white': 5, 'habit': 40, 'ov': 13} (+pick 0)
-[ 1095s]    [habit/full] clip=1.00 cut=0.88 q=0.10 seg=0.03 total=0.53 File:Cyperus papyrus (plant)-Quito Botanical gardens-Ecuador.jpg
-[ 1102s]    [habit/full] clip=1.00 cut=0.30 q=0.06 seg=0.02 total=0.30 File:Riserva Fiume Ciane-Saline 2024 h –papyrus.jpg
-[ 1107s]    [white/full] skipped: grey or empty cut sat=0.00 File:Big Sun Container 2011 - August (6579451419).jpg
-[ 1111s]    [white/crop] clip=1.00 cut=0.90 q=0.10 seg=0.05 total=0.58 File:Big Sun Container 2011 - August (6579451419).jpg
-[ 1114s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-090623-1585-Cyperus papyrus-flowering habit-Kaele
-[ 1123s]    [habit/full] clip=0.99 cut=0.99 q=0.40 seg=0.09 total=0.65 File:Kew.gardens.papyrus.plant.arp.jpg
-[ 1127s]    [habit/crop] clip=0.99 cut=0.99 q=0.75 seg=0.09 total=0.72 File:Kew.gardens.papyrus.plant.arp.jpg
-[ 1139s]    cand failed File:Papiro alla Fonte del Ciane.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Papiro_alla_Fonte_del_Ciane.png/854px-Papiro_alla_Fonte_del_Ciane.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1151s]    cand failed File:Painted tomb walls from Thutmose III’s tomb.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Painted_tomb_walls_from_Thutmose_III%E2%80%99s_tomb.jpg/1248px-Painted_tomb_walls_from_Thutmose_III%E2%80%99s_tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1154s]    [png/full] skipped: grey or empty cut sat=0.00 File:C+B-Papyrus-Plant.PNG
-[ 1167s]    [ov/full] clip=0.94 cut=0.47 q=0.10 seg=0.07 total=0.38 Openverse/flickr: 2020-03-12_16-48-36_Costa_Rica_-_San_Gerardo_K
-[ 1167s]    !! no usable photo for papyrus
-[ 1167s] [plant] boulder — large boulder rock
-[ 1174s]    candidates: {'png': 13, 'white': 17, 'habit': 36, 'ov': 0} (+pick 0)
-[ 1247s]    [white/full] clip=1.00 cut=1.00 q=1.00 seg=0.77 total=0.98 File:Moeraki boulder. (25815906284).jpg
-[ 1252s]    [habit/full] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Cote Granite Rose pano.jpg
-[ 1258s]    [habit/full] clip=0.99 cut=1.00 q=0.75 seg=0.95 total=0.94 File:Isolated boulder amongst the spruce trees - geograph.org.uk
-[ 1264s]    [white/full] clip=0.99 cut=1.00 q=1.00 seg=0.91 total=1.02 File:Moeraki Boulder.(A concretion) (50802479701).jpg
-[ 1270s]    [habit/full] clip=0.99 cut=1.00 q=1.00 seg=0.98 total=0.99 File:Granite boulder beside Argyll and Sutherland Highlanders Wa
-[ 1275s]    [habit/full] clip=0.99 cut=0.99 q=1.00 seg=0.91 total=0.98 File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-2
-[ 1281s]    [white/full] clip=0.99 cut=0.49 q=0.75 seg=0.92 total=0.78 File:Rock group on the beach. (9420750176).jpg
-[ 1287s]    [png/full] clip=0.99 cut=1.00 q=0.75 seg=0.96 total=1.00 File:Isola del Giglio boulder.png
-[ 1288s]    -> File:Moeraki Boulder.(A concretion) (50802479701).jpg (CC0, Bernard Spragg. NZ from Christchurch, New Zealand)
+[    6s] [clip] ViT-L-14 laion2b_s32b_b82k
+[    6s] [clip] model ready
+[    6s] [plants] to process: ['lemon', 'melia', 'ivy', 'lamp_post']
+[    6s] [plant] lemon — lemon tree
+[    6s]    pinned only: ['File:Citronnier-2025.jpg']
+[   11s] [clipseg] model ready
+[   53s] [rembg] model isnet-general-use
+[   58s]    [pick/full] clip=5.98 cut=0.99 q=0.82 seg=0.54 total=10.85 File:Citronnier-2025.jpg
+[   65s]    -> File:Citronnier-2025.jpg (CC BY-SA 4.0, Cheikh cherif)
+[   65s] [plant] melia — chinaberry tree
+[   65s]    pinned only: ['File:Starr-090520-8212-Melia azedarach-flowering h']
+[   73s]    [pick/full] skipped: grey or empty cut sat=0.00 File:Starr-090520-8212-Melia azedarach-flowering habit-Keoke
+[   77s]    [pick/crop] clip=6.00 cut=0.57 q=1.00 seg=0.56 total=10.73 File:Starr-090520-8212-Melia azedarach-flowering habit-Keokea-Ma
+[   79s]    -> File:Starr-090520-8212-Melia azedarach-flowering habit-Keokea-Maui (24838062652).jpg (CC BY 3.0 us, Forest and Kim Starr)
+[   79s] [plant] ivy — ivy plant
+[   91s]    avoid filter removed 1
+[   91s]    candidates: {'png': 17, 'white': 25, 'habit': 19, 'ov': 16} (+pick 0)
+[  107s]    thumb failed Openverse/stocksnap: House Flower 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/8PWC0BDZAF.jpg
+[  200s]    [white/full] clip=0.99 cut=0.88 q=0.10 seg=0.00 total=0.56 File:Pousse de lierre (Hedera helix).jpg
+[  200s]    [white/crop] skipped: grey or empty cut sat=0.00 File:Pousse de lierre (Hedera helix).jpg
+[  205s]    [png/full] skipped: grey or empty cut sat=0.00 File:Hedera helix БИН РАН (участок 120) 2026-11-09.png
+[  209s]    [png/crop] clip=0.99 cut=0.99 q=1.00 seg=0.57 total=0.95 File:Hedera helix БИН РАН (участок 120) 2026-11-09.png
+[  221s]    cand failed File:English Ivy plant care infographic - 55199106559.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/English_Ivy_plant_care_infographic_-_55199106559.png/1000px-English_Ivy_plant_care_infographic_-_55199106559.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  229s]    [habit/crop] clip=0.97 cut=0.33 q=0.10 seg=0.09 total=0.33 File:Starr-010419-0077-Hedera helix-habit border-Kula-Maui (2390
+[  233s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-110124-0171-Hedera helix-habit-Sacred Garden of M
+[  239s]    [white/full] clip=0.96 cut=0.99 q=0.84 seg=0.81 total=0.95 File:English Ivies.jpg
+[  251s]    cand failed File:Hedera helix (10.3897-BDJ.9.e72521) Figure 7.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Hedera_helix_%2810.3897-BDJ.9.e72521%29_Figure_7.png/1207px-Hedera_helix_%2810.3897-BDJ.9.e72521%29_Figure_7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  258s]    [white/full] clip=0.75 cut=0.07 q=0.40 seg=0.03 total=0.28 File:Ivy varigated (Ceropegia) 2.jpg
+[  263s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/rawpixel: large potted plant colorful interior
+[  269s]    [ov/full] skipped: grey or empty cut sat=0.06 Openverse/rawpixel: untitled
+[  269s]    [ov/raw] skipped: grey or empty cut sat=0.08 Openverse/rawpixel: untitled
+[  272s]    -> File:English Ivies.jpg (CC BY-SA 3.0, Tekksavvy)
+[  272s] [plant] lamp_post — garden lamp post
+[  280s]    avoid filter removed 1
+[  280s]    candidates: {'png': 16, 'white': 0, 'habit': 33, 'ov': 16} (+pick 0)
+[  307s]    thumb failed Openverse/stocksnap: Architecture Building 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/IEDDWBM614.jpg
+[  381s]    [habit/full] clip=1.00 cut=0.71 q=0.40 seg=0.54 total=0.65 File:Lamp post opposite 50 Ennismore Gardens, June 2023.jpg
+[  384s]    [habit/crop] clip=1.00 cut=0.14 q=1.00 seg=0.68 total=0.59 File:Lamp post opposite 50 Ennismore Gardens, June 2023.jpg
+[  390s]    [habit/full] clip=1.00 cut=0.80 q=0.40 seg=0.75 total=0.74 File:Victorian lamp-post - geograph.org.uk - 6164551.jpg
+[  398s]    [habit/full] clip=0.99 cut=0.93 q=0.57 seg=0.60 total=0.79 File:Detail of a lamp post, Rome, Italy.jpg
+[  401s]    [habit/crop] clip=0.99 cut=0.21 q=0.40 seg=0.75 total=0.52 File:Detail of a lamp post, Rome, Italy.jpg
+[  406s]    [ov/full] clip=0.99 cut=0.98 q=0.40 seg=0.64 total=0.78 Openverse/flickr: Lamp in stormy weather
+[  414s]    [habit/full] clip=0.99 cut=0.01 q=0.65 seg=0.18 total=0.35 File:Cast Iron Lamp Post (74640115).jpeg
+[  417s]    [habit/raw] clip=0.99 cut=0.60 q=0.65 seg=0.08 total=0.55 File:Cast Iron Lamp Post (74640115).jpeg
+[  420s]    [habit/crop] clip=0.99 cut=0.00 q=0.38 seg=0.16 total=0.28 File:Cast Iron Lamp Post (74640115).jpeg
+[  428s]    [habit/full] clip=0.98 cut=0.99 q=0.40 seg=0.00 total=0.62 File:Victorian Lamp Post, Cadogan Pier - geograph.org.uk - 29773
+[  431s]    [habit/raw] clip=0.98 cut=0.14 q=0.75 seg=0.00 total=0.37 File:Victorian Lamp Post, Cadogan Pier - geograph.org.uk - 29773
+[  434s]    [habit/crop] clip=0.98 cut=0.95 q=1.00 seg=0.82 total=0.93 File:Victorian Lamp Post, Cadogan Pier - geograph.org.uk - 29773
+[  441s]    [ov/full] clip=0.98 cut=0.93 q=0.69 seg=0.58 total=0.80 Openverse/flickr: Cherubic boy statues and lamp-post, Brussels, 
+[  445s]    [ov/raw] clip=0.98 cut=0.94 q=0.94 seg=0.14 total=0.75 Openverse/flickr: Cherubic boy statues and lamp-post, Brussels, 
+[  448s]    [ov/crop] clip=0.98 cut=0.01 q=0.89 seg=0.87 total=0.57 Openverse/flickr: Cherubic boy statues and lamp-post, Brussels, 
+[  454s]    [ov/full] clip=0.98 cut=0.89 q=0.40 seg=0.85 total=0.80 Openverse/flickr: Lamp post snow
+[  461s]    [ov/full] clip=0.97 cut=0.02 q=0.10 seg=0.27 total=0.26 Openverse/flickr: Lonely lamp post
+[  464s]    [ov/crop] clip=0.97 cut=0.00 q=0.10 seg=0.13 total=0.22 Openverse/flickr: Lonely lamp post
+[  465s]    -> File:Victorian Lamp Post, Cadogan Pier - geograph.org.uk - 2977320.jpg (CC BY-SA 2.0, Colin Smith)
 
-[   22s] [clip] ViT-L-14 laion2b_s32b_b82k
-[   22s] [clip] model ready
-[   22s] [plants] to process: ['lemon', 'washingtonia', 'rose', 'pittosporum', 'geranium', 'yucca', 'tomato', 'lamp_post']
-[   22s] [plant] lemon — lemon tree
-[   33s]    candidates: {'png': 15, 'white': 24, 'habit': 29, 'ov': 17} (+pick 0)
-[   56s]    thumb failed Openverse/stocksnap: Lemons Trees 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/L8M2CWBZ3Q.jpg
-[  143s] [clipseg] model ready
-[  184s] [rembg] model isnet-general-use
-[  186s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Casa de Pilatos, Jardín Grande, Lemon Tree (283714414).
-[  193s]    [habit/full] clip=0.99 cut=0.05 q=0.10 seg=0.01 total=0.21 File:Lemon tree from my garden.jpg
-[  198s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: A very Melbourne holiday - yoga under the 
-[  202s]    [ov/raw] clip=0.99 cut=0.00 q=0.05 seg=0.00 total=0.18 Openverse/flickr: A very Melbourne holiday - yoga under the lemo
-[  206s]    [ov/crop] clip=0.99 cut=0.62 q=0.73 seg=0.25 total=0.61 Openverse/flickr: A very Melbourne holiday - yoga under the lemo
-[  215s]    [habit/full] clip=0.99 cut=0.92 q=0.35 seg=0.40 total=0.69 File:Lemon tree in the Rooftop Garden.jpg
-[  218s]    [habit/crop] clip=0.99 cut=0.95 q=0.51 seg=0.30 total=0.71 File:Lemon tree in the Rooftop Garden.jpg
-[  227s]    [habit/raw] clip=0.98 cut=0.00 q=0.39 seg=0.00 total=0.24 File:Lemon tree - Tower Hill Botanical Garden.jpg
-[  227s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Lemon tree - Tower Hill Botanical Garden.jpg
-[  234s]    [habit/full] clip=0.98 cut=0.68 q=0.75 seg=0.19 total=0.62 File:Unripe fruits of Citrus limon.jpg
-[  243s]    [white/full] clip=0.98 cut=0.24 q=0.10 seg=0.07 total=0.34 File:Лимони.jpg
-[  247s]    [white/crop] clip=0.98 cut=0.40 q=0.45 seg=0.18 total=0.50 File:Лимони.jpg
-[  254s]    [white/full] clip=0.97 cut=0.99 q=0.82 seg=0.54 total=0.88 File:Citronnier-2025.jpg
-[  263s]    [ov/full] clip=0.97 cut=0.36 q=0.10 seg=0.22 total=0.38 Openverse/flickr: lemon tree blossoms IMG_7971
-[  267s]    [ov/crop] clip=0.97 cut=0.42 q=0.37 seg=0.28 total=0.47 Openverse/flickr: lemon tree blossoms IMG_7971
-[  274s]    [ov/full] clip=0.96 cut=0.92 q=1.00 seg=0.80 total=0.91 Openverse/flickr: Lemon tree baby, just planted
-[  277s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Lemon Tree
-[  278s]    -> Openverse/flickr: Lemon tree baby, just planted (CC BY 2.0, corsi photo)
-[  278s] [plant] washingtonia — mexican fan palm tree
-[  291s]    candidates: {'png': 2, 'white': 3, 'habit': 38, 'ov': 0} (+pick 0)
-[  351s]    [habit/full] skipped: grey or empty cut sat=0.00 File:2022-02-20 Washingtonia robusta, Las Flores, Todos Sant
-[  351s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:2022-02-20 Washingtonia robusta, Las Flores, Todos Sant
-[  358s]    [habit/full] clip=0.97 cut=0.98 q=0.75 seg=0.89 total=0.91 File:2023-03-29 Washingtonia robusta, Cataviña, Ensenada, Baja C
-[  366s]    [habit/full] clip=0.96 cut=0.93 q=1.00 seg=0.79 total=0.92 File:Washingtonia robusta (Tenerife).jpg
-[  374s]    [habit/full] clip=0.95 cut=0.89 q=0.40 seg=0.66 total=0.75 File:Washingtonia robusta - panoramio.jpg
-[  383s]    [habit/full] clip=0.91 cut=0.98 q=0.75 seg=0.58 total=0.82 File:Washingtonia robusta - Lanzarote.JPG
-[  387s]    [habit/crop] clip=0.91 cut=0.97 q=0.45 seg=0.26 total=0.68 File:Washingtonia robusta - Lanzarote.JPG
-[  399s]    cand failed File:Starr-010914-0064-Washingtonia robusta-tall tree-Lahain 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Starr-010914-0064-Washingtonia_robusta-tall_tree-Lahaina-Maui_%2824433882032%29.jpg/1200px-Starr-010914-0064-Washingtonia_robusta-tall_tree-Lahaina-Maui_%2824433882032%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  411s]    cand failed File:WashingtoniaRobustaGeorgia.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/WashingtoniaRobustaGeorgia.png/508px-WashingtoniaRobustaGeorgia.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  416s]    [white/full] skipped: grey or empty cut sat=0.00 File:Starr-130617-2467-Washingtonia robusta-sapling with For
-[  420s]    [white/raw] clip=0.45 cut=0.00 q=0.75 seg=0.00 total=0.27 File:Starr-130617-2467-Washingtonia robusta-sapling with Forest 
-[  424s]    [white/crop] clip=0.45 cut=0.45 q=0.10 seg=0.18 total=0.35 File:Starr-130617-2467-Washingtonia robusta-sapling with Forest 
-[  426s]    -> File:Washingtonia robusta (Tenerife).jpg (CC0, Uvtarex)
-[  426s] [plant] rose — rose bush with flowers
-[  438s]    candidates: {'png': 14, 'white': 5, 'habit': 36, 'ov': 20} (+pick 0)
-[  538s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Rosebush Australian Backyard.jpg
-[  542s]    [habit/crop] clip=1.00 cut=0.67 q=0.10 seg=0.11 total=0.47 File:Rosebush Australian Backyard.jpg
-[  547s]    [png/full] skipped: grey or empty cut sat=0.00 File:Rosa pendulina L. - 52514667790.png
-[  552s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Rosa Piccadilly Shrub.jpg
-[  556s]    [habit/raw] clip=1.00 cut=0.46 q=0.45 seg=0.02 total=0.44 File:Rosa Piccadilly Shrub.jpg
-[  560s]    [habit/crop] clip=1.00 cut=0.00 q=0.40 seg=0.04 total=0.26 File:Rosa Piccadilly Shrub.jpg
-[  569s]    [habit/raw] clip=0.99 cut=0.00 q=0.07 seg=0.00 total=0.18 File:Rosebush - panoramio (3714).jpg
-[  569s]    [habit/crop] skipped: grey or empty cut sat=0.05 File:Rosebush - panoramio (3714).jpg
-[  574s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Rosebush - panoramio (3716).jpg
-[  578s]    [habit/crop] clip=0.99 cut=0.00 q=0.40 seg=0.02 total=0.25 File:Rosebush - panoramio (3716).jpg
-[  585s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg
-[  589s]    [habit/raw] clip=0.99 cut=0.00 q=0.40 seg=0.00 total=0.25 File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg
-[  593s]    [habit/crop] clip=0.99 cut=1.00 q=1.00 seg=0.62 total=0.90 File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg
-[  602s]    [white/full] clip=0.99 cut=0.12 q=0.75 seg=0.15 total=0.44 File:New guide to rose culture (16369583233).jpg
-[  605s]    [white/crop] clip=0.99 cut=0.00 q=0.75 seg=0.26 total=0.42 File:New guide to rose culture (16369583233).jpg
-[  615s]    [png/full] clip=0.98 cut=0.24 q=0.10 seg=0.10 total=0.36 File:Rosa pendulina L. - 52514732933.png
-[  619s]    [png/crop] clip=0.98 cut=0.02 q=0.40 seg=0.06 total=0.33 File:Rosa pendulina L. - 52514732933.png
-[  628s]    [ov/full] clip=0.99 cut=0.00 q=0.10 seg=0.06 total=0.20 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 4/2022 
-[  636s]    [ov/full] clip=0.95 cut=0.00 q=0.10 seg=0.00 total=0.18 Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 6/2022 Rose T3-
-[  640s]    [ov/raw] clip=0.95 cut=0.00 q=0.10 seg=0.00 total=0.18 Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 6/2022 Rose T3-
-[  644s]    [ov/crop] clip=0.95 cut=0.12 q=0.40 seg=0.02 total=0.29 Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 6/2022 Rose T3-
-[  652s]    [ov/full] clip=0.94 cut=0.97 q=0.75 seg=0.59 total=0.83 Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 9/2021 Rose-
-[  656s]    [ov/crop] clip=0.94 cut=0.87 q=1.00 seg=0.52 total=0.82 Openverse/flickr: Rosa 'FLOWER CARPET Scarlet' 9/2021 Rose-
-[  659s]    -> File:Bush Rose Garden - Salem, Oregon - 14593957896.jpg (CC BY-SA 2.0, Dougtone)
-[  659s] [plant] pittosporum — pittosporum tobira shrub
-[  671s]    candidates: {'png': 1, 'white': 3, 'habit': 36, 'ov': 0} (+pick 0)
-[  730s]    [habit/full] clip=0.99 cut=0.00 q=0.40 seg=0.00 total=0.25 File:Starr-090421-6276-Pittosporum tobira-habit-Pukalani-Maui (2
-[  730s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Starr-090421-6276-Pittosporum tobira-habit-Pukalani-Mau
-[  739s]    [habit/full] clip=0.97 cut=0.30 q=0.75 seg=0.25 total=0.49 File:Pittosporum tobira kz03.jpg
-[  743s]    [habit/crop] clip=0.97 cut=0.84 q=1.00 seg=0.52 total=0.81 File:Pittosporum tobira kz03.jpg
-[  746s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr 041028-0228 Pittosporum tobira.jpg
-[  746s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Starr 041028-0228 Pittosporum tobira.jpg
-[  750s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-041028-0228-Pittosporum tobira-habit-Hawea Pt-Mau
-[  751s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Starr-041028-0228-Pittosporum tobira-habit-Hawea Pt-Mau
-[  755s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-110609-6056-Pittosporum tobira-habit with Explore
-[  755s]    [habit/raw] skipped: grey or empty cut sat=0.11 File:Starr-110609-6056-Pittosporum tobira-habit with Explore
-[  759s]    [habit/crop] clip=0.96 cut=0.00 q=0.10 seg=0.01 total=0.18 File:Starr-110609-6056-Pittosporum tobira-habit with Explorer an
-[  766s]    [habit/full] clip=0.93 cut=0.00 q=0.10 seg=0.00 total=0.18 File:Starr-110215-0980-Pittosporum tobira-habit-KiHana Nursery K
-[  770s]    [white/full] skipped: grey or empty cut sat=0.00 File:Pittosporum undulatum tree in Singleton Court, ca.1920 
-[  770s]    [white/raw] skipped: grey or empty cut sat=0.00 File:Pittosporum undulatum tree in Singleton Court, ca.1920 
-[  772s]    -> File:Pittosporum tobira kz03.jpg (CC BY-SA 4.0, Krzysztof Ziarnek, Kenraiz)
-[  772s] [plant] geranium — geranium plant
-[  785s]    candidates: {'png': 16, 'white': 22, 'habit': 27, 'ov': 30} (+pick 0)
-[  915s]    [habit/full] clip=1.00 cut=1.00 q=1.00 seg=0.53 total=0.88 File:Geranium Flower pot 154925.jpg
-[  922s]    [white/full] clip=0.99 cut=0.99 q=1.00 seg=0.79 total=0.98 File:Maceta.jpg
-[  935s]    cand failed File:Pot with geranium.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Pot_with_geranium.jpg/800px-Pot_with_geranium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  943s]    [ov/full] clip=0.99 cut=0.62 q=0.40 seg=0.21 total=0.54 Openverse/flickr: Gardening enthusiast planting flowers in pots 
-[  947s]    [ov/crop] clip=0.99 cut=0.71 q=0.40 seg=0.10 total=0.54 Openverse/flickr: Gardening enthusiast planting flowers in pots 
-[  956s]    [habit/full] clip=0.99 cut=0.96 q=0.66 seg=0.51 total=0.79 File:Geranium in Santa Fe.jpg
-[  960s]    [habit/crop] clip=0.99 cut=0.95 q=0.72 seg=0.57 total=0.82 File:Geranium in Santa Fe.jpg
-[  967s]    [ov/full] clip=0.99 cut=0.94 q=0.98 seg=0.86 total=0.94 Openverse/rawpixel: Orange geranium
-[  971s]    [ov/raw] clip=0.99 cut=1.00 q=0.98 seg=0.45 total=0.85 Openverse/rawpixel: Orange geranium
-[  976s]    [white/full] skipped: grey or empty cut sat=0.06 File:Red and white horseshoe geranium in Tuntorp 2.jpg
-[  980s]    [white/raw] clip=0.97 cut=0.02 q=0.80 seg=0.00 total=0.37 File:Red and white horseshoe geranium in Tuntorp 2.jpg
-[  984s]    [white/crop] clip=0.97 cut=0.00 q=1.00 seg=0.65 total=0.57 File:Red and white horseshoe geranium in Tuntorp 2.jpg
-[  991s]    [white/full] clip=0.96 cut=0.45 q=1.00 seg=0.69 total=0.75 File:Flower in a cauldron.JPG
-[  996s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Geranium x magnificum 'Blue Blood' 6/2022 
-[ 1000s]    [ov/raw] clip=0.97 cut=0.04 q=0.05 seg=0.00 total=0.19 Openverse/flickr: Geranium x magnificum 'Blue Blood' 6/2022 Gera
-[ 1000s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Geranium x magnificum 'Blue Blood' 6/2022 
-[ 1007s]    [ov/full] clip=0.91 cut=0.93 q=0.70 seg=0.66 total=0.82 Openverse/rawpixel: Hanging Baskets in the Park
-[ 1014s]    [ov/full] clip=0.74 cut=0.28 q=1.00 seg=0.00 total=0.43 Openverse/rawpixel: Greek Vase of Geraniums
-[ 1018s]    -> File:Maceta.jpg (Public domain, Michelangelo-36)
-[ 1018s] [plant] yucca — yucca plant
-[ 1030s]    candidates: {'png': 10, 'white': 10, 'habit': 34, 'ov': 9} (+pick 0)
-[ 1122s]    [white/full] clip=1.00 cut=0.84 q=1.00 seg=0.37 total=0.82 File:Yucca elephantipes 'Silver Star' Pot 1330px.jpg
-[ 1126s]    [white/crop] clip=1.00 cut=0.95 q=0.84 seg=0.51 total=0.87 File:Yucca elephantipes 'Silver Star' Pot 1330px.jpg
-[ 1138s]    cand failed File:Yucca elephantipes-Stammsteckling.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Yucca_elephantipes-Stammsteckling.jpg/818px-Yucca_elephantipes-Stammsteckling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1145s]    [white/full] clip=0.97 cut=0.96 q=1.00 seg=0.78 total=0.97 File:Yucca gloriosa in clay pot.jpg
-[ 1154s]    [ov/full] clip=0.90 cut=0.58 q=0.40 seg=0.58 total=0.60 Openverse/flickr: A group of yucca plants
-[ 1158s]    [ov/crop] clip=0.90 cut=0.57 q=1.00 seg=0.52 total=0.70 Openverse/flickr: A group of yucca plants
-[ 1165s]    [habit/full] clip=0.87 cut=0.52 q=0.70 seg=0.25 total=0.55 File:Yucca gigantea kz03.jpg
-[ 1173s]    [habit/full] clip=0.87 cut=0.45 q=0.66 seg=0.23 total=0.51 File:Yucca gigantea kz02.jpg
-[ 1182s]    [white/full] clip=0.86 cut=0.93 q=1.00 seg=0.33 total=0.82 File:Villa Olmi G.jpg
-[ 1186s]    [white/crop] clip=0.86 cut=0.81 q=0.70 seg=0.48 total=0.75 File:Villa Olmi G.jpg
-[ 1198s]    cand failed File:EarthShots – Yucca Flat (Landsat).png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/EarthShots_%E2%80%93_Yucca_Flat_%28Landsat%29.png/640px-EarthShots_%E2%80%93_Yucca_Flat_%28Landsat%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1205s]    [ov/full] clip=0.78 cut=0.92 q=1.00 seg=0.67 total=0.85 Openverse/rawpixel: Potted plant
-[ 1208s]    [ov/full] skipped: grey or empty cut sat=0.04 Openverse/flickr: Yucca plant in front of panoramic view of 
-[ 1217s]    [ov/full] clip=0.37 cut=0.05 q=0.75 seg=0.20 total=0.28 Openverse/flickr: Flower blooming on a Banana yucca plant at Mor
-[ 1221s]    [ov/crop] clip=0.37 cut=0.02 q=0.75 seg=0.20 total=0.27 Openverse/flickr: Flower blooming on a Banana yucca plant at Mor
-[ 1225s]    -> File:Yucca gloriosa in clay pot.jpg (CC BY-SA 3.0, Arch. Attilio Mileto - attilio.mileto@florero.net)
-[ 1225s] [plant] tomato — tomato plant
-[ 1236s]    candidates: {'png': 20, 'white': 28, 'habit': 13, 'ov': 24} (+pick 0)
-[ 1267s]    thumb failed Openverse/stocksnap: Tomato Plant 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/Q2I2YQDSFR.jpg
-[ 1280s]    thumb failed Openverse/stocksnap: Tomatoes Plant 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/E25FGVAMFA.jpg
-[ 1380s]    [habit/full] clip=1.00 cut=1.00 q=1.00 seg=0.86 total=0.96 File:Tomato plant 2026 G2.jpg
-[ 1387s]    [ov/full] clip=1.00 cut=1.00 q=1.00 seg=0.55 total=0.89 Openverse/flickr: Large Tomatoes - Plant Alpha
-[ 1395s]    [white/full] clip=0.99 cut=1.00 q=0.62 seg=0.88 total=0.93 File:2017-12-21 Moneymaker tomato plant (Solanum lycopersicum), 
-[ 1403s]    [ov/full] clip=0.99 cut=0.32 q=0.75 seg=0.01 total=0.44 Openverse/flickr: Potting up tomato plants
-[ 1403s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Potting up tomato plants
-[ 1410s]    [white/full] clip=0.99 cut=1.00 q=1.00 seg=0.55 total=0.93 File:Ring culture of tomato plants.JPG
-[ 1414s]    [png/full] skipped: grey or empty cut sat=0.00 File:TOMATO PLANTATION IN A NETHOUSE.png
-[ 1422s]    [white/full] clip=0.98 cut=1.00 q=1.00 seg=0.39 total=0.88 File:2009-03-30 Rix Dobbs planting 4th plant in a tube.jpg
-[ 1426s]    [white/crop] clip=0.98 cut=0.07 q=1.00 seg=0.42 total=0.54 File:2009-03-30 Rix Dobbs planting 4th plant in a tube.jpg
-[ 1434s]    [white/full] clip=0.96 cut=1.00 q=0.80 seg=0.94 total=0.98 File:Paradajz u saksiji 07.jpg
-[ 1438s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Mature Tomato Plants and Young Cucumber Pl
-[ 1438s]    [ov/raw] skipped: grey or empty cut sat=0.00 Openverse/flickr: Mature Tomato Plants and Young Cucumber Pl
-[ 1445s]    [ov/full] clip=0.98 cut=0.88 q=0.86 seg=0.41 total=0.78 Openverse/flickr: volunteers
-[ 1454s]    [ov/full] clip=0.96 cut=0.92 q=0.40 seg=0.10 total=0.62 Openverse/flickr: Seedlings Potted On
-[ 1458s]    [ov/crop] clip=0.96 cut=0.98 q=0.45 seg=0.24 total=0.68 Openverse/flickr: Seedlings Potted On
-[ 1461s]    -> File:Paradajz u saksiji 07.jpg (CC BY-SA 4.0, Ljiljana Sundać)
-[ 1461s] [plant] lamp_post — garden lamp post
-[ 1466s]    candidates: {'png': 16, 'white': 0, 'habit': 41, 'ov': 5} (+pick 0)
-[ 1493s]    thumb failed Openverse/stocksnap: Architecture Building 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/IEDDWBM614.jpg
-[ 1564s]    [habit/full] clip=1.00 cut=0.71 q=0.40 seg=0.54 total=0.65 File:Lamp post opposite 50 Ennismore Gardens, June 2023.jpg
-[ 1568s]    [habit/crop] clip=1.00 cut=0.14 q=1.00 seg=0.68 total=0.59 File:Lamp post opposite 50 Ennismore Gardens, June 2023.jpg
-[ 1573s]    [habit/full] clip=1.00 cut=0.98 q=0.75 seg=0.66 total=0.86 File:Classic Ornamental Lamps of Old Maguwo Station.jpg
-[ 1579s]    [habit/full] clip=1.00 cut=0.75 q=0.58 seg=0.93 total=0.80 File:Paris lamp post top lantern .jpg
-[ 1585s]    [ov/full] clip=0.99 cut=0.98 q=0.40 seg=0.64 total=0.78 Openverse/flickr: Lamp in stormy weather
-[ 1591s]    [habit/full] clip=0.99 cut=0.85 q=1.00 seg=0.77 total=0.88 File:Tampa Classic Federal Courthouse Lamp post (8471020907).jpg
-[ 1594s]    [habit/raw] clip=0.99 cut=0.31 q=1.00 seg=0.45 total=0.60 File:Tampa Classic Federal Courthouse Lamp post (8471020907).jpg
-[ 1600s]    [habit/full] clip=0.99 cut=0.94 q=1.00 seg=0.90 total=0.95 File:Lantern, old Wilkinsburg post office, 2026-06-17.jpg
-[ 1608s]    [ov/full] clip=0.96 cut=0.11 q=0.10 seg=0.59 total=0.37 Openverse/flickr: Lamp post by 1 St Bartholomew's Gardens
-[ 1611s]    [ov/crop] clip=0.96 cut=0.71 q=0.45 seg=0.50 total=0.65 Openverse/flickr: Lamp post by 1 St Bartholomew's Gardens
-[ 1612s]    -> File:Lantern, old Wilkinsburg post office, 2026-06-17.jpg (CC0, Cbaile19)
+[    7s] [clip] ViT-L-14 laion2b_s32b_b82k
+[    7s] [clip] model ready
+[    7s] [plants] to process: ['pomegranate', 'bougainvillea', 'marigold']
+[    7s] [plant] pomegranate — pomegranate tree
+[   22s]    candidates: {'png': 19, 'white': 15, 'habit': 34, 'ov': 19} (+pick 0)
+[  125s] [clipseg] model ready
+[  172s] [rembg] model isnet-general-use
+[  180s]    [ov/full] clip=1.00 cut=0.00 q=0.10 seg=0.02 total=0.20 Openverse/flickr: a pomegranate tree
+[  184s]    [ov/crop] clip=1.00 cut=0.00 q=0.10 seg=0.01 total=0.19 Openverse/flickr: a pomegranate tree
+[  187s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pomegranate tree at Hacienda Viborillas
+[  190s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pomegranate trees
+[  199s]    [habit/full] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Punica granatum. Krynychne - 2024.jpg
+[  203s]    [habit/raw] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Punica granatum. Krynychne - 2024.jpg
+[  203s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Punica granatum. Krynychne - 2024.jpg
+[  212s]    [ov/full] clip=0.98 cut=0.05 q=0.40 seg=0.21 total=0.32 Openverse/flickr: Pomegranate
+[  216s]    [ov/crop] clip=0.98 cut=0.07 q=0.40 seg=0.21 total=0.32 Openverse/flickr: Pomegranate
+[  228s]    cand failed File:Grenades testour.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Grenades_testour.png/1080px-Grenades_testour.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  235s]    [white/full] clip=0.95 cut=0.00 q=0.75 seg=0.68 total=0.52 File:নবীন বেদানা গাছ Young Peanut tree.jpg
+[  244s]    [white/full] clip=0.93 cut=0.48 q=0.40 seg=0.04 total=0.47 File:Punica granatum (pomegranate), shrub with narrow glossy lea
+[  248s]    [white/crop] clip=0.93 cut=0.37 q=0.40 seg=0.04 total=0.43 File:Punica granatum (pomegranate), shrub with narrow glossy lea
+[  253s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: 2025-10-12_10-47-04_GR_Crete_JH_N9
+[  257s]    [ov/raw] clip=0.94 cut=0.00 q=0.10 seg=0.00 total=0.18 Openverse/flickr: 2025-10-12_10-47-04_GR_Crete_JH_N9
+[  261s]    [ov/crop] clip=0.94 cut=0.00 q=0.10 seg=0.06 total=0.19 Openverse/flickr: 2025-10-12_10-47-04_GR_Crete_JH_N9
+[  270s]    [ov/full] clip=0.92 cut=0.35 q=0.40 seg=0.24 total=0.43 Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9
+[  274s]    [ov/crop] clip=0.92 cut=0.01 q=0.40 seg=0.04 total=0.25 Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9
+[  281s]    [ov/full] clip=0.88 cut=0.67 q=1.00 seg=0.27 total=0.67 Openverse/flickr: Pomegranate blast
+[  281s]    !! no usable photo for pomegranate
+[  281s] [plant] bougainvillea — bougainvillea shrub with flowers
+[  292s]    candidates: {'png': 2, 'white': 1, 'habit': 38, 'ov': 3} (+pick 0)
+[  354s]    [ov/full] clip=1.00 cut=0.98 q=1.00 seg=0.81 total=0.95 Openverse/flickr: Bougainvillea in a Pot
+[  363s]    [habit/full] clip=0.99 cut=0.63 q=0.10 seg=0.01 total=0.43 File:Bougainvillea in a pot.JPG
+[  367s]    [habit/raw] clip=0.99 cut=0.62 q=0.45 seg=0.01 total=0.50 File:Bougainvillea in a pot.JPG
+[  370s]    [habit/crop] clip=0.99 cut=0.94 q=0.98 seg=0.28 total=0.79 File:Bougainvillea in a pot.JPG
+[  380s]    [habit/full] clip=0.95 cut=0.65 q=0.10 seg=0.04 total=0.44 File:Bougainvillea plant2026.jpg
+[  380s]    [habit/raw] skipped: grey or empty cut sat=0.12 File:Bougainvillea plant2026.jpg
+[  383s]    [habit/crop] clip=0.95 cut=0.59 q=0.75 seg=0.26 total=0.60 File:Bougainvillea plant2026.jpg
+[  388s]    [habit/full] skipped: grey or empty cut sat=0.00 File:DSCF1087 Bright pink bougainvillea spilling from rustic
+[  392s]    [habit/crop] clip=0.95 cut=0.77 q=0.45 seg=0.18 total=0.59 File:DSCF1087 Bright pink bougainvillea spilling from rustic pla
+[  401s]    [habit/full] clip=0.95 cut=0.00 q=0.10 seg=0.00 total=0.18 File:A traditional Assam-type house surrounded by vibrant pink b
+[  405s]    [habit/raw] clip=0.95 cut=0.00 q=0.40 seg=0.00 total=0.24 File:A traditional Assam-type house surrounded by vibrant pink b
+[  414s]    [habit/full] clip=0.94 cut=0.05 q=0.10 seg=0.02 total=0.21 File:Starr 060928-0425 Bougainvillea sp..jpg
+[  418s]    [habit/raw] clip=0.94 cut=0.29 q=0.43 seg=0.02 total=0.36 File:Starr 060928-0425 Bougainvillea sp..jpg
+[  418s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Starr 060928-0425 Bougainvillea sp..jpg
+[  426s]    [ov/full] clip=0.82 cut=0.00 q=0.00 seg=0.07 total=0.16 Openverse/flickr: Hawksbill rock
+[  426s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Hawksbill rock
+[  433s]    [ov/full] clip=0.35 cut=0.49 q=1.00 seg=0.84 total=0.66 Openverse/flickr: Bougainvillea in plant pot
+[  436s]    -> Openverse/flickr: Bougainvillea in a Pot (CC BY-SA 2.0, mikecogh)
+[  436s] [plant] marigold — marigold plant
+[  449s]    avoid filter removed 19
+[  449s]    candidates: {'png': 20, 'white': 22, 'habit': 26, 'ov': 21} (+pick 0)
+[  541s]    cand failed File:Association potager.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Association_potager.png/640px-Association_potager.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  546s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr 980529-4307 Tagetes erecta.jpg
+[  546s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Starr 980529-4307 Tagetes erecta.jpg
+[  554s]    [png/full] clip=0.95 cut=0.10 q=0.45 seg=0.23 total=0.41 File:'Vanilla Hybrid' marigold - Tagetes erecta.png
+[  561s]    [ov/full] clip=0.94 cut=0.32 q=0.40 seg=0.84 total=0.57 Openverse/flickr: The Sun in a Flower
+[  566s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Intercropping coconut n Tagetes erecta.jpg
+[  566s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Intercropping coconut n Tagetes erecta.jpg
+[  566s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Intercropping coconut n Tagetes erecta.jpg
+[  573s]    [ov/full] clip=0.83 cut=0.10 q=1.00 seg=0.81 total=0.58 Openverse/flickr: IMG_0997
+[  585s]    cand failed File:Day of the Dead LA.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Day_of_the_Dead_LA.png/1230px-Day_of_the_Dead_LA.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  588s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Field of Flowers
+[  591s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Field of Flowers 2
+[  598s]    [ov/full] clip=0.69 cut=0.06 q=0.40 seg=0.04 total=0.23 Openverse/flickr: Ummm Tastes like Lemon
+[  598s]    !! no usable photo for marigold
 
-[   14s] [clip] ViT-L-14 laion2b_s32b_b82k
-[   14s] [clip] model ready
-[   14s] [plants] to process: ['pomegranate', 'dwarf_palm', 'bougainvillea', 'myrtle', 'petunia', 'agave', 'pepper']
-[   14s] [plant] pomegranate — pomegranate tree
-[   26s]    candidates: {'png': 19, 'white': 15, 'habit': 30, 'ov': 14} (+pick 0)
-[  117s] [clipseg] model ready
-[  166s] [rembg] model isnet-general-use
-[  174s]    [ov/full] clip=1.00 cut=0.00 q=0.10 seg=0.02 total=0.20 Openverse/flickr: a pomegranate tree
-[  179s]    [ov/crop] clip=1.00 cut=0.00 q=0.10 seg=0.01 total=0.19 Openverse/flickr: a pomegranate tree
-[  183s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pomegranate tree at Hacienda Viborillas
-[  186s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pomegranate trees
-[  194s]    [habit/full] clip=0.99 cut=0.42 q=0.10 seg=0.11 total=0.38 File:Granado (Punica granatum), Mahdia, Túnez, 2016-09-03, DD 02
-[  200s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Pomegranate tree in April season.jpg
-[  204s]    [habit/raw] clip=0.98 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Pomegranate tree in April season.jpg
-[  204s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Pomegranate tree in April season.jpg
-[  214s]    [ov/full] clip=0.98 cut=0.05 q=0.40 seg=0.21 total=0.32 Openverse/flickr: Pomegranate
-[  219s]    [ov/crop] clip=0.98 cut=0.07 q=0.40 seg=0.21 total=0.32 Openverse/flickr: Pomegranate
-[  231s]    cand failed File:Grenades testour.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Grenades_testour.png/1080px-Grenades_testour.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  239s]    [white/full] clip=0.95 cut=0.00 q=0.75 seg=0.68 total=0.52 File:নবীন বেদানা গাছ Young Peanut tree.jpg
-[  245s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: 2025-10-12_10-47-04_GR_Crete_JH_N9
-[  249s]    [ov/raw] clip=0.94 cut=0.00 q=0.10 seg=0.00 total=0.18 Openverse/flickr: 2025-10-12_10-47-04_GR_Crete_JH_N9
-[  254s]    [ov/crop] clip=0.94 cut=0.00 q=0.10 seg=0.06 total=0.19 Openverse/flickr: 2025-10-12_10-47-04_GR_Crete_JH_N9
-[  263s]    [ov/full] clip=0.92 cut=0.35 q=0.40 seg=0.24 total=0.43 Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9
-[  268s]    [ov/crop] clip=0.92 cut=0.01 q=0.40 seg=0.04 total=0.25 Openverse/flickr: 2025-10-11_10-44-01_GR_Crete_JH_N9
-[  278s]    [ov/full] clip=0.85 cut=0.11 q=1.00 seg=0.51 total=0.51 Openverse/flickr: A Bunch of Pomegranates
-[  282s]    [ov/crop] clip=0.85 cut=0.23 q=1.00 seg=0.53 total=0.56 Openverse/flickr: A Bunch of Pomegranates
-[  282s]    !! no usable photo for pomegranate
-[  282s] [plant] dwarf_palm — european fan palm shrub
-[  295s]    candidates: {'png': 2, 'white': 4, 'habit': 43, 'ov': 0} (+pick 0)
-[  361s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Chamaerops humilis kz12.jpg
-[  361s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Chamaerops humilis kz12.jpg
-[  369s]    [habit/full] clip=0.97 cut=0.00 q=0.10 seg=0.01 total=0.19 File:Starr-110307-2725-Chamaerops humilis-habit-Kula Botanical G
-[  379s]    [habit/full] clip=0.95 cut=0.00 q=0.40 seg=0.10 total=0.27 File:Chamaerops humilis Karłatka niska 2024-01-21 Malaga 04.jpg
-[  384s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Chamaerops humilis Habitus 15July2009 ParqueNaturalLagu
-[  384s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Chamaerops humilis Habitus 15July2009 ParqueNaturalLagu
-[  389s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr 080117-1599 Chamaerops humilis.jpg
-[  389s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Starr 080117-1599 Chamaerops humilis.jpg
-[  394s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-080117-1599-Chamaerops humilis-habit-Walmart Kahu
-[  394s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Starr-080117-1599-Chamaerops humilis-habit-Walmart Kahu
-[  394s]    !! no usable photo for dwarf_palm
-[  394s] [plant] bougainvillea — bougainvillea shrub with flowers
-[  405s]    candidates: {'png': 2, 'white': 1, 'habit': 39, 'ov': 1} (+pick 0)
-[  468s]    [habit/full] clip=0.97 cut=0.09 q=0.75 seg=0.54 total=0.48 File:Bougainvillea in Hula Valley.JPG
-[  472s]    [habit/crop] clip=0.97 cut=0.10 q=0.45 seg=0.29 total=0.36 File:Bougainvillea in Hula Valley.JPG
-[  482s]    [habit/full] clip=0.97 cut=0.00 q=0.40 seg=0.02 total=0.25 File:Bugambilia IIE.jpg
-[  487s]    [habit/crop] clip=0.97 cut=0.17 q=0.45 seg=0.28 total=0.39 File:Bugambilia IIE.jpg
-[  492s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Bougainvillea plant (79777).jpg
-[  497s]    [habit/raw] clip=0.94 cut=0.00 q=0.13 seg=0.00 total=0.19 File:Bougainvillea plant (79777).jpg
-[  497s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Bougainvillea plant (79777).jpg
-[  512s]    cand failed File:Bougainvillea plants (26756).jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bougainvillea_plants_%2826756%29.jpg/1200px-Bougainvillea_plants_%2826756%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  523s]    [habit/full] clip=0.83 cut=0.93 q=0.58 seg=0.56 total=0.75 File:Bougainvillea 19.jpg
-[  527s]    [habit/crop] clip=0.83 cut=0.77 q=1.00 seg=0.43 total=0.74 File:Bougainvillea 19.jpg
-[  535s]    [ov/full] clip=0.35 cut=0.49 q=1.00 seg=0.84 total=0.66 Openverse/flickr: Bougainvillea in plant pot
-[  542s]    -> File:Bougainvillea 19.jpg (CC BY-SA 4.0, পাপৰি বৰা)
-[  542s] [plant] myrtle — myrtle shrub
-[  553s]    candidates: {'png': 15, 'white': 5, 'habit': 32, 'ov': 6} (+pick 0)
-[  639s]    [white/full] clip=1.00 cut=0.01 q=0.75 seg=0.13 total=0.39 File:Myrtus communis in Schönbrunn - The Maria Theresa Bridal My
-[  643s]    [white/crop] clip=1.00 cut=0.00 q=0.75 seg=0.13 total=0.39 File:Myrtus communis in Schönbrunn - The Maria Theresa Bridal My
-[  649s]    [png/full] skipped: grey or empty cut sat=0.00 File:Myrtus communis L. subsp. communis - 52505076353.png
-[  655s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr 031108-0155 Morella cerifera.jpg
-[  655s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Starr 031108-0155 Morella cerifera.jpg
-[  663s]    [white/full] clip=0.98 cut=0.80 q=0.64 seg=0.74 total=0.83 File:CBG Circle Gdn - Myrtus communis in sunken pots, Sedum rupr
-[  675s]    cand failed File:Morella cerifera 7zz.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Morella_cerifera_7zz.jpg/1000px-Morella_cerifera_7zz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  679s]    [png/full] skipped: grey or empty cut sat=0.00 File:Myrtus communis L. subsp. communis - 52504999680.png
-[  689s]    [png/full] clip=0.78 cut=0.08 q=0.10 seg=0.02 total=0.25 File:Myrtus communis L. subsp. communis - 52505076248.png
-[  693s]    [png/crop] clip=0.78 cut=0.03 q=0.10 seg=0.02 total=0.23 File:Myrtus communis L. subsp. communis - 52505076248.png
-[  699s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Sherman Library Gardens
-[  699s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Sherman Library Gardens
-[  702s]    -> File:CBG Circle Gdn - Myrtus communis in sunken pots, Sedum ruprestre 'Angelina' 150627 (20326367332).jpg (CC BY 2.0, cultivar413 from Fallbrook, California)
-[  702s] [plant] petunia — petunia plant
-[  713s]    candidates: {'png': 12, 'white': 18, 'habit': 30, 'ov': 18} (+pick 0)
-[  818s]    [white/full] clip=1.00 cut=0.99 q=1.00 seg=0.62 total=0.94 File:Petunia Pot (2582450057).jpg
-[  828s]    [habit/full] clip=0.99 cut=0.05 q=1.00 seg=0.38 total=0.49 File:Petunia × hybrida - Karlsruhe.jpg
-[  833s]    [habit/crop] clip=0.99 cut=0.09 q=1.00 seg=0.40 total=0.50 File:Petunia × hybrida - Karlsruhe.jpg
-[  843s]    [ov/full] clip=0.99 cut=0.43 q=0.10 seg=0.05 total=0.37 Openverse/flickr: Mexican Petunia
-[  847s]    [ov/raw] clip=0.99 cut=0.92 q=0.75 seg=0.04 total=0.68 Openverse/flickr: Mexican Petunia
-[  852s]    [ov/crop] clip=0.99 cut=0.12 q=0.10 seg=0.04 total=0.24 Openverse/flickr: Mexican Petunia
-[  862s]    [habit/full] clip=0.98 cut=0.85 q=0.69 seg=0.41 total=0.73 File:Hanging Smart Pot Wiki.jpg
-[  866s]    [habit/raw] clip=0.98 cut=0.99 q=0.89 seg=0.20 total=0.77 File:Hanging Smart Pot Wiki.jpg
-[  871s]    [habit/crop] clip=0.98 cut=0.18 q=0.75 seg=0.39 total=0.48 File:Hanging Smart Pot Wiki.jpg
-[  883s]    cand failed File:Ukwiecony kwietnik.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ukwiecony_kwietnik.png/1200px-Ukwiecony_kwietnik.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  891s]    [habit/full] clip=0.97 cut=0.98 q=1.00 seg=0.90 total=0.96 File:00 1737 Petunia × atkinsiana.jpg
-[  900s]    [white/full] clip=0.97 cut=0.95 q=0.75 seg=0.84 total=0.93 File:Petunia and Portulaca - June (4757206652).jpg
-[  904s]    [white/raw] clip=0.97 cut=1.00 q=0.96 seg=0.28 total=0.85 File:Petunia and Portulaca - June (4757206652).jpg
-[  913s]    [white/full] clip=0.97 cut=0.88 q=0.99 seg=0.63 total=0.89 File:Flower pots at Rose Garden, Ooty.jpg
-[  921s]    [ov/full] clip=0.87 cut=0.44 q=1.00 seg=0.78 total=0.71 Openverse/flickr: 20220511_Terrasse_015
-[  931s]    [ov/full] clip=0.87 cut=0.31 q=0.03 seg=0.11 total=0.30 Openverse/rawpixel: Blooming petunia flower
-[  935s]    [ov/raw] clip=0.87 cut=0.07 q=0.57 seg=0.10 total=0.31 Openverse/rawpixel: Blooming petunia flower
-[  939s]    [ov/crop] clip=0.87 cut=0.00 q=0.10 seg=0.02 total=0.17 Openverse/rawpixel: Blooming petunia flower
-[  947s]    [ov/full] clip=0.67 cut=0.15 q=1.00 seg=0.45 total=0.48 Openverse/flickr: 20220515_Terrasse_008
-[  952s]    -> File:00 1737 Petunia × atkinsiana.jpg (CC BY-SA 4.0, W. Bulach)
-[  952s] [plant] agave — agave plant
-[  963s]    candidates: {'png': 16, 'white': 19, 'habit': 28, 'ov': 16} (+pick 0)
-[  978s]    thumb failed Openverse/stocksnap: Agave Plants 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/854CE67194.jpg
-[ 1074s]    [white/full] clip=0.99 cut=0.93 q=0.95 seg=0.66 total=0.92 File:Agave americana 'variegata'.jpg
-[ 1083s]    [ov/full] clip=0.98 cut=0.69 q=1.00 seg=0.86 total=0.85 Openverse/flickr: Echeveria and Ponytail Agave
-[ 1091s]    [white/full] clip=0.97 cut=0.95 q=0.75 seg=0.64 total=0.87 File:Plant pot at the County Hall, 2020 Salgótarján.jpg
-[ 1099s]    [white/full] clip=0.97 cut=0.99 q=0.98 seg=0.88 total=1.00 File:Agave Americana with yellow (NL).jpg
-[ 1107s]    [ov/full] clip=0.97 cut=0.77 q=1.00 seg=0.85 total=0.87 Openverse/flickr: Coit Tower, San Francisco 4/27/22
-[ 1115s]    [habit/full] clip=0.97 cut=0.75 q=1.00 seg=0.83 total=0.86 File:Variegated Century Plant -- Agave americana 'Marginata'.jpg
-[ 1123s]    [white/full] clip=0.97 cut=0.98 q=0.90 seg=0.79 total=0.95 File:Agave Americana yellow and green (NL).jpg
-[ 1134s]    [white/full] clip=0.97 cut=0.91 q=1.00 seg=0.47 total=0.87 File:Agave lophanta.jpg
-[ 1139s]    [white/crop] clip=0.97 cut=0.77 q=0.70 seg=0.41 total=0.74 File:Agave lophanta.jpg
-[ 1147s]    [ov/full] clip=0.96 cut=0.95 q=1.00 seg=0.76 total=0.91 Openverse/flickr: Agave at the Mendocino Coast Botanical Gardens
-[ 1157s]    [ov/full] clip=0.95 cut=0.00 q=0.40 seg=0.00 total=0.24 Openverse/flickr: 2016/366/173 The Time Has Come
-[ 1161s]    [ov/raw] clip=0.95 cut=0.00 q=0.31 seg=0.00 total=0.22 Openverse/flickr: 2016/366/173 The Time Has Come
-[ 1166s]    [ov/crop] clip=0.95 cut=0.26 q=1.00 seg=0.78 total=0.65 Openverse/flickr: 2016/366/173 The Time Has Come
-[ 1176s]    [ov/full] clip=0.94 cut=0.00 q=0.40 seg=0.01 total=0.24 Openverse/flickr: 2023-07-19 Chris Obst by agave plants near Pue
-[ 1180s]    [ov/raw] clip=0.94 cut=0.00 q=1.00 seg=0.01 total=0.36 Openverse/flickr: 2023-07-19 Chris Obst by agave plants near Pue
-[ 1185s]    [ov/crop] clip=0.94 cut=0.09 q=0.00 seg=0.04 total=0.20 Openverse/flickr: 2023-07-19 Chris Obst by agave plants near Pue
-[ 1188s]    -> File:Agave Americana with yellow (NL).jpg (CC BY-SA 4.0, Linkin (Alexander Goesten))
-[ 1188s] [plant] pepper — pepper plant
-[ 1196s]    candidates: {'png': 25, 'white': 26, 'habit': 13, 'ov': 18} (+pick 0)
-[ 1304s]    [ov/full] clip=0.99 cut=0.00 q=0.40 seg=0.01 total=0.25 Openverse/wordpress: A potted hot chili plant
-[ 1309s]    [ov/raw] clip=0.99 cut=1.00 q=1.00 seg=0.00 total=0.75 Openverse/wordpress: A potted hot chili plant
-[ 1309s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/wordpress: A potted hot chili plant
-[ 1319s]    [ov/full] clip=0.98 cut=0.40 q=0.89 seg=0.17 total=0.54 Openverse/flickr: Red Chilli Pepper Plant
-[ 1323s]    [ov/crop] clip=0.98 cut=0.81 q=0.40 seg=0.21 total=0.61 Openverse/flickr: Red Chilli Pepper Plant
-[ 1332s]    [ov/full] clip=0.97 cut=0.00 q=0.40 seg=0.00 total=0.25 Openverse/flickr: The vines going up the trees are all pepper pl
-[ 1341s]    [ov/full] clip=0.97 cut=0.01 q=0.10 seg=0.02 total=0.19 Openverse/flickr: 20210702-NRCS-BJOC-053
-[ 1346s]    [ov/raw] clip=0.97 cut=0.00 q=1.00 seg=0.01 total=0.37 Openverse/flickr: 20210702-NRCS-BJOC-053
-[ 1346s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: 20210702-NRCS-BJOC-053
-[ 1350s]    [png/full] skipped: grey or empty cut sat=0.00 File:Chiltepin Cluster.png
-[ 1358s]    [ov/full] clip=0.90 cut=0.00 q=0.40 seg=0.01 total=0.23 Openverse/flickr: Pepper Plant
-[ 1369s]    [png/full] clip=0.73 cut=0.95 q=0.98 seg=0.66 total=0.91 File:Le piment 03.png
-[ 1380s]    [png/full] clip=0.63 cut=0.92 q=0.62 seg=0.76 total=0.83 File:Le piment 01.png
-[ 1388s]    [ov/full] clip=0.42 cut=0.14 q=0.66 seg=0.43 total=0.37 Openverse/flickr: potted chilli
-[ 1397s]    [ov/full] clip=0.38 cut=0.22 q=1.00 seg=0.78 total=0.54 Openverse/flickr: friggitello peppers
-[ 1400s]    -> File:Le piment 03.png (CC BY-SA 4.0, Kalamuh 045)
+[    6s] [clip] ViT-L-14 laion2b_s32b_b82k
+[    6s] [clip] model ready
+[    6s] [plants] to process: ['fig', 'hibiscus', 'lilium']
+[    6s] [plant] fig — fig tree
+[   17s]    avoid filter removed 4
+[   17s]    candidates: {'png': 15, 'white': 33, 'habit': 12, 'ov': 18} (+pick 0)
+[   98s] [clipseg] model ready
+[  135s] [rembg] model isnet-general-use
+[  136s]    [white/full] skipped: grey or empty cut sat=0.00 File:PSM V44 D212 Young fig tree from tejon ranch.jpg
+[  143s]    [ov/full] clip=0.98 cut=0.75 q=1.00 seg=0.83 total=0.86 Openverse/rawpixel: Ficus carica, à Nice (Alpes-Maritimes)
+[  149s]    [ov/full] clip=0.98 cut=0.05 q=0.09 seg=0.03 total=0.21 Openverse/flickr: 2026-09-19_16-00-05_CZ_Pruhonice_garden_JH_S24
+[  156s]    [habit/full] clip=0.98 cut=0.00 q=0.40 seg=0.00 total=0.25 File:Starr 000501-1302 Ficus carica.jpg
+[  159s]    [habit/raw] clip=0.98 cut=0.00 q=0.71 seg=0.00 total=0.31 File:Starr 000501-1302 Ficus carica.jpg
+[  159s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Starr 000501-1302 Ficus carica.jpg
+[  162s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-050517-1519-Ficus carica-habit-Waialua-Molokai (2
+[  165s]    [ov/full] skipped: grey or empty cut sat=0.11 Openverse/flickr: DSC_4673
+[  177s]    cand failed File:Peepul Tree In Wall.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Peepul_Tree_In_Wall.jpg/1173px-Peepul_Tree_In_Wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  183s]    [white/full] clip=0.76 cut=0.99 q=1.00 seg=0.82 total=0.95 File:Bonsai Adam and Eve (PPL2-Enhanced) julesvernex2.jpg
+[  186s]    [ov/full] skipped: grey or empty cut sat=0.07 Openverse/flickr: DSC_4862
+[  186s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: DSC_4862
+[  188s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: DSC_4870
+[  188s]    [ov/raw] skipped: grey or empty cut sat=0.00 Openverse/flickr: DSC_4870
+[  190s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: DSC_4677
+[  192s]    -> File:Bonsai Adam and Eve (PPL2-Enhanced) julesvernex2.jpg (CC BY-SA 4.0, Jules Verne Times Two)
+[  192s] [plant] hibiscus — hibiscus shrub
+[  193s]    pinned only: ['File:Hibiscus Rosa-Sinensis from side in pot.jpg']
+[  201s]    [pick/full] clip=5.99 cut=0.59 q=1.00 seg=0.76 total=10.78 File:Hibiscus Rosa-Sinensis from side in pot.jpg
+[  203s]    -> File:Hibiscus Rosa-Sinensis from side in pot.jpg (CC BY-SA 4.0, Riquix)
+[  203s] [plant] lilium — lily plant with flowers
+[  213s]    candidates: {'png': 23, 'white': 27, 'habit': 17, 'ov': 9} (+pick 0)
+[  295s]    [white/full] clip=0.99 cut=0.87 q=0.10 seg=0.01 total=0.56 File:Lilium Rosemary North - Flickr - peganum (4).jpg
+[  298s]    [white/raw] clip=0.99 cut=0.71 q=0.10 seg=0.01 total=0.50 File:Lilium Rosemary North - Flickr - peganum (4).jpg
+[  302s]    [white/crop] clip=0.99 cut=0.00 q=0.75 seg=0.14 total=0.39 File:Lilium Rosemary North - Flickr - peganum (4).jpg
+[  308s]    [white/full] clip=0.99 cut=0.94 q=0.10 seg=0.00 total=0.58 File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51272765
+[  312s]    [white/raw] clip=0.99 cut=0.85 q=0.10 seg=0.00 total=0.55 File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51272765
+[  312s]    [white/crop] skipped: grey or empty cut sat=0.07 File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (5127
+[  317s]    [ov/full] clip=0.98 cut=0.99 q=1.00 seg=0.68 total=0.92 Openverse/rawpixel: untitled
+[  323s]    [habit/full] clip=0.98 cut=0.28 q=1.00 seg=0.36 total=0.56 File:Lily flower (50988).jpg
+[  326s]    [white/full] skipped: grey or empty cut sat=0.12 File:The best homes in America plant my flowers, why not you
+[  331s]    [ov/full] clip=0.96 cut=0.54 q=1.00 seg=0.46 total=0.68 Openverse/flickr: Lilium 'Matrix', 2017
+[  337s]    [white/full] clip=0.95 cut=0.75 q=1.00 seg=0.81 total=0.89 File:Lilium 'Tiny Crystal' 6 2021 Asiatic Hybrid Lily- (51273492
+[  342s]    [white/full] clip=0.91 cut=0.69 q=1.00 seg=0.82 total=0.86 File:Lilium 'Matrix' 6 2021 Asiatic Hybrid Lily- (51269087210).j
+[  348s]    [ov/full] clip=0.71 cut=0.82 q=0.75 seg=0.80 total=0.78 Openverse/flickr: 2022.08.20_17.55.51_IMG_8942
+[  349s]    -> Openverse/rawpixel: untitled (CC0, rawpixel)
 
-[   15s] [clip] ViT-L-14 laion2b_s32b_b82k
-[   15s] [clip] model ready
-[   15s] [plants] to process: ['fig', 'cypress', 'oleander', 'lantana', 'marigold', 'aloe', 'lettuce']
-[   15s] [plant] fig — fig tree
-[   25s]    candidates: {'png': 17, 'white': 32, 'habit': 14, 'ov': 10} (+pick 0)
-[  113s] [clipseg] model ready
-[  162s] [rembg] model isnet-general-use
-[  164s]    [white/full] skipped: grey or empty cut sat=0.00 File:PSM V44 D212 Young fig tree from tejon ranch.jpg
-[  168s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Fig tree
-[  176s]    [white/full] clip=0.99 cut=0.13 q=0.09 seg=0.16 total=0.32 File:Young Sacred Fig Delhi Park.jpg
-[  180s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Ficus carica 451027968.jpg
-[  188s]    [white/full] clip=0.98 cut=0.00 q=0.09 seg=0.06 total=0.24 File:Indonesian Fig - Strangler Fig (Ficus retusa).jpg
-[  200s]    cand failed File:Peepul Tree In Wall.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Peepul_Tree_In_Wall.jpg/1173px-Peepul_Tree_In_Wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  208s]    [white/full] clip=0.97 cut=0.90 q=0.96 seg=0.41 total=0.84 File:Indonesian Fig (Ficus retusa).jpg
-[  220s]    cand failed File:Britannica Fig Ficus elastica.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Britannica_Fig_Ficus_elastica.png/1047px-Britannica_Fig_Ficus_elastica.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  229s]    [ov/full] clip=0.96 cut=0.18 q=0.54 seg=0.32 total=0.42 Openverse/flickr: Strangler Fig tree
-[  232s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Fairy-lit Fig Tree
-[  240s]    [ov/full] clip=0.92 cut=0.00 q=0.96 seg=0.62 total=0.51 Openverse/flickr: Fig tree cuttings
-[  242s]    -> File:Indonesian Fig (Ficus retusa).jpg (CC BY-SA 4.0, Sogellizer)
-[  242s] [plant] cypress — italian cypress tree
-[  255s]    candidates: {'png': 16, 'white': 8, 'habit': 37, 'ov': 3} (+pick 0)
-[  342s]    [ov/full] clip=1.00 cut=0.60 q=0.40 seg=0.38 total=0.57 Openverse/flickr: Tree
-[  347s]    [ov/crop] clip=1.00 cut=0.56 q=0.75 seg=0.38 total=0.63 Openverse/flickr: Tree
-[  355s]    [white/full] clip=0.98 cut=0.04 q=0.10 seg=0.15 total=0.28 File:Cypresses at L’Ariccia - Sir Charles Lock Eastlake - 67 195
-[  361s]    [png/full] skipped: grey or empty cut sat=0.00 File:Albenga - cimitero di Salea - 2026-09-14 002.png
-[  361s]    [png/crop] skipped: grey or empty cut sat=0.00 File:Albenga - cimitero di Salea - 2026-09-14 002.png
-[  369s]    [habit/full] clip=0.96 cut=0.97 q=0.40 seg=0.86 total=0.83 File:I cipressi della Val D'Orcia.jpg
-[  380s]    [habit/full] clip=0.96 cut=0.00 q=0.40 seg=0.00 total=0.24 File:Cypress Lined Road.jpg
-[  380s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Cypress Lined Road.jpg
-[  392s]    cand failed File:Montelleri.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Montelleri.png/740px-Montelleri.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  400s]    [png/full] clip=0.94 cut=0.83 q=0.40 seg=0.19 total=0.66 File:Real Jardín Botánico Juan Carlos I (RPS 07-06-2014) arboret
-[  406s]    [png/full] skipped: grey or empty cut sat=0.12 File:Cementerio Municipal de Alcalá de Henares (RPS 14-08-20
-[  406s]    [png/crop] skipped: grey or empty cut sat=0.10 File:Cementerio Municipal de Alcalá de Henares (RPS 14-08-20
-[  416s]    [ov/full] clip=0.93 cut=0.00 q=0.40 seg=0.07 total=0.26 Openverse/rawpixel: Countryside. Free public domain CC0
-[  420s]    [ov/crop] clip=0.93 cut=0.01 q=0.40 seg=0.09 total=0.26 Openverse/rawpixel: Countryside. Free public domain CC0
-[  428s]    [ov/full] clip=0.80 cut=0.04 q=1.00 seg=0.80 total=0.55 Openverse/flickr: Giusti Gardens
-[  429s]    -> File:I cipressi della Val D'Orcia.jpg (CC BY-SA 4.0, Carlo cattaneo fotografie)
-[  429s] [plant] oleander — oleander shrub with flowers
-[  437s]    candidates: {'png': 15, 'white': 16, 'habit': 30, 'ov': 3} (+pick 0)
-[  519s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Oleander bush by Prahlad balaji.jpg
-[  523s]    [habit/crop] clip=0.99 cut=0.67 q=1.00 seg=0.86 total=0.84 File:Oleander bush by Prahlad balaji.jpg
-[  534s]    [habit/full] clip=0.99 cut=0.99 q=1.00 seg=0.49 total=0.86 File:Nerium oleander bush (flowers and leaves).jpg
-[  538s]    [habit/crop] clip=0.99 cut=0.02 q=0.09 seg=0.02 total=0.20 File:Nerium oleander bush (flowers and leaves).jpg
-[  548s]    [white/full] clip=0.98 cut=0.82 q=1.00 seg=0.55 total=0.86 File:Nerium oleander (laurier-rose) in pot D150722.jpg
-[  553s]    [white/crop] clip=0.98 cut=0.02 q=0.75 seg=0.30 total=0.44 File:Nerium oleander (laurier-rose) in pot D150722.jpg
-[  561s]    [white/full] clip=0.98 cut=1.00 q=0.75 seg=0.87 total=0.95 File:OleanderInPot.jpg
-[  566s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Oleander bush by Prahlad balaji (cropped).jpg
-[  570s]    [habit/crop] clip=0.98 cut=0.66 q=0.75 seg=0.33 total=0.65 File:Oleander bush by Prahlad balaji (cropped).jpg
-[  580s]    [white/full] clip=0.98 cut=0.83 q=1.00 seg=0.20 total=0.77 File:Nerium oleander (laurier-rose) in pot D220610.jpg
-[  585s]    [white/crop] clip=0.98 cut=0.90 q=1.00 seg=0.22 total=0.80 File:Nerium oleander (laurier-rose) in pot D220610.jpg
-[  597s]    cand failed File:Flickr - schmuela - IMG 7195.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Flickr_-_schmuela_-_IMG_7195.jpg/1200px-Flickr_-_schmuela_-_IMG_7195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  605s]    [white/full] clip=0.93 cut=0.91 q=0.80 seg=0.77 total=0.89 File:Nerium oleander (laurier-rose) in pot D160724.jpg
-[  614s]    [ov/full] clip=0.94 cut=0.77 q=1.00 seg=0.47 total=0.77 Openverse/flickr: Oleander & Candle
-[  619s]    [ov/raw] clip=0.94 cut=0.87 q=1.00 seg=0.34 total=0.77 Openverse/flickr: Oleander & Candle
-[  623s]    [ov/crop] clip=0.94 cut=0.00 q=0.40 seg=0.05 total=0.25 Openverse/flickr: Oleander & Candle
-[  633s]    [ov/full] clip=0.86 cut=0.03 q=0.10 seg=0.06 total=0.19 Openverse/flickr: Oleander flowers
-[  637s]    [ov/crop] clip=0.86 cut=0.00 q=0.10 seg=0.03 total=0.17 Openverse/flickr: Oleander flowers
-[  640s]    -> File:OleanderInPot.jpg (CC BY-SA 4.0, This Photo was taken by Miha Peče.  Feel free to use my photos, but please mention me as the author.  I would much appre)
-[  640s] [plant] lantana — lantana shrub with flowers
-[  651s]    candidates: {'png': 7, 'white': 5, 'habit': 31, 'ov': 4} (+pick 0)
-[  721s]    cand failed File:Lantana camara tree.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Lantana_camara_tree.jpg/891px-Lantana_camara_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  731s]    [habit/full] clip=0.98 cut=0.00 q=0.40 seg=0.01 total=0.25 File:Lantana camara 18zz.jpg
-[  735s]    [habit/raw] clip=0.98 cut=0.00 q=0.40 seg=0.01 total=0.25 File:Lantana camara 18zz.jpg
-[  739s]    [habit/crop] clip=0.98 cut=0.99 q=0.94 seg=0.75 total=0.92 File:Lantana camara 18zz.jpg
-[  749s]    [ov/full] clip=0.97 cut=0.57 q=0.75 seg=0.30 total=0.61 Openverse/flickr: Viburnum lantana 'Mohican' 5/2022 Viburnum D1-
-[  749s]    [ov/crop] skipped: grey or empty cut sat=0.12 Openverse/flickr: Viburnum lantana 'Mohican' 5/2022 Viburnum
-[  753s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Lantana camara shrub.jpg
-[  762s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Lantana camara plant DC1.jpg
-[  768s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Viburnum lantana 'Mohican' 3/2022 Viburnum
-[  772s]    [ov/raw] clip=0.55 cut=0.00 q=0.10 seg=0.00 total=0.11 Openverse/flickr: Viburnum lantana 'Mohican' 3/2022 Viburnum F4-
-[  772s]    [ov/crop] skipped: grey or empty cut sat=0.09 Openverse/flickr: Viburnum lantana 'Mohican' 3/2022 Viburnum
-[  777s]    -> File:Lantana camara 18zz.jpg (CC BY-SA 4.0, Photo by David J. Stang)
-[  777s] [plant] marigold — marigold plant
-[  789s]    candidates: {'png': 20, 'white': 22, 'habit': 30, 'ov': 21} (+pick 0)
-[  901s]    cand failed File:Association potager.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Association_potager.png/640px-Association_potager.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  909s]    [png/full] clip=0.95 cut=0.10 q=0.45 seg=0.23 total=0.41 File:'Vanilla Hybrid' marigold - Tagetes erecta.png
-[  917s]    [ov/full] clip=0.94 cut=0.32 q=0.40 seg=0.84 total=0.57 Openverse/flickr: The Sun in a Flower
-[  927s]    [habit/full] clip=0.87 cut=0.94 q=0.10 seg=0.44 total=0.64 File:Calendula maritima 0030.jpg
-[  932s]    [habit/crop] clip=0.87 cut=0.82 q=1.00 seg=0.83 total=0.87 File:Calendula maritima 0030.jpg
-[  937s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Intercropping coconut n Tagetes erecta.jpg
-[  937s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Intercropping coconut n Tagetes erecta.jpg
-[  937s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Intercropping coconut n Tagetes erecta.jpg
-[  949s]    cand failed File:Calendula officinalis Orange King (pot marigold) (SaatP 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Calendula_officinalis_Orange_King_%28pot_marigold%29_%28SaatPilot%29.jpg/1254px-Calendula_officinalis_Orange_King_%28pot_marigold%29_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  961s]    cand failed File:Calendula officinalis Orange King (pot marigold), view  400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Calendula_officinalis_Orange_King_%28pot_marigold%29%2C_view_2_%28SaatPilot%29.jpg/1254px-Calendula_officinalis_Orange_King_%28pot_marigold%29%2C_view_2_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  970s]    [white/full] clip=0.69 cut=0.90 q=0.75 seg=0.81 total=0.85 File:Calendula officinalis 27122014 (5).jpg
-[  978s]    [ov/full] clip=0.83 cut=0.10 q=1.00 seg=0.81 total=0.58 Openverse/flickr: IMG_0997
-[  981s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Field of Flowers
-[  991s]    [ov/full] clip=0.77 cut=0.57 q=0.10 seg=0.01 total=0.37 Openverse/flickr: Zinnias and Calendula
-[  996s]    [ov/crop] clip=0.77 cut=0.73 q=0.10 seg=0.16 total=0.47 Openverse/flickr: Zinnias and Calendula
-[  996s]    -> File:Calendula maritima 0030.jpg (CC BY-SA 3.0, Esculapio)
-[  996s] [plant] aloe — aloe vera plant
-[ 1008s]    candidates: {'png': 11, 'white': 24, 'habit': 35, 'ov': 9} (+pick 0)
-[ 1023s]    thumb failed Openverse/stocksnap: Green Plant 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/VZGMASNPEV.jpg
-[ 1112s]    [white/full] clip=0.98 cut=0.86 q=0.75 seg=0.67 total=0.85 File:Aloe Vera Plant.JPG
-[ 1117s]    [white/raw] clip=0.98 cut=0.99 q=1.00 seg=0.28 total=0.85 File:Aloe Vera Plant.JPG
-[ 1127s]    [white/full] clip=0.98 cut=0.50 q=0.45 seg=0.55 total=0.62 File:Aloe vera in pot.jpg
-[ 1131s]    [white/crop] clip=0.98 cut=0.65 q=0.98 seg=0.81 total=0.85 File:Aloe vera in pot.jpg
-[ 1143s]    cand failed File:Aloe vera pot.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Aloe_vera_pot.jpg/780px-Aloe_vera_pot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1152s]    [white/full] clip=0.98 cut=0.90 q=0.75 seg=0.64 total=0.86 File:Plant pot at the County Hall, 2020 Salgótarján.jpg
-[ 1162s]    [habit/full] clip=0.98 cut=0.83 q=0.75 seg=0.38 total=0.73 File:Starr-110215-1020-Aloe vera-flowering habit-KiHana Nursery 
-[ 1167s]    [habit/crop] clip=0.98 cut=0.67 q=0.62 seg=0.41 total=0.65 File:Starr-110215-1020-Aloe vera-flowering habit-KiHana Nursery 
-[ 1175s]    [habit/full] clip=0.97 cut=0.96 q=0.94 seg=0.80 total=0.92 File:Aloe vera 101.jpg
-[ 1181s]    [png/full] skipped: grey or empty cut sat=0.12 File:250227-Paignton-Zoo-Gardens-Botanics-Winter-FA-HR-7.png
-[ 1186s]    [png/crop] clip=0.96 cut=0.83 q=0.40 seg=0.00 total=0.62 File:250227-Paignton-Zoo-Gardens-Botanics-Winter-FA-HR-7.png
-[ 1194s]    [white/full] clip=0.96 cut=0.88 q=0.97 seg=0.63 total=0.89 File:Aloe Vera in a metal Pot.jpg
-[ 1199s]    [white/raw] clip=0.96 cut=0.95 q=0.97 seg=0.43 total=0.87 File:Aloe Vera in a metal Pot.jpg
-[ 1207s]    [ov/full] clip=0.95 cut=0.88 q=0.98 seg=0.78 total=0.89 Openverse/flickr: Large aloe vera plant in Spain
-[ 1217s]    [ov/full] clip=0.94 cut=0.43 q=0.10 seg=0.01 total=0.35 Openverse/inaturalist: Aloe vera chinensis
-[ 1222s]    [ov/crop] clip=0.94 cut=0.15 q=0.10 seg=0.01 total=0.24 Openverse/inaturalist: Aloe vera chinensis
-[ 1232s]    [ov/full] clip=0.87 cut=0.02 q=0.10 seg=0.02 total=0.18 Openverse/rawpixel: Free aloe vera close image
-[ 1236s]    [ov/crop] clip=0.87 cut=0.00 q=0.10 seg=0.02 total=0.17 Openverse/rawpixel: Free aloe vera close image
-[ 1241s]    -> File:Aloe vera 101.jpg (CC BY-SA 4.0, Tahir mq)
-[ 1241s] [plant] lettuce — lettuce plant
-[ 1250s]    candidates: {'png': 14, 'white': 29, 'habit': 17, 'ov': 17} (+pick 0)
-[ 1354s]    [habit/full] clip=0.97 cut=0.12 q=0.75 seg=0.35 total=0.44 File:Lettuce (Lactuca sativa) growing in a pot.jpg
-[ 1358s]    [habit/crop] clip=0.97 cut=0.24 q=0.10 seg=0.06 total=0.29 File:Lettuce (Lactuca sativa) growing in a pot.jpg
-[ 1368s]    [ov/full] clip=0.96 cut=0.66 q=0.75 seg=0.55 total=0.70 Openverse/flickr: 20220513-NRCS-BJOC-011
-[ 1373s]    [ov/crop] clip=0.96 cut=0.43 q=1.00 seg=0.64 total=0.69 Openverse/flickr: 20220513-NRCS-BJOC-011
-[ 1381s]    [habit/full] clip=0.96 cut=0.96 q=1.00 seg=0.96 total=0.97 File:Lactuca sativa 'Ashbrook'.jpg
-[ 1387s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: 20211105-FPAC-PJK-2016_TONED
-[ 1395s]    [white/full] clip=0.94 cut=0.97 q=0.92 seg=0.89 total=0.97 File:Leaf lettuce plant in a pot 09.jpg
-[ 1405s]    [white/full] clip=0.91 cut=0.09 q=0.40 seg=0.17 total=0.35 File:Collard greens under urban farming.jpg
-[ 1410s]    [white/crop] clip=0.91 cut=0.80 q=1.00 seg=0.87 total=0.92 File:Collard greens under urban farming.jpg
-[ 1420s]    [white/full] clip=0.89 cut=0.52 q=0.40 seg=0.27 total=0.53 File:Une salade dans un plant 02.jpg
-[ 1425s]    [white/crop] clip=0.89 cut=0.25 q=0.75 seg=0.29 total=0.51 File:Une salade dans un plant 02.jpg
-[ 1433s]    [white/full] clip=0.89 cut=0.96 q=1.00 seg=0.87 total=0.97 File:Leaf lettuce plant in a pot 10.jpg
-[ 1443s]    [ov/full] clip=0.91 cut=0.00 q=0.10 seg=0.04 total=0.18 Openverse/flickr: 20220513-NRCS-BJOC-046
-[ 1448s]    [ov/raw] clip=0.91 cut=0.00 q=0.84 seg=0.01 total=0.33 Openverse/flickr: 20220513-NRCS-BJOC-046
-[ 1452s]    [ov/crop] clip=0.91 cut=0.00 q=0.04 seg=0.00 total=0.16 Openverse/flickr: 20220513-NRCS-BJOC-046
-[ 1462s]    [ov/full] clip=0.37 cut=0.00 q=0.10 seg=0.01 total=0.09 Openverse/rawpixel: Trays lettuce, herbs, rashies, vegetables
-[ 1467s]    [ov/crop] clip=0.37 cut=0.01 q=0.40 seg=0.01 total=0.15 Openverse/rawpixel: Trays lettuce, herbs, rashies, vegetables
-[ 1470s]    -> File:Leaf lettuce plant in a pot 10.jpg (CC BY-SA 4.0, Netha Hussain)
+[    6s] [clip] ViT-L-14 laion2b_s32b_b82k
+[    6s] [clip] model ready
+[    6s] [plants] to process: ['apple', 'lavender', 'cycas']
+[    6s] [plant] apple — apple tree
+[   19s]    candidates: {'png': 10, 'white': 26, 'habit': 32, 'ov': 34} (+pick 0)
+[   94s] [clipseg] model ready
+[  126s] [rembg] model isnet-general-use
+[  129s]    [ov/full] clip=1.00 cut=0.00 q=0.40 seg=0.00 total=0.25 Openverse/flickr: Ozfir in the apple tree garden
+[  131s]    [ov/raw] clip=1.00 cut=0.00 q=0.40 seg=0.00 total=0.25 Openverse/flickr: Ozfir in the apple tree garden
+[  135s]    [white/full] clip=1.00 cut=0.50 q=0.45 seg=0.67 total=0.66 File:Young Pinova apple tree Halle-Zoersel - Belgium (2024).jpg
+[  147s]    cand failed File:Edvard Munch - Apple Tree in the Garden at Ekely - Woll 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Edvard_Munch_-_Apple_Tree_in_the_Garden_at_Ekely_-_Woll_1636.jpg/800px-Edvard_Munch_-_Apple_Tree_in_the_Garden_at_Ekely_-_Woll_1636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  153s]    [habit/full] clip=1.00 cut=0.27 q=0.03 seg=0.11 total=0.31 File:Starr-170909-0075-Malus pumila-Junaluska young fruiting hab
+[  155s]    [habit/crop] clip=1.00 cut=0.00 q=0.00 seg=0.00 total=0.17 File:Starr-170909-0075-Malus pumila-Junaluska young fruiting hab
+[  158s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Gibberd Garden apple tree in blossom Harlow Essex Engla
+[  158s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Gibberd Garden apple tree in blossom Harlow Essex Engla
+[  163s]    [habit/full] clip=0.99 cut=0.01 q=0.10 seg=0.02 total=0.20 File:Starr-090426-6404-Malus pumila-fruiting habit-Kula-Maui (24
+[  167s]    [png/full] clip=0.99 cut=0.13 q=0.93 seg=0.79 total=0.66 File:Fruit tree at Bull Run Mountain Farm (50417535853).png
+[  172s]    [white/full] clip=0.99 cut=0.02 q=0.10 seg=0.03 total=0.24 File:Young apple trees - geograph.org.uk - 6944994.jpg
+[  174s]    [white/raw] clip=0.99 cut=0.01 q=0.10 seg=0.03 total=0.24 File:Young apple trees - geograph.org.uk - 6944994.jpg
+[  176s]    [white/crop] clip=0.99 cut=0.13 q=0.10 seg=0.03 total=0.28 File:Young apple trees - geograph.org.uk - 6944994.jpg
+[  181s]    [ov/full] clip=0.97 cut=0.97 q=0.69 seg=0.47 total=0.79 Openverse/flickr: bare apple tree
+[  183s]    [ov/crop] clip=0.97 cut=0.97 q=0.70 seg=0.45 total=0.78 Openverse/flickr: bare apple tree
+[  188s]    [ov/full] clip=0.74 cut=0.03 q=0.81 seg=0.45 total=0.41 Openverse/flickr: An orchard
+[  189s]    [ov/crop] clip=0.74 cut=0.00 q=0.75 seg=0.46 total=0.39 Openverse/flickr: An orchard
+[  194s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Sunrise over our frozen pasture
+[  196s]    [ov/raw] clip=0.60 cut=0.00 q=0.10 seg=0.00 total=0.12 Openverse/flickr: Sunrise over our frozen pasture
+[  198s]    [ov/crop] clip=0.60 cut=0.03 q=0.87 seg=0.59 total=0.44 Openverse/flickr: Sunrise over our frozen pasture
+[  201s]    -> Openverse/flickr: bare apple tree (CC0, brenkee)
+[  201s] [plant] lavender — lavender bush
+[  215s]    avoid filter removed 1
+[  215s]    candidates: {'png': 9, 'white': 6, 'habit': 35, 'ov': 32} (+pick 0)
+[  285s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Magnificent Lavender Bush
+[  291s]    [ov/raw] clip=0.98 cut=0.00 q=0.40 seg=0.00 total=0.25 Openverse/flickr: 20220710_Donauparkwalk_073
+[  291s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: 20220710_Donauparkwalk_073
+[  295s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli 
+[  295s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli 
+[  298s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr 070621-7408 Lavandula angustifolia.jpg
+[  298s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Starr 070621-7408 Lavandula angustifolia.jpg
+[  305s]    [habit/full] clip=0.98 cut=0.66 q=0.10 seg=0.05 total=0.45 File:Starr 070621-7410 Lavandula angustifolia.jpg
+[  305s]    [habit/crop] skipped: grey or empty cut sat=0.12 File:Starr 070621-7410 Lavandula angustifolia.jpg
+[  310s]    [ov/full] clip=0.97 cut=0.00 q=0.10 seg=0.17 total=0.23 Openverse/flickr: 20220710_Donauparkwalk_071
+[  310s]    [ov/crop] skipped: grey or empty cut sat=0.11 Openverse/flickr: 20220710_Donauparkwalk_071
+[  322s]    cand failed File:Lavendelfeld.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lavendelfeld.png/800px-Lavendelfeld.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  334s]    cand failed File:Chrysolina americana (10.3897-BDJ.9.e61349) Figure 2.pn 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chrysolina_americana_%2810.3897-BDJ.9.e61349%29_Figure_2.png/953px-Chrysolina_americana_%2810.3897-BDJ.9.e61349%29_Figure_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  338s]    [ov/full] clip=0.97 cut=0.98 q=1.00 seg=0.87 total=0.96 Openverse/flickr: 20230425_Terrasse_011
+[  342s]    [ov/full] skipped: grey or empty cut sat=0.07 Openverse/flickr: 20220710_Donauparkwalk_070
+[  345s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: nature_blooming_lavender_flower_009
+[  347s]    [ov/crop] clip=0.90 cut=0.82 q=0.10 seg=0.04 total=0.50 Openverse/flickr: nature_blooming_lavender_flower_009
+[  348s]    -> Openverse/flickr: 20230425_Terrasse_011 (CC BY 2.0, Tauralbus)
+[  348s] [plant] cycas — sago palm cycas plant
+[  349s]    pinned only: ['File:Cycas revoluta (Tangopaso) D260621 1.jpg']
+[  354s]    [pick/full] clip=5.82 cut=0.93 q=0.97 seg=0.53 total=10.85 File:Cycas revoluta (Tangopaso) D260621 1.jpg
+[  358s]    -> File:Cycas revoluta (Tangopaso) D260621 1.jpg (Public domain, Tangopaso)
 
-[   16s] [clip] ViT-L-14 laion2b_s32b_b82k
-[   16s] [clip] model ready
-[   16s] [plants] to process: ['apricot', 'thuja', 'hibiscus', 'jasmine', 'tulip', 'cycas', 'mint']
-[   16s] [plant] apricot — apricot tree
-[   26s]    candidates: {'png': 17, 'white': 24, 'habit': 25, 'ov': 8} (+pick 0)
-[   64s] [clipseg] model ready
-[   94s] [rembg] model isnet-general-use
-[   96s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Apricot trees with drip irrigation, Tet Va
-[   96s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Apricot trees with drip irrigation, Tet Va
-[   99s]    [white/raw] skipped: grey or empty cut sat=0.00 File:Young trees by The Apricot Centre - geograph.org.uk - 6
-[   99s]    [white/crop] skipped: grey or empty cut sat=0.11 File:Young trees by The Apricot Centre - geograph.org.uk - 6
-[  103s]    [ov/full] clip=0.98 cut=0.31 q=0.40 seg=0.04 total=0.37 Openverse/flickr: Apricot tree with cloudy sky in the background
-[  106s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: April 8-apricot tree
-[  108s]    [ov/raw] clip=0.98 cut=0.00 q=0.40 seg=0.00 total=0.25 Openverse/flickr: April 8-apricot tree
-[  108s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: April 8-apricot tree
-[  111s]    [white/full] clip=0.98 cut=0.91 q=1.00 seg=0.46 total=0.87 File:Prunus Apricot Copped Hall walled Kitchen Garden, Epping, E
-[  113s]    [white/full] skipped: grey or empty cut sat=0.00 File:Prunus Apricot Copped Hall walled Kitchen Garden, Eppin
-[  116s]    [white/raw] skipped: grey or empty cut sat=0.00 File:A YOUNG APRICOT ORCHARD.jpg
-[  116s]    [white/crop] skipped: grey or empty cut sat=0.11 File:A YOUNG APRICOT ORCHARD.jpg
-[  128s]    cand failed File:Planting guide (16375197245).jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Planting_guide_%2816375197245%29.jpg/1174px-Planting_guide_%2816375197245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  132s]    [ov/full] clip=0.96 cut=0.07 q=0.40 seg=0.02 total=0.27 Openverse/rawpixel: Apricot Trees, 7 years old
-[  135s]    [ov/full] clip=0.77 cut=0.03 q=0.40 seg=0.05 total=0.24 Openverse/flickr: Siberian Apricot tree at apple valley
-[  139s]    [ov/full] clip=0.48 cut=0.22 q=0.80 seg=0.61 total=0.48 Openverse/flickr: Apricot Tree
-[  143s]    -> File:Prunus Apricot Copped Hall walled Kitchen Garden, Epping, Essex, England 01.jpg (CC BY-SA 4.0, Acabashi)
-[  143s] [plant] thuja — thuja conifer shrub
-[  156s]    candidates: {'png': 3, 'white': 0, 'habit': 39, 'ov': 7} (+pick 0)
-[  186s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Thuja occidentalis 'DeGroot Emerald Spire'
-[  190s]    [ov/full] clip=0.96 cut=0.00 q=0.10 seg=0.01 total=0.19 Openverse/flickr: Chamaecyparis pisifera 'Sungold' 3/2022 Sawara
-[  193s]    [ov/raw] skipped: grey or empty cut sat=0.00 Openverse/flickr: Thuja occidentalis 'Woodwardii' 2/2022 Arb
-[  195s]    [ov/crop] clip=0.96 cut=0.00 q=0.10 seg=0.02 total=0.19 Openverse/flickr: Thuja occidentalis 'Woodwardii' 2/2022 Arb G4-
-[  197s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Thuja occidentalis 'Woodwardii' 11/2021 Ar
-[  199s]    [ov/raw] clip=0.95 cut=0.02 q=0.10 seg=0.00 total=0.19 Openverse/flickr: Thuja occidentalis 'Woodwardii' 11/2021 Arb-
-[  201s]    [ov/crop] clip=0.95 cut=0.06 q=0.45 seg=0.34 total=0.36 Openverse/flickr: Thuja occidentalis 'Woodwardii' 11/2021 Arb-
-[  205s]    [habit/full] clip=0.94 cut=0.00 q=0.40 seg=0.01 total=0.24 File:Thuja occidentalis in Komsomolsky Square - Efremov, Russia2
-[  208s]    [habit/full] clip=0.94 cut=0.97 q=0.99 seg=0.78 total=0.92 File:Platycladus orientalis 'Golden Ball' kz01.jpg
-[  212s]    [ov/full] clip=0.77 cut=0.86 q=1.00 seg=0.86 total=0.87 Openverse/flickr: Thuja occidentalis 'Hetz Midget' 3/2022 Arb G1
-[  214s]    -> File:Platycladus orientalis 'Golden Ball' kz01.jpg (CC BY-SA 4.0, Krzysztof Ziarnek, Kenraiz)
-[  214s] [plant] hibiscus — hibiscus shrub
-[  224s]    candidates: {'png': 14, 'white': 5, 'habit': 43, 'ov': 10} (+pick 0)
-[  270s]    [ov/full] clip=1.00 cut=0.07 q=0.45 seg=0.48 total=0.41 Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 7/2022 Rose o
-[  272s]    [ov/crop] clip=1.00 cut=0.44 q=1.00 seg=0.39 total=0.64 Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 7/2022 Rose o
-[  278s]    [ov/crop] clip=1.00 cut=0.61 q=0.10 seg=0.06 total=0.44 Openverse/flickr: Hibiscus syriacus 7/2021 Rose of Sharon-
-[  282s]    [ov/full] clip=0.99 cut=0.49 q=0.40 seg=0.30 total=0.51 Openverse/flickr: Hibiscus syriacus 'Purple Pillar' 3/2022 Rose 
-[  284s]    [ov/crop] clip=0.99 cut=0.00 q=0.00 seg=0.01 total=0.17 Openverse/flickr: Hibiscus syriacus 'Purple Pillar' 3/2022 Rose 
-[  288s]    [white/full] clip=0.99 cut=0.59 q=1.00 seg=0.76 total=0.82 File:Hibiscus Rosa-Sinensis from side in pot.jpg
-[  290s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 4/2
-[  292s]    [ov/raw] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 4/2022 
-[  297s]    [habit/full] clip=0.98 cut=0.46 q=0.10 seg=0.43 total=0.47 File:Hibiscus rosa-sinensis plant 1.jpg
-[  299s]    [habit/raw] clip=0.98 cut=0.95 q=1.00 seg=0.09 total=0.75 File:Hibiscus rosa-sinensis plant 1.jpg
-[  300s]    [habit/crop] clip=0.98 cut=0.12 q=1.00 seg=0.61 total=0.56 File:Hibiscus rosa-sinensis plant 1.jpg
-[  304s]    [png/full] clip=0.93 cut=0.50 q=0.40 seg=0.63 total=0.65 File:Bunga Sepatu Liar.png
-[  309s]    [png/full] clip=0.91 cut=0.01 q=0.45 seg=0.06 total=0.32 File:Hibiscus rosa-sinensis 'Orange'.png
-[  310s]    [png/raw] clip=0.91 cut=0.01 q=1.00 seg=0.05 total=0.43 File:Hibiscus rosa-sinensis 'Orange'.png
-[  312s]    [png/crop] clip=0.91 cut=0.28 q=1.00 seg=0.91 total=0.75 File:Hibiscus rosa-sinensis 'Orange'.png
-[  318s]    [ov/full] clip=0.97 cut=0.00 q=0.40 seg=0.00 total=0.24 Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 3/2022 Rose o
-[  320s]    [ov/raw] clip=0.97 cut=0.00 q=0.10 seg=0.00 total=0.19 Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 3/2022 Rose o
-[  320s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Hibiscus syriacus 'BLUE CHIFFON' 3/2022 Ro
-[  326s]    [ov/full] clip=0.95 cut=0.95 q=0.45 seg=0.44 total=0.72 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 23W36 R
-[  328s]    [ov/crop] clip=0.95 cut=0.80 q=0.02 seg=0.19 total=0.52 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 23W36 R
-[  332s]    [ov/full] clip=0.93 cut=0.90 q=1.00 seg=0.95 total=0.94 Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 'MINDOU
-[  333s]    -> Openverse/flickr: Hibiscus syriacus 'French Cabaret Red' 'MINDOUR1' 9/2021 Rose of Sharon- (CC BY-SA 2.0, F. D. Richards)
-[  333s] [plant] jasmine — jasmine shrub
-[  343s]    candidates: {'png': 17, 'white': 3, 'habit': 39, 'ov': 11} (+pick 0)
-[  388s]    [ov/full] clip=0.99 cut=0.00 q=0.10 seg=0.07 total=0.20 Openverse/flickr: Abelia mosanensis 'SWEET EMOTIONS' 3/2022 Abel
-[  388s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Abelia mosanensis 'SWEET EMOTIONS' 3/2022 
-[  389s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Abelia mosanensis 3/2022 Korean Abelia j2-
-[  391s]    [ov/raw] clip=0.98 cut=0.45 q=0.10 seg=0.00 total=0.36 Openverse/flickr: Abelia mosanensis 3/2022 Korean Abelia j2-
-[  396s]    [ov/crop] clip=0.98 cut=0.00 q=0.40 seg=0.03 total=0.25 Openverse/flickr: Dadmari (Konkani: दादमारी)
-[  400s]    [habit/crop] clip=0.97 cut=0.00 q=0.45 seg=0.10 total=0.28 File:Jasminum officinale Fiona Sunrise Golden Poet's Jasmine in 
-[  405s]    [habit/crop] clip=0.96 cut=0.00 q=0.75 seg=0.16 total=0.36 File:Jasminum officinale Fiona Sunrise Golden Poet's Jasmine in 
-[  408s]    [habit/full] clip=0.94 cut=0.02 q=0.10 seg=0.12 total=0.22 File:Jasminum sambac in China.jpg
-[  411s]    [png/full] skipped: grey or empty cut sat=0.00 File:Sambak lesmin Alpin 1735.png
-[  411s]    [png/crop] skipped: grey or empty cut sat=0.00 File:Sambak lesmin Alpin 1735.png
-[  415s]    [ov/full] clip=0.78 cut=0.06 q=0.10 seg=0.02 total=0.18 Openverse/flickr: Jasmine
-[  417s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/rawpixel: untitled
-[  421s]    [ov/full] clip=0.67 cut=0.72 q=1.00 seg=0.00 total=0.59 Openverse/inaturalist: barbados gooseberry, bugambilia blanca, c
-[  421s]    !! no usable photo for jasmine
-[  421s] [plant] tulip — clump of tulip plants
-[  430s]    candidates: {'png': 15, 'white': 18, 'habit': 27, 'ov': 5} (+pick 0)
-[  475s]    [ov/full] clip=0.99 cut=0.92 q=1.00 seg=0.33 total=0.80 Openverse/flickr: planted barrel
-[  477s]    [ov/raw] clip=0.99 cut=0.99 q=1.00 seg=0.15 total=0.78 Openverse/flickr: planted barrel
-[  479s]    [ov/crop] clip=0.99 cut=0.04 q=0.75 seg=0.31 total=0.41 Openverse/flickr: planted barrel
-[  484s]    [white/full] clip=0.98 cut=0.69 q=0.69 seg=0.57 total=0.75 File:Tulipa05RA.jpg
-[  485s]    [white/crop] clip=0.98 cut=0.07 q=0.72 seg=0.84 total=0.59 File:Tulipa05RA.jpg
-[  488s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Frühlingsallee Tulpenblüte 2010 (1).jpg
-[  492s]    [habit/full] clip=0.97 cut=0.92 q=1.00 seg=0.00 total=0.71 File:Wilted flowers on Friedhof Obermenzing 01.jpg
-[  495s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Tulip Field Tulips Red Holland Nature Flowers.jpg
-[  495s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Tulip Field Tulips Red Holland Nature Flowers.jpg
-[  498s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/rawpixel: untitled
-[  500s]    [ov/crop] clip=0.95 cut=0.01 q=0.00 seg=0.00 total=0.16 Openverse/rawpixel: untitled
-[  504s]    [white/full] clip=0.73 cut=0.22 q=0.75 seg=0.75 total=0.58 File:Flowers (16264707987).jpg
-[  506s]    [white/raw] clip=0.73 cut=0.21 q=1.00 seg=0.47 total=0.56 File:Flowers (16264707987).jpg
-[  511s]    [white/full] clip=0.66 cut=0.09 q=1.00 seg=0.33 total=0.47 File:Bulbs roses plants of all kinds for winter blooming (157733
-[  511s]    [white/crop] skipped: grey or empty cut sat=0.10 File:Bulbs roses plants of all kinds for winter blooming (15
-[  513s]    -> Openverse/flickr: planted barrel (CC BY 2.0, conall..)
-[  513s] [plant] cycas — sago palm cycas plant
-[  523s]    candidates: {'png': 12, 'white': 14, 'habit': 30, 'ov': 0} (+pick 0)
-[  560s]    [habit/full] clip=0.92 cut=0.38 q=0.10 seg=0.07 total=0.34 File:Cycas revoluta from Sirsi, Karnataka.jpg
-[  562s]    [habit/crop] clip=0.92 cut=0.76 q=0.10 seg=0.06 total=0.48 File:Cycas revoluta from Sirsi, Karnataka.jpg
-[  566s]    [habit/full] clip=0.91 cut=0.04 q=0.10 seg=0.02 total=0.19 File:Sago palm plant image.jpg
-[  574s]    [png/full] clip=0.88 cut=0.79 q=1.00 seg=0.77 total=0.90 File:Sago palm, St.Augustine, Fla, from Robert N. Dennis collect
-[  576s]    [png/raw] clip=0.88 cut=0.79 q=1.00 seg=0.46 total=0.83 File:Sago palm, St.Augustine, Fla, from Robert N. Dennis collect
-[  580s]    [white/full] clip=0.87 cut=0.17 q=0.40 seg=0.05 total=0.34 File:Cycas revoluta-France 2025-feuillaison-a3.jpg
-[  585s]    [habit/full] clip=0.86 cut=0.06 q=0.10 seg=0.02 total=0.19 File:2016 Cycas revoluta. Funchal. Madeira. Portugal-111.jpg
-[  586s]    [habit/raw] clip=0.86 cut=0.33 q=0.75 seg=0.01 total=0.43 File:2016 Cycas revoluta. Funchal. Madeira. Portugal-111.jpg
-[  588s]    [habit/crop] clip=0.86 cut=0.00 q=0.10 seg=0.03 total=0.17 File:2016 Cycas revoluta. Funchal. Madeira. Portugal-111.jpg
-[  593s]    [habit/full] clip=0.85 cut=0.00 q=0.10 seg=0.04 total=0.18 File:Cycas revoluta sago palm.jpg
-[  593s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Cycas revoluta sago palm.jpg
-[  596s]    [white/full] clip=0.81 cut=0.93 q=0.97 seg=0.53 total=0.86 File:Cycas revoluta (Tangopaso) D260621 1.jpg
-[  601s]    [white/full] clip=0.78 cut=0.89 q=1.00 seg=0.54 total=0.85 File:Cycas revoluta (Tangopaso) D260625 1.jpg
-[  603s]    [white/crop] clip=0.78 cut=0.84 q=1.00 seg=0.51 total=0.82 File:Cycas revoluta (Tangopaso) D260625 1.jpg
-[  606s]    -> File:Sago palm, St.Augustine, Fla, from Robert N. Dennis collection of stereoscopic views.png (Public domain, Unknown artistUnknown artist)
-[  606s] [plant] mint — mint plant
-[  617s]    candidates: {'png': 11, 'white': 26, 'habit': 28, 'ov': 22} (+pick 0)
-[  676s]    [ov/full] clip=1.00 cut=1.00 q=1.00 seg=0.77 total=0.94 Openverse/rawpixel: Overhead shot green potted plant
-[  681s]    [ov/full] clip=0.99 cut=0.31 q=0.40 seg=0.29 total=0.44 Openverse/rawpixel: Plants dessert L'Eto Caffe London
-[  682s]    [ov/raw] clip=0.99 cut=1.00 q=0.75 seg=0.20 total=0.75 Openverse/rawpixel: Plants dessert L'Eto Caffe London
-[  684s]    [ov/crop] clip=0.99 cut=0.51 q=1.00 seg=0.56 total=0.70 Openverse/rawpixel: Plants dessert L'Eto Caffe London
-[  687s]    [white/raw] skipped: grey or empty cut sat=0.00 File:Mint plants.jpg
-[  689s]    [white/crop] clip=0.98 cut=0.07 q=0.40 seg=0.01 total=0.32 File:Mint plants.jpg
-[  693s]    [ov/full] clip=0.98 cut=0.98 q=1.00 seg=0.87 total=0.95 Openverse/rawpixel: Plectranthus verticillatus ceramic pot
-[  696s]    [ov/full] clip=0.98 cut=0.69 q=1.00 seg=0.69 total=0.80 Openverse/flickr: Mint Plant
-[  701s]    [ov/full] clip=0.97 cut=0.00 q=0.75 seg=0.02 total=0.32 Openverse/rawpixel: Mint grows Perkins' Good Earth
-[  702s]    [ov/raw] clip=0.97 cut=0.68 q=1.00 seg=0.02 total=0.63 Openverse/rawpixel: Mint grows Perkins' Good Earth
-[  714s]    cand failed File:Ocimum basilicum, lemon basil, view 2 (SaatPilot).jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ocimum_basilicum%2C_lemon_basil%2C_view_2_%28SaatPilot%29.jpg/1254px-Ocimum_basilicum%2C_lemon_basil%2C_view_2_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  726s]    cand failed File:Ocimum basilicum, lemon basil (SaatPilot).jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ocimum_basilicum%2C_lemon_basil_%28SaatPilot%29.jpg/1254px-Ocimum_basilicum%2C_lemon_basil_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  730s]    [ov/full] clip=0.96 cut=0.93 q=1.00 seg=0.95 total=0.95 Openverse/rawpixel: Basil Garden Plant
-[  734s]    [ov/full] clip=0.87 cut=0.00 q=0.45 seg=0.00 total=0.24 Openverse/rawpixel: Toy camera
-[  735s]    [ov/raw] clip=0.87 cut=0.00 q=1.00 seg=0.00 total=0.35 Openverse/rawpixel: Toy camera
-[  739s]    -> Openverse/rawpixel: Plectranthus verticillatus ceramic pot (CC0, rawpixel)
+[    6s] [clip] ViT-L-14 laion2b_s32b_b82k
+[    6s] [clip] model ready
+[    6s] [plants] to process: ['almond', 'photinia', 'pennisetum']
+[    6s] [plant] almond — almond tree
+[   19s]    avoid filter removed 10
+[   19s]    candidates: {'png': 19, 'white': 23, 'habit': 27, 'ov': 24} (+pick 0)
+[   78s] [clipseg] model ready
+[  109s] [rembg] model isnet-general-use
+[  113s]    [ov/full] clip=1.00 cut=1.00 q=0.96 seg=0.54 total=0.88 Openverse/flickr: Flowering Almond tree
+[  118s]    [white/full] clip=0.99 cut=0.00 q=0.40 seg=0.00 total=0.29 File:Landeanflug 24L - panoramio (4).jpg
+[  118s]    [white/crop] skipped: grey or empty cut sat=0.00 File:Landeanflug 24L - panoramio (4).jpg
+[  122s]    [white/full] clip=0.99 cut=0.37 q=0.40 seg=0.04 total=0.44 File:AlmondTreeYoung.jpg
+[  124s]    [ov/raw] skipped: grey or empty cut sat=0.00 Openverse/flickr: Newly irrigated almond trees, Segura River
+[  124s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Newly irrigated almond trees, Segura River
+[  129s]    [ov/full] clip=0.99 cut=0.65 q=0.09 seg=0.02 total=0.44 Openverse/flickr: Pods on Almond Tree Valley of the Temples Agri
+[  134s]    [ov/full] clip=0.98 cut=0.99 q=0.40 seg=0.45 total=0.74 Openverse/wordpress: A serene landscape featuring a row of almon
+[  136s]    [ov/crop] clip=0.98 cut=1.00 q=1.00 seg=0.47 total=0.86 Openverse/wordpress: A serene landscape featuring a row of almon
+[  148s]    cand failed File:Dictionnaire de la Bible - F. Vigouroux - Tome I 111 Am 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dictionnaire_de_la_Bible_-_F._Vigouroux_-_Tome_I_111_Amandier1.png/557px-Dictionnaire_de_la_Bible_-_F._Vigouroux_-_Tome_I_111_Amandier1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  154s]    [png/full] skipped: grey or empty cut sat=0.00 File:Бадем – силует 1.png
+[  154s]    [png/crop] skipped: grey or empty cut sat=0.00 File:Бадем – силует 1.png
+[  156s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Closeup of Almond Tree Valley of the Templ
+[  162s]    [ov/full] clip=0.97 cut=0.00 q=0.10 seg=0.01 total=0.19 Openverse/wordpress: Almond blossom
+[  162s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/wordpress: Almond blossom
+[  164s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/rawpixel: Grim almond tree
+[  173s]    -> Openverse/flickr: Flowering Almond tree (CC BY 2.0, Dave_S.)
+[  173s] [plant] photinia — photinia red robin shrub
+[  184s]    candidates: {'png': 0, 'white': 0, 'habit': 21, 'ov': 1} (+pick 0)
+[  207s]    [habit/full] clip=0.99 cut=0.95 q=0.75 seg=0.47 total=0.80 File:Rare oaks from Chris Pattison - Flickr - peganum.jpg
+[  209s]    [habit/raw] clip=0.99 cut=0.83 q=1.00 seg=0.21 total=0.74 File:Rare oaks from Chris Pattison - Flickr - peganum.jpg
+[  211s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Photinia fraseri A.jpg
+[  211s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Photinia fraseri A.jpg
+[  214s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Kelvedon Hall wall arch with Photinia x fraseri Kelvedo
+[  216s]    [habit/raw] clip=0.92 cut=0.00 q=0.40 seg=0.00 total=0.24 File:Kelvedon Hall wall arch with Photinia x fraseri Kelvedon Ha
+[  216s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Kelvedon Hall wall arch with Photinia x fraseri Kelvedo
+[  218s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Photinia fraseri 'Red Robin'.jpg
+[  221s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Abbess Roding Essex England - Photinia × fraseri.jpg
+[  223s]    [habit/crop] clip=0.81 cut=0.00 q=0.10 seg=0.03 total=0.17 File:Abbess Roding Essex England - Photinia × fraseri.jpg
+[  228s]    [habit/full] clip=0.80 cut=0.87 q=0.10 seg=0.12 total=0.52 File:Red Tip Photinia Photinia × fraseri Waterperry Gardens Oxfo
+[  230s]    [habit/crop] clip=0.80 cut=0.77 q=0.10 seg=0.11 total=0.48 File:Red Tip Photinia Photinia × fraseri Waterperry Gardens Oxfo
+[  233s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Spring Colours
+[  236s]    -> File:Rare oaks from Chris Pattison - Flickr - peganum.jpg (CC BY-SA 2.0, peganum from Small Dole, England)
+[  236s] [plant] pennisetum — fountain grass plant
+[  248s]    candidates: {'png': 10, 'white': 0, 'habit': 43, 'ov': 8} (+pick 0)
+[  298s]    [habit/full] clip=0.97 cut=0.83 q=0.90 seg=0.59 total=0.81 File:Back Container (2616468663).jpg
+[  300s]    [habit/crop] clip=0.97 cut=0.15 q=0.87 seg=0.60 total=0.55 File:Back Container (2616468663).jpg
+[  303s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pennisetum alopecuroides 'Hameln' 8/2021 F
+[  305s]    [ov/crop] clip=0.97 cut=0.07 q=0.10 seg=0.02 total=0.22 Openverse/flickr: Pennisetum alopecuroides 'Hameln' 8/2021 Fount
+[  308s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pennisetum alopecuroides 'Hameln' WW45 Fou
+[  312s]    [habit/full] clip=0.94 cut=0.88 q=0.43 seg=0.21 total=0.63 File:Lampenputzergras im Schrebergarten.jpg
+[  315s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr 040723-0534 Pennisetum setaceum.jpg
+[  317s]    [habit/raw] clip=0.91 cut=0.00 q=0.08 seg=0.00 total=0.17 File:Starr 040723-0534 Pennisetum setaceum.jpg
+[  319s]    [habit/crop] clip=0.91 cut=0.26 q=0.40 seg=0.73 total=0.52 File:Starr 040723-0534 Pennisetum setaceum.jpg
+[  326s]    [ov/full] clip=0.51 cut=0.00 q=0.10 seg=0.01 total=0.11 Openverse/flickr: Fountain Grass
+[  326s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Fountain Grass
+[  331s]    [ov/full] clip=0.49 cut=0.03 q=0.10 seg=0.03 total=0.12 Openverse/flickr: Pennisetum alopecuroides 'Jambalaya' WW43 Foun
+[  333s]    [ov/crop] clip=0.49 cut=0.47 q=0.10 seg=0.06 total=0.30 Openverse/flickr: Pennisetum alopecuroides 'Jambalaya' WW43 Foun
+[  342s]    -> File:Back Container (2616468663).jpg (CC BY-SA 2.0, daryl_mitchell from Saskatoon, Saskatchewan, Canada)
 
-[   23s] [clip] ViT-L-14 laion2b_s32b_b82k
-[   23s] [clip] model ready
-[   23s] [plants] to process: ['apple', 'jacaranda', 'lavender', 'wisteria', 'hyacinth', 'opuntia', 'vine']
-[   23s] [plant] apple — apple tree
-[   33s]    candidates: {'png': 10, 'white': 26, 'habit': 35, 'ov': 10} (+pick 0)
-[   79s] [clipseg] model ready
-[  116s] [rembg] model isnet-general-use
-[  119s]    [white/full] clip=1.00 cut=0.50 q=0.45 seg=0.67 total=0.66 File:Young Pinova apple tree Halle-Zoersel - Belgium (2024).jpg
-[  125s]    [habit/full] clip=1.00 cut=0.27 q=0.03 seg=0.11 total=0.31 File:Starr-170909-0075-Malus pumila-Junaluska young fruiting hab
-[  127s]    [habit/crop] clip=1.00 cut=0.00 q=0.00 seg=0.00 total=0.17 File:Starr-170909-0075-Malus pumila-Junaluska young fruiting hab
-[  132s]    [habit/full] clip=0.99 cut=0.01 q=0.10 seg=0.02 total=0.20 File:Starr-090426-6404-Malus pumila-fruiting habit-Kula-Maui (24
-[  137s]    [habit/full] clip=0.99 cut=0.06 q=0.09 seg=0.04 total=0.22 File:Starr-170923-0281-Malus pumila-Dorsett Golden flowering fru
-[  139s]    [habit/crop] clip=0.99 cut=0.00 q=0.09 seg=0.03 total=0.19 File:Starr-170923-0281-Malus pumila-Dorsett Golden flowering fru
-[  143s]    [png/full] clip=0.99 cut=0.13 q=0.93 seg=0.79 total=0.66 File:Fruit tree at Bull Run Mountain Farm (50417535853).png
-[  148s]    [habit/full] clip=0.99 cut=0.03 q=0.30 seg=0.27 total=0.31 File:Starr-130809-2921-Malus pumila-Cv Gordon habit-Kula-Maui (2
-[  149s]    [habit/crop] clip=0.99 cut=0.00 q=0.57 seg=0.32 total=0.36 File:Starr-130809-2921-Malus pumila-Cv Gordon habit-Kula-Maui (2
-[  154s]    [white/full] clip=0.99 cut=0.02 q=0.10 seg=0.03 total=0.24 File:Young apple trees - geograph.org.uk - 6944994.jpg
-[  156s]    [white/raw] clip=0.99 cut=0.01 q=0.10 seg=0.03 total=0.24 File:Young apple trees - geograph.org.uk - 6944994.jpg
-[  158s]    [white/crop] clip=0.99 cut=0.13 q=0.10 seg=0.03 total=0.28 File:Young apple trees - geograph.org.uk - 6944994.jpg
-[  162s]    [white/full] clip=0.95 cut=0.05 q=0.10 seg=0.12 total=0.27 File:Apple tree in bloom towards Großer Feldberg, Ehrenbach.jpg
-[  166s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: a haircut for the new orchard
-[  168s]    [ov/raw] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 Openverse/flickr: a haircut for the new orchard
-[  168s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: a haircut for the new orchard
-[  172s]    [ov/full] clip=0.98 cut=0.00 q=0.10 seg=0.01 total=0.19 Openverse/flickr: Southwell, Archbishop's Palace and Gardens
-[  177s]    [ov/raw] skipped: grey or empty cut sat=0.00 Openverse/flickr: Ranger's orchard
-[  179s]    [ov/crop] clip=0.97 cut=0.49 q=0.75 seg=0.27 total=0.57 Openverse/flickr: Ranger's orchard
-[  179s]    !! no usable photo for apple
-[  179s] [plant] jacaranda — jacaranda tree
-[  190s]    candidates: {'png': 7, 'white': 1, 'habit': 36, 'ov': 7} (+pick 0)
-[  227s]    [habit/full] clip=0.98 cut=0.83 q=0.75 seg=0.29 total=0.71 File:Jacaranda (Jacaranda mimosifolia) - Lisbon - Portugal.jpg
-[  229s]    [habit/crop] clip=0.98 cut=0.90 q=0.75 seg=0.26 total=0.72 File:Jacaranda (Jacaranda mimosifolia) - Lisbon - Portugal.jpg
-[  234s]    [ov/full] clip=0.96 cut=0.14 q=0.07 seg=0.09 total=0.25 Openverse/flickr: Jacaranda trees in backlight
-[  239s]    [habit/full] clip=0.95 cut=0.00 q=0.10 seg=0.01 total=0.18 File:Jacaranda (Jacaranda mimosifolia) at Penafiel Palace - Lisb
-[  240s]    [habit/crop] clip=0.95 cut=0.00 q=0.40 seg=0.00 total=0.24 File:Jacaranda (Jacaranda mimosifolia) at Penafiel Palace - Lisb
-[  243s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Jacaranda tree .jpg
-[  243s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Jacaranda tree .jpg
-[  246s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Jacaranda tree 2.jpg
-[  248s]    [habit/crop] clip=0.91 cut=0.01 q=0.10 seg=0.01 total=0.18 File:Jacaranda tree 2.jpg
-[  261s]    cand failed File:Blue jacaranda tree.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Blue_jacaranda_tree.png/1261px-Blue_jacaranda_tree.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  265s]    [png/full] clip=0.64 cut=0.00 q=0.75 seg=0.35 total=0.41 File:The Jacaranda Lounge at VRTO by Whystler and Keram Malicki-
-[  267s]    [png/raw] clip=0.64 cut=0.00 q=0.78 seg=0.14 total=0.36 File:The Jacaranda Lounge at VRTO by Whystler and Keram Malicki-
-[  267s]    [png/crop] skipped: grey or empty cut sat=0.00 File:The Jacaranda Lounge at VRTO by Whystler and Keram Mali
-[  271s]    [white/full] clip=0.42 cut=0.12 q=0.56 seg=0.26 total=0.34 File:Grafton White Jacaranda-04 (22692743725).jpg
-[  277s]    [ov/full] clip=0.83 cut=0.00 q=0.10 seg=0.06 total=0.17 Openverse/flickr: Jacaranda trees in bloom
-[  279s]    [ov/crop] clip=0.83 cut=0.72 q=1.00 seg=0.41 total=0.72 Openverse/flickr: Jacaranda trees in bloom
-[  284s]    [ov/full] clip=0.82 cut=0.03 q=0.75 seg=0.38 total=0.40 Openverse/flickr: This Evenings Sunset 6/29/22
-[  285s]    [ov/crop] clip=0.82 cut=0.26 q=1.00 seg=0.31 total=0.52 Openverse/flickr: This Evenings Sunset 6/29/22
-[  290s]    [ov/full] clip=0.49 cut=0.72 q=0.95 seg=0.31 total=0.62 Openverse/flickr: My Jacaranda Tree SOOC (Also in Alexandria, Eg
-[  292s]    -> Openverse/flickr: Jacaranda trees in bloom (CC BY 2.0, lns1122)
-[  292s] [plant] lavender — lavender bush
-[  302s]    candidates: {'png': 9, 'white': 6, 'habit': 35, 'ov': 15} (+pick 0)
-[  346s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Magnificent Lavender Bush
-[  353s]    [png/full] clip=0.99 cut=0.26 q=0.75 seg=0.33 total=0.56 File:Strandflieder (horstartig, Wangerooge).png
-[  353s]    [png/crop] skipped: grey or empty cut sat=0.00 File:Strandflieder (horstartig, Wangerooge).png
-[  356s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr 070621-7408 Lavandula angustifolia.jpg
-[  356s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Starr 070621-7408 Lavandula angustifolia.jpg
-[  360s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli 
-[  360s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Starr-070621-7408-Lavandula angustifolia-habit-Waipoli 
-[  367s]    [habit/full] clip=0.98 cut=0.66 q=0.10 seg=0.05 total=0.45 File:Starr 070621-7410 Lavandula angustifolia.jpg
-[  367s]    [habit/crop] skipped: grey or empty cut sat=0.12 File:Starr 070621-7410 Lavandula angustifolia.jpg
-[  374s]    [habit/full] clip=0.97 cut=0.66 q=0.10 seg=0.05 total=0.45 File:Starr-070621-7410-Lavandula angustifolia-flowering habit-Wa
-[  374s]    [habit/crop] skipped: grey or empty cut sat=0.12 File:Starr-070621-7410-Lavandula angustifolia-flowering habi
-[  386s]    cand failed File:Lavendelfeld.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lavendelfeld.png/800px-Lavendelfeld.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  398s]    cand failed File:Chrysolina americana (10.3897-BDJ.9.e61349) Figure 2.pn 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chrysolina_americana_%2810.3897-BDJ.9.e61349%29_Figure_2.png/953px-Chrysolina_americana_%2810.3897-BDJ.9.e61349%29_Figure_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  398s]    !! no usable photo for lavender
-[  398s] [plant] wisteria — wisteria tree with purple flowers
-[  408s]    candidates: {'png': 7, 'white': 3, 'habit': 41, 'ov': 0} (+pick 0)
-[  442s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Wisteria at Ferikoy Cemetery Istanbul 2024.jpg
-[  444s]    [habit/raw] clip=0.98 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Wisteria at Ferikoy Cemetery Istanbul 2024.jpg
-[  446s]    [habit/crop] clip=0.98 cut=0.01 q=0.10 seg=0.04 total=0.20 File:Wisteria at Ferikoy Cemetery Istanbul 2024.jpg
-[  448s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Bolusanthus speciosus 20D 3881.jpg
-[  451s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Wisteria US.jpg
-[  451s]    [habit/raw] skipped: grey or empty cut sat=0.00 File:Wisteria US.jpg
-[  451s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Wisteria US.jpg
-[  454s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Bolusanthus speciosus 20D 3873.jpg
-[  456s]    [habit/raw] clip=0.96 cut=0.00 q=0.40 seg=0.00 total=0.24 File:Bolusanthus speciosus 20D 3873.jpg
-[  460s]    [habit/full] clip=0.96 cut=0.97 q=0.98 seg=0.40 total=0.83 File:Bolusanthus speciosus 20D 3879.jpg
-[  464s]    [habit/full] clip=0.93 cut=0.03 q=0.10 seg=0.02 total=0.20 File:Wisteria Massachusetts.jpg
-[  466s]    [png/full] skipped: grey or empty cut sat=0.00 File:Wisteria sinensis (Sims 1819) (Fabales Fabaceæ Faboideæ
-[  471s]    -> File:Bolusanthus speciosus 20D 3879.jpg (CC BY-SA 4.0, SAplants)
-[  471s] [plant] hyacinth — hyacinth plants
-[  483s]    candidates: {'png': 13, 'white': 24, 'habit': 29, 'ov': 15} (+pick 0)
-[  506s]    thumb failed Openverse/stocksnap: Purple Flowers 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/8NASTXJB4S.jpg
-[  552s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Noordwijkerhout, veld met hyacinthen aan de Oosterduine
-[  554s]    [habit/raw] clip=0.98 cut=0.00 q=0.40 seg=0.00 total=0.25 File:Noordwijkerhout, veld met hyacinthen aan de Oosterduinen IM
-[  554s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Noordwijkerhout, veld met hyacinthen aan de Oosterduine
-[  561s]    [white/raw] clip=0.97 cut=0.00 q=0.08 seg=0.00 total=0.22 File:Persian New Year in Los Angeles.jpg
-[  563s]    [white/crop] clip=0.97 cut=0.01 q=0.40 seg=0.17 total=0.33 File:Persian New Year in Los Angeles.jpg
-[  568s]    [white/full] clip=0.97 cut=0.01 q=0.88 seg=0.42 total=0.49 File:Floraison jacinthe.jpg
-[  569s]    [white/raw] clip=0.97 cut=0.60 q=0.88 seg=0.19 total=0.66 File:Floraison jacinthe.jpg
-[  571s]    [white/crop] clip=0.97 cut=0.00 q=0.10 seg=0.15 total=0.26 File:Floraison jacinthe.jpg
-[  575s]    [white/full] clip=0.96 cut=0.52 q=1.00 seg=0.63 total=0.76 File:Bulbs and plants (16387437412).jpg
-[  579s]    [white/full] clip=0.89 cut=0.80 q=1.00 seg=0.90 total=0.92 File:Prachtvolle Gartenhyazinthen blau.JPG
-[  583s]    [white/full] clip=0.88 cut=0.91 q=1.00 seg=0.92 total=0.97 File:Growing-and-caring-for-hyacinth-plants.jpg
-[  595s]    cand failed File:Hyacint - (Hyacinthus orientalis) - 2025.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hyacint_-_%28Hyacinthus_orientalis%29_-_2025.jpg/991px-Hyacint_-_%28Hyacinthus_orientalis%29_-_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  599s]    [ov/full] clip=0.70 cut=0.60 q=0.10 seg=0.00 total=0.37 Openverse/flickr: Flowers in Keukenhof Gardens, the Netherlands
-[  604s]    [ov/full] clip=0.65 cut=0.01 q=0.40 seg=0.01 total=0.20 Openverse/flickr: Hyacinths Rainham Riverside 21st March 2023
-[  605s]    [ov/crop] clip=0.65 cut=0.12 q=0.75 seg=0.41 total=0.41 Openverse/flickr: Hyacinths Rainham Riverside 21st March 2023
-[  609s]    -> File:Growing-and-caring-for-hyacinth-plants.jpg (CC BY 4.0, Sera.B.profile)
-[  609s] [plant] opuntia — prickly pear cactus plant
-[  620s]    candidates: {'png': 18, 'white': 11, 'habit': 40, 'ov': 18} (+pick 0)
-[  673s]    [white/full] clip=0.99 cut=1.00 q=0.94 seg=0.00 total=0.78 File:Aloe ferox in pot D250508 1.jpg
-[  685s]    cand failed File:Opuntia ficus indica + Florero.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Opuntia_ficus_indica_%2B_Florero.jpg/755px-Opuntia_ficus_indica_%2B_Florero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  697s]    cand failed File:Opuntia microdasys var angelwings.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Opuntia_microdasys_var_angelwings.jpg/1050px-Opuntia_microdasys_var_angelwings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  699s]    [png/alpha] clip=0.96 cut=0.98 q=0.88 seg=0.75 total=0.98 File:Opuntia 1.png
-[  704s]    [habit/full] clip=0.94 cut=0.69 q=1.00 seg=0.00 total=0.62 File:Prickly Pear Cactus - Opuntia ficus-indica.jpg
-[  710s]    [habit/full] clip=0.91 cut=0.36 q=0.32 seg=0.17 total=0.40 File:Prickly Pear Cactus (43185370162).jpg
-[  712s]    [habit/raw] clip=0.91 cut=0.21 q=0.92 seg=0.07 total=0.44 File:Prickly Pear Cactus (43185370162).jpg
-[  714s]    [habit/crop] clip=0.91 cut=0.36 q=0.75 seg=0.24 total=0.50 File:Prickly Pear Cactus (43185370162).jpg
-[  716s]    [png/full] skipped: grey or empty cut sat=0.00 File:Opuntia.png
-[  728s]    cand failed File:TheCactusFamily.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/TheCactusFamily.png/898px-TheCactusFamily.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  732s]    [ov/full] clip=0.83 cut=0.60 q=1.00 seg=0.00 total=0.57 Openverse/flickr: Opuntia humifusa (eastern prickly pear cactus)
-[  734s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Opuntia stricta (erect prickly pear cactus
-[  737s]    [ov/raw] clip=0.71 cut=0.29 q=1.00 seg=0.00 total=0.43 Openverse/flickr: Opuntia stricta (erect prickly pear cactus) 1
-[  738s]    [ov/crop] clip=0.71 cut=0.00 q=0.95 seg=0.84 total=0.52 Openverse/flickr: Opuntia stricta (erect prickly pear cactus) 1
-[  743s]    [ov/full] clip=0.40 cut=0.58 q=1.00 seg=0.00 total=0.49 Openverse/flickr: Opuntia stricta (erect prickly pear cactus) 2
-[  745s]    -> File:Opuntia 1.png (CC BY-SA 3.0, b:sv:Christer Johansson (talk | contribs))
-[  745s] [plant] vine — grapevine plant
-[  756s]    candidates: {'png': 18, 'white': 22, 'habit': 26, 'ov': 15} (+pick 0)
-[  805s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Vitis vinifera and Papaver rhoeas, Castelnau-de-Guers, 
-[  805s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Vitis vinifera and Papaver rhoeas, Castelnau-de-Guers, 
-[  809s]    [png/full] skipped: grey or empty cut sat=0.00 File:Gülfem Köseoğlu Vineyard.png
-[  809s]    [png/raw] skipped: grey or empty cut sat=0.00 File:Gülfem Köseoğlu Vineyard.png
-[  813s]    [white/full] clip=0.97 cut=0.90 q=1.00 seg=0.53 total=0.88 File:Young grapevine leaves, tendrils and flowers 1.jpg
-[  817s]    [white/full] clip=0.97 cut=0.15 q=0.10 seg=0.46 total=0.40 File:Young grapevine leaves, tendrils and flowers 3.jpg
-[  819s]    [white/crop] clip=0.97 cut=0.64 q=0.73 seg=0.36 total=0.68 File:Young grapevine leaves, tendrils and flowers 3.jpg
-[  824s]    [white/full] clip=0.95 cut=0.94 q=0.45 seg=0.58 total=0.79 File:Young grapevine leaves, tendrils and flowers 2.jpg
-[  826s]    [white/crop] clip=0.95 cut=0.75 q=0.92 seg=0.90 total=0.90 File:Young grapevine leaves, tendrils and flowers 2.jpg
-[  829s]    [white/full] clip=0.94 cut=0.59 q=0.45 seg=0.74 total=0.70 File:Young grapevine leaves, tendrils and flowers 4.jpg
-[  833s]    [white/full] clip=0.89 cut=0.85 q=0.95 seg=0.42 total=0.81 File:Grapevine leaves in Lysekil.jpg
-[  838s]    [white/full] clip=0.85 cut=0.00 q=0.40 seg=0.01 total=0.27 File:CSIRO ScienceImage 4474 Tile drainage installation machine 
-[  838s]    [white/crop] skipped: grey or empty cut sat=0.00 File:CSIRO ScienceImage 4474 Tile drainage installation mach
-[  842s]    [ov/full] clip=0.92 cut=0.33 q=0.40 seg=0.10 total=0.39 Openverse/flickr: nature_plant_grapevines
-[  846s]    [ov/full] clip=0.90 cut=0.02 q=0.09 seg=0.02 total=0.18 Openverse/flickr: Chardonnay
-[  848s]    [ov/crop] clip=0.90 cut=0.00 q=0.10 seg=0.02 total=0.18 Openverse/flickr: Chardonnay
-[  851s]    [ov/raw] skipped: grey or empty cut sat=0.00 Openverse/flickr: 2014-01-27_16-51-13_NZ_Blenheim_vineyards
-[  853s]    [ov/crop] clip=0.64 cut=0.00 q=0.40 seg=0.01 total=0.19 Openverse/flickr: 2014-01-27_16-51-13_NZ_Blenheim_vineyards
-[  854s]    -> File:Young grapevine leaves, tendrils and flowers 2.jpg (CC0, W.carter)
+[    7s] [clip] ViT-L-14 laion2b_s32b_b82k
+[    7s] [clip] model ready
+[    7s] [plants] to process: ['date_palm', 'myrtle', 'papyrus']
+[    7s] [plant] date_palm — date palm tree
+[   18s]    candidates: {'png': 17, 'white': 32, 'habit': 17, 'ov': 13} (+pick 0)
+[   78s] [clipseg] model ready
+[  123s] [rembg] model isnet-general-use
+[  129s]    [white/full] clip=0.98 cut=0.07 q=0.45 seg=0.58 total=0.47 File:Young Palm Tree Growing on Farmland.jpg
+[  131s]    [white/crop] clip=0.98 cut=0.02 q=0.70 seg=0.62 total=0.51 File:Young Palm Tree Growing on Farmland.jpg
+[  143s]    cand failed File:Dattier dans les dunes de sable.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Dattier_dans_les_dunes_de_sable.png/880px-Dattier_dans_les_dunes_de_sable.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  146s]    [white/full] skipped: grey or empty cut sat=0.12 File:Young Mango Tree in a Garden.jpg
+[  152s]    [white/full] clip=0.94 cut=0.17 q=0.75 seg=0.40 total=0.51 File:A palm tree at Explorer Marina, Entebbe.jpg
+[  154s]    [white/crop] clip=0.94 cut=0.06 q=1.00 seg=0.42 total=0.53 File:A palm tree at Explorer Marina, Entebbe.jpg
+[  158s]    [white/full] skipped: grey or empty cut sat=0.00 File:Small palm tree outside.jpg
+[  160s]    [white/crop] clip=0.93 cut=0.00 q=0.10 seg=0.02 total=0.22 File:Small palm tree outside.jpg
+[  165s]    [white/full] clip=0.91 cut=0.65 q=0.88 seg=0.51 total=0.74 File:Palm tree 11.jpg
+[  169s]    [white/full] skipped: grey or empty cut sat=0.00 File:2010-06-18 14-10-04 Israel Masada JH (52770389058).jpg
+[  171s]    [white/raw] clip=0.88 cut=0.00 q=0.73 seg=0.01 total=0.34 File:2010-06-18 14-10-04 Israel Masada JH (52770389058).jpg
+[  173s]    [white/crop] clip=0.88 cut=0.62 q=0.86 seg=0.72 total=0.78 File:2010-06-18 14-10-04 Israel Masada JH (52770389058).jpg
+[  179s]    [png/full] clip=0.85 cut=0.87 q=1.00 seg=0.84 total=0.95 File:খেজুর গাছ, কৃষি বিশ্ববিদ্যালয় কলেজ, ময়মনসিংহ.png
+[  187s]    -> File:খেজুর গাছ, কৃষি বিশ্ববিদ্যালয় কলেজ, ময়মনসিংহ.png (CC BY 4.0, Adib Hossain)
+[  187s] [plant] myrtle — myrtle shrub
+[  197s]    avoid filter removed 2
+[  197s]    candidates: {'png': 15, 'white': 5, 'habit': 13, 'ov': 10} (+pick 0)
+[  239s]    [white/full] clip=1.00 cut=0.01 q=0.75 seg=0.13 total=0.39 File:Myrtus communis in Schönbrunn - The Maria Theresa Bridal My
+[  242s]    [white/crop] clip=1.00 cut=0.00 q=0.75 seg=0.13 total=0.39 File:Myrtus communis in Schönbrunn - The Maria Theresa Bridal My
+[  245s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: MURTA – Myrtus communis
+[  245s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: MURTA – Myrtus communis
+[  251s]    [habit/full] clip=0.99 cut=0.01 q=0.40 seg=0.00 total=0.25 File:Starr-090720-3185-Myrtus communis-habit-Iao Valley Rd Wailu
+[  253s]    [habit/crop] clip=0.99 cut=0.00 q=0.10 seg=0.00 total=0.19 File:Starr-090720-3185-Myrtus communis-habit-Iao Valley Rd Wailu
+[  263s]    [png/full] skipped: grey or empty cut sat=0.00 File:Myrtus communis L. subsp. communis - 52505076353.png
+[  266s]    [png/full] skipped: grey or empty cut sat=0.00 File:Myrtus communis L. subsp. communis - 52504999680.png
+[  269s]    [ov/raw] skipped: grey or empty cut sat=0.00 Openverse/rawpixel: Myrtus communis, à Nice (Alpes-Maritimes
+[  271s]    [ov/crop] clip=0.62 cut=0.00 q=0.10 seg=0.00 total=0.13 Openverse/rawpixel: Myrtus communis, à Nice (Alpes-Maritimes)
+[  275s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Sherman Library Gardens
+[  275s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Sherman Library Gardens
+[  275s]    !! no usable photo for myrtle
+[  275s] [plant] papyrus — papyrus plant
+[  287s]    candidates: {'png': 12, 'white': 5, 'habit': 19, 'ov': 16} (+pick 0)
+[  336s]    [habit/full] clip=1.00 cut=0.98 q=0.41 seg=0.05 total=0.64 File:Starr-110307-2019-Cyperus papyrus-habitat in koi pond-Kula 
+[  338s]    [habit/raw] clip=1.00 cut=0.98 q=0.96 seg=0.04 total=0.75 File:Starr-110307-2019-Cyperus papyrus-habitat in koi pond-Kula 
+[  341s]    [habit/crop] clip=1.00 cut=0.65 q=0.10 seg=0.01 total=0.44 File:Starr-110307-2019-Cyperus papyrus-habitat in koi pond-Kula 
+[  345s]    [white/full] skipped: grey or empty cut sat=0.00 File:Big Sun Container 2011 - August (6579451419).jpg
+[  347s]    [white/crop] clip=1.00 cut=0.90 q=0.10 seg=0.05 total=0.58 File:Big Sun Container 2011 - August (6579451419).jpg
+[  350s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-090623-1585-Cyperus papyrus-flowering habit-Kaele
+[  362s]    cand failed File:Papiro alla Fonte del Ciane.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Papiro_alla_Fonte_del_Ciane.png/854px-Papiro_alla_Fonte_del_Ciane.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  366s]    [habit/full] clip=0.99 cut=0.76 q=0.10 seg=0.02 total=0.48 File:Starr-121108-0872-Cyperus papyrus-habit and fish statue-Pal
+[  369s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Starr-121108-0873-Cyperus papyrus-habit-Pali o Waipio-M
+[  381s]    cand failed File:Painted tomb walls from Thutmose III’s tomb.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Painted_tomb_walls_from_Thutmose_III%E2%80%99s_tomb.jpg/1248px-Painted_tomb_walls_from_Thutmose_III%E2%80%99s_tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  384s]    [png/full] skipped: grey or empty cut sat=0.00 File:C+B-Papyrus-Plant.PNG
+[  395s]    [ov/full] clip=0.94 cut=0.47 q=0.10 seg=0.07 total=0.38 Openverse/flickr: 2020-03-12_16-48-36_Costa_Rica_-_San_Gerardo_K
+[  395s]    !! no usable photo for papyrus
 
-[   16s] [clip] ViT-L-14 laion2b_s32b_b82k
-[   16s] [clip] model ready
-[   16s] [plants] to process: ['almond', 'ficus', 'rosemary', 'ivy', 'narcissus', 'pampas', 'pot_terracotta']
-[   16s] [plant] almond — almond tree
-[   27s]    candidates: {'png': 19, 'white': 22, 'habit': 23, 'ov': 18} (+pick 0)
-[  138s] [clipseg] model ready
-[  188s] [rembg] model isnet-general-use
-[  194s]    [ov/full] clip=1.00 cut=1.00 q=0.96 seg=0.54 total=0.88 Openverse/flickr: Flowering Almond tree
-[  205s]    [white/full] clip=0.99 cut=0.00 q=0.40 seg=0.00 total=0.29 File:Landeanflug 24L - panoramio (4).jpg
-[  205s]    [white/crop] skipped: grey or empty cut sat=0.00 File:Landeanflug 24L - panoramio (4).jpg
-[  214s]    [white/full] clip=0.99 cut=0.37 q=0.40 seg=0.04 total=0.44 File:AlmondTreeYoung.jpg
-[  224s]    [ov/full] clip=0.99 cut=0.86 q=0.75 seg=0.59 total=0.79 Openverse/flickr: young Sea Almond tree growing out of rocky bre
-[  228s]    [ov/crop] clip=0.99 cut=0.71 q=1.00 seg=0.68 total=0.81 Openverse/flickr: young Sea Almond tree growing out of rocky bre
-[  234s]    [ov/raw] skipped: grey or empty cut sat=0.00 Openverse/flickr: Newly irrigated almond trees, Segura River
-[  234s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Newly irrigated almond trees, Segura River
-[  242s]    [ov/full] clip=0.99 cut=0.65 q=0.09 seg=0.02 total=0.44 Openverse/flickr: Pods on Almond Tree Valley of the Temples Agri
-[  250s]    [white/full] clip=0.93 cut=0.21 q=0.05 seg=0.21 total=0.34 File:Vincent Willem van Gogh 013.jpg
-[  262s]    cand failed File:Dictionnaire de la Bible - F. Vigouroux - Tome I 111 Am 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dictionnaire_de_la_Bible_-_F._Vigouroux_-_Tome_I_111_Amandier1.png/557px-Dictionnaire_de_la_Bible_-_F._Vigouroux_-_Tome_I_111_Amandier1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  273s]    [ov/full] clip=0.98 cut=0.99 q=0.40 seg=0.45 total=0.74 Openverse/wordpress: A serene landscape featuring a row of almon
-[  277s]    [ov/crop] clip=0.98 cut=1.00 q=1.00 seg=0.47 total=0.86 Openverse/wordpress: A serene landscape featuring a row of almon
-[  281s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Closeup of Almond Tree Valley of the Templ
-[  285s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/rawpixel: Grim almond tree
-[  296s]    -> Openverse/flickr: Flowering Almond tree (CC BY 2.0, Dave_S.)
-[  296s] [plant] ficus — ficus tree
-[  309s]    candidates: {'png': 19, 'white': 36, 'habit': 15, 'ov': 14} (+pick 0)
-[  429s]    [habit/full] clip=1.00 cut=0.01 q=0.40 seg=0.08 total=0.27 File:Ficus microcarpa - La Gomera 02.jpg
-[  434s]    [habit/crop] clip=1.00 cut=0.01 q=0.40 seg=0.08 total=0.27 File:Ficus microcarpa - La Gomera 02.jpg
-[  444s]    [habit/full] clip=0.99 cut=0.05 q=0.40 seg=0.01 total=0.27 File:Ficus microcarpa hemiepiphyte Burke St Boulia Central Weste
-[  449s]    [habit/raw] clip=0.99 cut=0.00 q=0.10 seg=0.01 total=0.19 File:Ficus microcarpa hemiepiphyte Burke St Boulia Central Weste
-[  454s]    [habit/crop] clip=0.99 cut=0.05 q=1.00 seg=0.33 total=0.47 File:Ficus microcarpa hemiepiphyte Burke St Boulia Central Weste
-[  464s]    [white/full] clip=0.98 cut=0.00 q=0.02 seg=0.02 total=0.22 File:Ficus microcarpa roots Roma St Brisbane P1020011.jpg
-[  469s]    [white/crop] clip=0.98 cut=0.00 q=0.48 seg=0.30 total=0.38 File:Ficus microcarpa roots Roma St Brisbane P1020011.jpg
-[  477s]    [white/full] clip=0.98 cut=0.05 q=0.56 seg=0.67 total=0.51 File:Ficus microcarpa roots Roma St Brisbane P1020012.jpg
-[  485s]    [ov/full] clip=0.98 cut=0.03 q=0.67 seg=0.19 total=0.36 Openverse/flickr: Der älteste Baum der Stadt
-[  492s]    [white/full] skipped: grey or empty cut sat=0.00 File:Young Peepul Delhi Park.jpg
-[  497s]    [white/crop] clip=0.97 cut=0.02 q=0.40 seg=0.01 total=0.29 File:Young Peepul Delhi Park.jpg
-[  501s]    [white/full] skipped: grey or empty cut sat=0.00 File:Ficus microcarpa Roma St Brisbane P1060337.jpg
-[  510s]    [white/full] clip=0.95 cut=0.02 q=0.10 seg=0.16 total=0.27 File:Young Sacred Fig Delhi Park.jpg
-[  516s]    [ov/full] skipped: grey or empty cut sat=0.09 Openverse/flickr: 210906 091 Balboa Park - Botanical Buildin
-[  520s]    [ov/raw] clip=0.96 cut=0.00 q=0.10 seg=0.01 total=0.19 Openverse/flickr: 210906 091 Balboa Park - Botanical Building, F
-[  525s]    [ov/crop] clip=0.96 cut=0.00 q=0.10 seg=0.01 total=0.19 Openverse/flickr: 210906 091 Balboa Park - Botanical Building, F
-[  533s]    [ov/full] clip=0.95 cut=0.87 q=1.00 seg=0.92 total=0.92 Openverse/flickr: Ficus elastica_P3100022
-[  543s]    [ov/full] clip=0.77 cut=0.00 q=0.00 seg=0.00 total=0.13 Openverse/flickr: starr-220524-2195-Ficus_microcarpa-view_old_WW
-[  547s]    [ov/raw] clip=0.77 cut=0.00 q=0.35 seg=0.00 total=0.20 Openverse/flickr: starr-220524-2195-Ficus_microcarpa-view_old_WW
-[  547s]    [ov/crop] skipped: grey or empty cut sat=0.11 Openverse/flickr: starr-220524-2195-Ficus_microcarpa-view_ol
-[  551s]    -> Openverse/flickr: Ficus elastica_P3100022 (CC BY-SA 2.0, tgrauros)
-[  551s] [plant] rosemary — rosemary bush
-[  563s]    candidates: {'png': 5, 'white': 14, 'habit': 31, 'ov': 6} (+pick 0)
-[  566s]    thumb failed File:Galeruca pomonae (Scopoli, 1763).png Decompressed data too large for PngImagePlugin.MAX_TEXT_CHUNK
-[  653s]    [ov/full] clip=0.99 cut=0.99 q=0.95 seg=0.33 total=0.82 Openverse/flickr: Rosemary plant in pot
-[  653s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Rosemary plant in pot
-[  670s]    [habit/full] clip=0.98 cut=0.99 q=1.00 seg=0.61 total=0.89 File:Lagurus ovatus 3zz.jpg
-[  674s]    [habit/crop] clip=0.98 cut=0.84 q=1.00 seg=0.31 total=0.77 File:Lagurus ovatus 3zz.jpg
-[  685s]    [ov/full] clip=0.97 cut=0.00 q=0.10 seg=0.03 total=0.19 Openverse/rawpixel: Rosemary plants Sang Lee Farms
-[  689s]    [ov/crop] clip=0.97 cut=0.00 q=0.40 seg=0.01 total=0.25 Openverse/rawpixel: Rosemary plants Sang Lee Farms
-[  696s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Rosemary Bush (7114511333).jpg
-[  700s]    [habit/crop] clip=0.97 cut=0.03 q=0.40 seg=0.00 total=0.26 File:Rosemary Bush (7114511333).jpg
-[  708s]    [white/full] clip=0.97 cut=0.25 q=0.40 seg=0.00 total=0.38 File:Rosemary cuttings in pots at Selvans Social Farm, Daxi, Tao
-[  721s]    cand failed File:Romarin Vilmorin-Andrieux 1883.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Romarin_Vilmorin-Andrieux_1883.png/791px-Romarin_Vilmorin-Andrieux_1883.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  727s]    [png/full] skipped: grey or empty cut sat=0.00 File:Romarin Vilmorin-Andrieux 1904.png
-[  727s]    [png/crop] skipped: grey or empty cut sat=0.00 File:Romarin Vilmorin-Andrieux 1904.png
-[  736s]    [ov/full] clip=0.97 cut=0.06 q=0.00 seg=0.09 total=0.21 Openverse/inaturalist: st. helena rosemary
-[  741s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/rawpixel: Basil and Rosemary
-[  746s]    [ov/raw] clip=0.93 cut=0.00 q=0.40 seg=0.00 total=0.24 Openverse/rawpixel: Basil and Rosemary
-[  751s]    [ov/crop] clip=0.93 cut=0.33 q=0.95 seg=0.32 total=0.55 Openverse/rawpixel: Basil and Rosemary
-[  757s]    -> File:Lagurus ovatus 3zz.jpg (CC BY-SA 4.0, Photo by David J. Stang)
-[  757s] [plant] ivy — ivy plant
-[  770s]    candidates: {'png': 17, 'white': 25, 'habit': 21, 'ov': 27} (+pick 0)
-[  794s]    thumb failed Openverse/stocksnap: Ivy Plants 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/D8E3D6630E.jpg
-[  806s]    thumb failed Openverse/stocksnap: Ivy Plant 403 Client Error: Forbidden for url: https://cdn.stocksnap.io/img-thumbs/960w/LVFO7CARHB.jpg
-[  936s]    [white/full] clip=0.99 cut=0.88 q=0.10 seg=0.00 total=0.56 File:Pousse de lierre (Hedera helix).jpg
-[  936s]    [white/crop] skipped: grey or empty cut sat=0.00 File:Pousse de lierre (Hedera helix).jpg
-[  943s]    [png/full] skipped: grey or empty cut sat=0.00 File:Hedera helix БИН РАН (участок 120) 2026-11-09.png
-[  947s]    [png/crop] clip=0.99 cut=0.99 q=1.00 seg=0.57 total=0.95 File:Hedera helix БИН РАН (участок 120) 2026-11-09.png
-[  956s]    [white/full] clip=0.98 cut=0.99 q=1.00 seg=0.85 total=0.99 File:Plectranthus verticillatus in a ceramic pot.jpg
-[  968s]    cand failed File:English Ivy plant care infographic - 55199106559.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/English_Ivy_plant_care_infographic_-_55199106559.png/1000px-English_Ivy_plant_care_infographic_-_55199106559.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[  976s]    [white/full] clip=0.96 cut=0.99 q=0.84 seg=0.81 total=0.95 File:English Ivies.jpg
-[  982s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/rawpixel: large potted plant colorful interior
-[  994s]    cand failed File:Hedera helix (10.3897-BDJ.9.e72521) Figure 7.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Hedera_helix_%2810.3897-BDJ.9.e72521%29_Figure_7.png/1207px-Hedera_helix_%2810.3897-BDJ.9.e72521%29_Figure_7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1002s]    [white/full] clip=0.75 cut=0.07 q=0.40 seg=0.03 total=0.28 File:Ivy varigated (Ceropegia) 2.jpg
-[ 1010s]    [ov/full] clip=0.92 cut=0.07 q=0.08 seg=0.02 total=0.20 Openverse/flickr: Twinbrook Ivy
-[ 1014s]    [ov/full] skipped: grey or empty cut sat=0.06 Openverse/rawpixel: untitled
-[ 1014s]    [ov/raw] skipped: grey or empty cut sat=0.08 Openverse/rawpixel: untitled
-[ 1022s]    [ov/full] clip=0.68 cut=0.86 q=1.00 seg=0.83 total=0.85 Openverse/rawpixel: Potted Plants Planter
-[ 1025s]    -> File:Plectranthus verticillatus in a ceramic pot.jpg (CC0, W.carter)
-[ 1025s] [plant] narcissus — clump of daffodil plants
-[ 1037s]    candidates: {'png': 11, 'white': 24, 'habit': 31, 'ov': 2} (+pick 0)
-[ 1140s]    [ov/full] clip=0.99 cut=0.87 q=1.00 seg=0.29 total=0.77 Openverse/flickr: planted barrel
-[ 1145s]    [ov/raw] clip=0.99 cut=0.99 q=1.00 seg=0.08 total=0.77 Openverse/flickr: planted barrel
-[ 1149s]    [ov/crop] clip=0.99 cut=0.00 q=1.00 seg=0.71 total=0.55 Openverse/flickr: planted barrel
-[ 1157s]    [habit/full] clip=0.99 cut=0.77 q=0.10 seg=0.07 total=0.50 File:Münster, Park Sentmaring -- 2018 -- 1988.jpg
-[ 1170s]    [white/full] clip=0.97 cut=1.00 q=0.75 seg=0.79 total=0.93 File:Narcissus 'Tête á Tête' and deer skull at Nuthurst, West Su
-[ 1175s]    [white/raw] clip=0.97 cut=1.00 q=1.00 seg=0.50 total=0.91 File:Narcissus 'Tête á Tête' and deer skull at Nuthurst, West Su
-[ 1186s]    [habit/full] clip=0.96 cut=0.84 q=0.93 seg=0.47 total=0.79 File:Daffodils at Showa Kinen Park.jpg
-[ 1190s]    [habit/crop] clip=0.96 cut=0.95 q=0.82 seg=0.56 total=0.83 File:Daffodils at Showa Kinen Park.jpg
-[ 1201s]    [habit/full] clip=0.96 cut=0.98 q=0.45 seg=0.34 total=0.71 File:Goodnestone House and Garden, A clump of daffodils complete
-[ 1205s]    [habit/crop] clip=0.96 cut=0.71 q=0.10 seg=0.23 total=0.51 File:Goodnestone House and Garden, A clump of daffodils complete
-[ 1217s]    [white/crop] clip=0.95 cut=0.00 q=0.40 seg=0.02 total=0.28 File:Pot Bank - geograph.org.uk - 3951652.jpg
-[ 1229s]    cand failed File:Daffodil at Kisak's Cinnamon Hill.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Daffodil_at_Kisak%27s_Cinnamon_Hill.png/924px-Daffodil_at_Kisak%27s_Cinnamon_Hill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1231s]    -> File:Narcissus 'Tête á Tête' and deer skull at Nuthurst, West Sussex, England.jpg (CC BY-SA 4.0, Acabashi)
-[ 1231s] [plant] pampas — pampas grass plant
-[ 1244s]    candidates: {'png': 4, 'white': 4, 'habit': 40, 'ov': 12} (+pick 0)
-[ 1333s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Cortaderia selloana 20260613.jpg
-[ 1333s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Cortaderia selloana 20260613.jpg
-[ 1337s]    [white/full] skipped: grey or empty cut sat=0.00 File:Cortaderia selloana, white selection (pampas grass), fl
-[ 1345s]    [habit/full] clip=0.94 cut=0.77 q=1.00 seg=0.58 total=0.79 File:Cortaderia selloana, pink selection (pampas grass), plumes 
-[ 1349s]    [habit/full] skipped: grey or empty cut sat=0.09 File:Starr-031108-0125-Cortaderia selloana-habit-Anna Maria-
-[ 1353s]    [white/full] skipped: grey or empty cut sat=0.00 File:Cortaderia selloana, white selection (pampas grass) (Sa
-[ 1362s]    [habit/full] clip=0.93 cut=0.65 q=1.00 seg=0.36 total=0.70 File:Cortaderia selloana, pink selection (pampas grass), plumes,
-[ 1374s]    cand failed File:Queensland State Archives 2279 Botanic Gardens Brisbane 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Queensland_State_Archives_2279_Botanic_Gardens_Brisbane_1897.png/720px-Queensland_State_Archives_2279_Botanic_Gardens_Brisbane_1897.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1383s]    [png/full] clip=0.52 cut=0.23 q=1.00 seg=0.87 total=0.65 File:Pampas grass. Florida, from Robert N. Dennis collection of 
-[ 1389s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pampas grass (Cortaderia selloana)
-[ 1389s]    [ov/raw] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pampas grass (Cortaderia selloana)
-[ 1389s]    [ov/crop] skipped: grey or empty cut sat=0.00 Openverse/flickr: Pampas grass (Cortaderia selloana)
-[ 1397s]    [ov/full] clip=0.77 cut=0.40 q=0.98 seg=0.67 total=0.65 Openverse/flickr: starr-211026-1236-Cortaderia_jubata-browsed_pl
-[ 1402s]    -> File:Cortaderia selloana, pink selection (pampas grass), plumes (SaatPilot).jpg (CC BY 4.0, Steffen Bauer (www.saatpilot.de))
-[ 1402s] [plant] pot_terracotta — terracotta flower pot
-[ 1409s]    candidates: {'png': 3, 'white': 0, 'habit': 21, 'ov': 2} (+pick 0)
-[ 1451s]    [ov/full] clip=1.00 cut=1.00 q=1.00 seg=0.79 total=0.95 Openverse/rawpixel: stack ceramic garden pots.
-[ 1459s]    [habit/full] clip=1.00 cut=1.00 q=0.73 seg=0.86 total=0.91 File:Clay pot 02.jpg
-[ 1466s]    [habit/full] clip=1.00 cut=1.00 q=0.94 seg=0.88 total=0.96 File:Clay pots-1.jpg
-[ 1478s]    cand failed File:Clay Pot with Crow Statues.jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Clay_Pot_with_Crow_Statues.jpg/841px-Clay_Pot_with_Crow_Statues.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-[ 1485s]    [habit/full] clip=0.99 cut=1.00 q=1.00 seg=0.82 total=0.95 File:"Meillandine" Rose in clay pot.jpg
-[ 1489s]    [habit/raw] clip=0.99 cut=1.00 q=1.00 seg=0.50 total=0.87 File:"Meillandine" Rose in clay pot.jpg
-[ 1496s]    [habit/full] clip=0.99 cut=1.00 q=1.00 seg=0.95 total=0.98 File:Plant Pots.jpg
-[ 1503s]    [png/full] clip=0.53 cut=0.57 q=1.00 seg=0.81 total=0.77 File:Epipremnum aureum (Marble Queen) houseplant.png
-[ 1512s]    [ov/full] clip=0.95 cut=0.01 q=0.10 seg=0.02 total=0.19 Openverse/flickr: Woman watering pink flowers in a garden closeu
-[ 1515s]    [ov/raw] clip=0.95 cut=0.00 q=0.63 seg=0.01 total=0.29 Openverse/flickr: Woman watering pink flowers in a garden closeu
-[ 1519s]    [ov/crop] clip=0.95 cut=0.95 q=1.00 seg=0.79 total=0.92 Openverse/flickr: Woman watering pink flowers in a garden closeu
-[ 1522s]    -> File:Plant Pots.jpg (CC BY-SA 4.0, Sudzie)
+[    6s] [clip] ViT-L-14 laion2b_s32b_b82k
+[    6s] [clip] model ready
+[    6s] [plants] to process: ['cypress', 'jasmine', 'mint']
+[    6s] [plant] cypress — italian cypress tree
+[   12s]    candidates: {'png': 16, 'white': 8, 'habit': 37, 'ov': 3} (+pick 0)
+[   47s] [clipseg] model ready
+[   79s] [rembg] model isnet-general-use
+[   83s]    [ov/full] clip=1.00 cut=0.60 q=0.40 seg=0.38 total=0.57 Openverse/flickr: Tree
+[   85s]    [ov/crop] clip=1.00 cut=0.56 q=0.75 seg=0.38 total=0.63 Openverse/flickr: Tree
+[   89s]    [white/full] clip=0.98 cut=0.04 q=0.10 seg=0.15 total=0.28 File:Cypresses at L’Ariccia - Sir Charles Lock Eastlake - 67 195
+[   94s]    [png/full] skipped: grey or empty cut sat=0.00 File:Albenga - cimitero di Salea - 2026-09-14 002.png
+[   94s]    [png/crop] skipped: grey or empty cut sat=0.00 File:Albenga - cimitero di Salea - 2026-09-14 002.png
+[   98s]    [habit/full] clip=0.96 cut=0.97 q=0.40 seg=0.86 total=0.83 File:I cipressi della Val D'Orcia.jpg
+[  103s]    [habit/full] clip=0.96 cut=0.00 q=0.40 seg=0.00 total=0.24 File:Cypress Lined Road.jpg
+[  103s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Cypress Lined Road.jpg
+[  115s]    cand failed File:Montelleri.png 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Montelleri.png/740px-Montelleri.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  119s]    [png/full] clip=0.94 cut=0.83 q=0.40 seg=0.19 total=0.66 File:Real Jardín Botánico Juan Carlos I (RPS 07-06-2014) arboret
+[  122s]    [png/full] skipped: grey or empty cut sat=0.12 File:Cementerio Municipal de Alcalá de Henares (RPS 14-08-20
+[  122s]    [png/crop] skipped: grey or empty cut sat=0.10 File:Cementerio Municipal de Alcalá de Henares (RPS 14-08-20
+[  129s]    [ov/full] clip=0.93 cut=0.00 q=0.40 seg=0.07 total=0.26 Openverse/rawpixel: Countryside. Free public domain CC0
+[  131s]    [ov/crop] clip=0.93 cut=0.01 q=0.40 seg=0.09 total=0.26 Openverse/rawpixel: Countryside. Free public domain CC0
+[  136s]    [ov/full] clip=0.80 cut=0.04 q=1.00 seg=0.80 total=0.55 Openverse/flickr: Giusti Gardens
+[  137s]    -> File:I cipressi della Val D'Orcia.jpg (CC BY-SA 4.0, Carlo cattaneo fotografie)
+[  137s] [plant] jasmine — jasmine shrub
+[  148s]    avoid filter removed 0
+[  148s]    candidates: {'png': 17, 'white': 3, 'habit': 23, 'ov': 5} (+pick 0)
+[  184s]    [ov/full] clip=1.00 cut=0.06 q=0.10 seg=0.08 total=0.23 Openverse/flickr: 20211231_Terrasse_004
+[  184s]    [ov/crop] skipped: grey or empty cut sat=0.11 Openverse/flickr: 20211231_Terrasse_004
+[  192s]    [ov/full] clip=0.98 cut=0.01 q=0.46 seg=0.82 total=0.47 Openverse/flickr: 20211231_Terrasse_005
+[  197s]    [habit/full] clip=0.97 cut=0.01 q=0.10 seg=0.01 total=0.19 File:Jasmine bush and flowers.jpg
+[  197s]    [habit/crop] skipped: grey or empty cut sat=0.00 File:Jasmine bush and flowers.jpg
+[  199s]    [habit/full] skipped: grey or empty cut sat=0.00 File:Crape Jasmine shrub with white pinwheel flowers in full
+[  211s]    cand failed File:The best homes in America plant my flowers, why not you 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/The_best_homes_in_America_plant_my_flowers%2C_why_not_you%3F_%2816387703381%29.jpg/1163px-The_best_homes_in_America_plant_my_flowers%2C_why_not_you%3F_%2816387703381%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  214s]    [png/full] skipped: grey or empty cut sat=0.00 File:Sambak lesmin Alpin 1735.png
+[  214s]    [png/crop] skipped: grey or empty cut sat=0.00 File:Sambak lesmin Alpin 1735.png
+[  216s]    [ov/full] skipped: grey or empty cut sat=0.00 Openverse/rawpixel: untitled
+[  220s]    [ov/full] clip=0.39 cut=0.01 q=0.10 seg=0.66 total=0.26 Openverse/flickr: 20211231_Terrasse_003
+[  220s]    !! no usable photo for jasmine
+[  220s] [plant] mint — mint plant
+[  231s]    avoid filter removed 1
+[  231s]    candidates: {'png': 11, 'white': 26, 'habit': 19, 'ov': 22} (+pick 0)
+[  291s]    [ov/full] clip=1.00 cut=1.00 q=1.00 seg=0.77 total=0.94 Openverse/rawpixel: Overhead shot green potted plant
+[  296s]    [ov/full] clip=0.99 cut=0.31 q=0.40 seg=0.29 total=0.44 Openverse/rawpixel: Plants dessert L'Eto Caffe London
+[  298s]    [ov/raw] clip=0.99 cut=1.00 q=0.75 seg=0.20 total=0.75 Openverse/rawpixel: Plants dessert L'Eto Caffe London
+[  300s]    [ov/crop] clip=0.99 cut=0.51 q=1.00 seg=0.56 total=0.70 Openverse/rawpixel: Plants dessert L'Eto Caffe London
+[  303s]    [white/raw] skipped: grey or empty cut sat=0.00 File:Mint plants.jpg
+[  305s]    [white/crop] clip=0.98 cut=0.07 q=0.40 seg=0.01 total=0.32 File:Mint plants.jpg
+[  310s]    [habit/full] clip=0.98 cut=1.00 q=0.60 seg=0.09 total=0.69 File:Spearmint-eva (2).jpg
+[  312s]    [habit/crop] clip=0.98 cut=0.32 q=0.10 seg=0.09 total=0.33 File:Spearmint-eva (2).jpg
+[  318s]    [ov/full] clip=0.97 cut=0.00 q=0.75 seg=0.02 total=0.32 Openverse/rawpixel: Mint grows Perkins' Good Earth
+[  320s]    [ov/raw] clip=0.97 cut=0.68 q=1.00 seg=0.02 total=0.63 Openverse/rawpixel: Mint grows Perkins' Good Earth
+[  332s]    cand failed File:Ocimum basilicum, lemon basil, view 2 (SaatPilot).jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ocimum_basilicum%2C_lemon_basil%2C_view_2_%28SaatPilot%29.jpg/1254px-Ocimum_basilicum%2C_lemon_basil%2C_view_2_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  344s]    cand failed File:Ocimum basilicum, lemon basil (SaatPilot).jpg 400 Client Error: Use thumbnail sizes listed on https://w.wiki/GHai for url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ocimum_basilicum%2C_lemon_basil_%28SaatPilot%29.jpg/1254px-Ocimum_basilicum%2C_lemon_basil_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+[  348s]    [ov/full] clip=0.96 cut=0.93 q=1.00 seg=0.95 total=0.95 Openverse/rawpixel: Basil Garden Plant
+[  352s]    [ov/full] clip=0.87 cut=0.00 q=0.45 seg=0.00 total=0.24 Openverse/rawpixel: Toy camera
+[  354s]    [ov/raw] clip=0.87 cut=0.00 q=1.00 seg=0.00 total=0.35 Openverse/rawpixel: Toy camera
+[  358s]    [ov/full] clip=0.60 cut=0.53 q=0.10 seg=0.16 total=0.36 Openverse/rawpixel: Original public domain image Wikimedia
+[  359s]    -> Openverse/rawpixel: Basil Garden Plant (CC0, rawpixel)
 
-[    0s] [merge] 59 new/updated, 59/59 plants with photos
+[    0s] [merge] 26 new/updated, 59/59 plants with photos
